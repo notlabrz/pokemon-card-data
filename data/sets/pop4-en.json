@@ -1,0 +1,458 @@
+{
+  "set": {
+    "id": "pop4",
+    "language": "en",
+    "name": "POP Series 4",
+    "code": "pop",
+    "releaseDate": "2006-08-01",
+    "totalCards": 17,
+    "logoUrl": "https://assets.tcgdex.net/en/pop/pop4/logo.png",
+    "symbolUrl": "https://assets.tcgdex.net/univ/pop/pop4/symbol.png",
+    "cardIds": [
+      "pop4-1-en",
+      "pop4-2-en",
+      "pop4-3-en",
+      "pop4-4-en",
+      "pop4-5-en",
+      "pop4-6-en",
+      "pop4-7-en",
+      "pop4-8-en",
+      "pop4-9-en",
+      "pop4-10-en",
+      "pop4-11-en",
+      "pop4-12-en",
+      "pop4-13-en",
+      "pop4-14-en",
+      "pop4-15-en",
+      "pop4-16-en",
+      "pop4-17-en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "pop4-1-en",
+      "localId": "1",
+      "setId": "pop4",
+      "language": "en",
+      "name": "Chimecho δ",
+      "rarity": "Rare",
+      "dexId": 358,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop4/1/high.png",
+      "externalIds": {
+        "tcgdex": "pop4-1"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "pop4-2-en",
+      "localId": "2",
+      "setId": "pop4",
+      "language": "en",
+      "name": "Deoxys δ",
+      "rarity": "Rare",
+      "dexId": 386,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop4/2/high.png",
+      "externalIds": {
+        "tcgdex": "pop4-2"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "pop4-3-en",
+      "localId": "3",
+      "setId": "pop4",
+      "language": "en",
+      "name": "Flygon",
+      "rarity": "Rare",
+      "dexId": 330,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop4/3/high.png",
+      "externalIds": {
+        "tcgdex": "pop4-3"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Hisao Nakamura"
+      }
+    },
+    {
+      "id": "pop4-4-en",
+      "localId": "4",
+      "setId": "pop4",
+      "language": "en",
+      "name": "Mew",
+      "rarity": "Rare",
+      "dexId": 151,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop4/4/high.png",
+      "externalIds": {
+        "tcgdex": "pop4-4"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Nakaoka"
+      }
+    },
+    {
+      "id": "pop4-5-en",
+      "localId": "5",
+      "setId": "pop4",
+      "language": "en",
+      "name": "Sceptile",
+      "rarity": "Rare",
+      "dexId": 254,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop4/5/high.png",
+      "externalIds": {
+        "tcgdex": "pop4-5"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "pop4-6-en",
+      "localId": "6",
+      "setId": "pop4",
+      "language": "en",
+      "name": "Combusken",
+      "rarity": "Uncommon",
+      "dexId": 256,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop4/6/high.png",
+      "externalIds": {
+        "tcgdex": "pop4-6"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "pop4-7-en",
+      "localId": "7",
+      "setId": "pop4",
+      "language": "en",
+      "name": "Grovyle",
+      "rarity": "Uncommon",
+      "dexId": 253,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop4/7/high.png",
+      "externalIds": {
+        "tcgdex": "pop4-7"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "pop4-8-en",
+      "localId": "8",
+      "setId": "pop4",
+      "language": "en",
+      "name": "Heal Energy",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop4/8/high.png",
+      "externalIds": {
+        "tcgdex": "pop4-8"
+      },
+      "meta": {
+        "illustrator": "Takumi Akabane"
+      }
+    },
+    {
+      "id": "pop4-9-en",
+      "localId": "9",
+      "setId": "pop4",
+      "language": "en",
+      "name": "Pokémon Fan Club",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop4/9/high.png",
+      "externalIds": {
+        "tcgdex": "pop4-9"
+      },
+      "meta": {
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "pop4-10-en",
+      "localId": "10",
+      "setId": "pop4",
+      "language": "en",
+      "name": "Scramble Energy",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop4/10/high.png",
+      "externalIds": {
+        "tcgdex": "pop4-10"
+      },
+      "meta": {
+        "illustrator": "Takumi Akabane"
+      }
+    },
+    {
+      "id": "pop4-11-en",
+      "localId": "11",
+      "setId": "pop4",
+      "language": "en",
+      "name": "Mudkip",
+      "rarity": "Common",
+      "dexId": 258,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop4/11/high.png",
+      "externalIds": {
+        "tcgdex": "pop4-11"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "pop4-12-en",
+      "localId": "12",
+      "setId": "pop4",
+      "language": "en",
+      "name": "Pidgey",
+      "rarity": "Common",
+      "dexId": 16,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop4/12/high.png",
+      "externalIds": {
+        "tcgdex": "pop4-12"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Hisao Nakamura"
+      }
+    },
+    {
+      "id": "pop4-13-en",
+      "localId": "13",
+      "setId": "pop4",
+      "language": "en",
+      "name": "Pikachu",
+      "rarity": "Common",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop4/13/high.png",
+      "externalIds": {
+        "tcgdex": "pop4-13"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "pop4-14-en",
+      "localId": "14",
+      "setId": "pop4",
+      "language": "en",
+      "name": "Squirtle",
+      "rarity": "Common",
+      "dexId": 7,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop4/14/high.png",
+      "externalIds": {
+        "tcgdex": "pop4-14"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "pop4-15-en",
+      "localId": "15",
+      "setId": "pop4",
+      "language": "en",
+      "name": "Treecko δ",
+      "rarity": "Common",
+      "dexId": 252,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop4/15/high.png",
+      "externalIds": {
+        "tcgdex": "pop4-15"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "pop4-16-en",
+      "localId": "16",
+      "setId": "pop4",
+      "language": "en",
+      "name": "Wobbuffet",
+      "rarity": "Common",
+      "dexId": 202,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop4/16/high.png",
+      "externalIds": {
+        "tcgdex": "pop4-16"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "pop4-17-en",
+      "localId": "17",
+      "setId": "pop4",
+      "language": "en",
+      "name": "Deoxys ex",
+      "rarity": "Ultra Rare",
+      "dexId": 386,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop4/17/high.png",
+      "externalIds": {
+        "tcgdex": "pop4-17"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Hiromichi Sugiyama"
+      }
+    }
+  ]
+}

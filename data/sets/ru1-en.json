@@ -1,0 +1,448 @@
+{
+  "set": {
+    "id": "ru1",
+    "language": "en",
+    "name": "Pokémon Rumble",
+    "code": "pl",
+    "releaseDate": "2009-12-02",
+    "totalCards": 16,
+    "logoUrl": "https://assets.tcgdex.net/en/pl/ru1/logo.png",
+    "symbolUrl": "https://assets.tcgdex.net/univ/pl/ru1/symbol.png",
+    "cardIds": [
+      "ru1-1-en",
+      "ru1-2-en",
+      "ru1-3-en",
+      "ru1-4-en",
+      "ru1-5-en",
+      "ru1-6-en",
+      "ru1-7-en",
+      "ru1-8-en",
+      "ru1-9-en",
+      "ru1-10-en",
+      "ru1-11-en",
+      "ru1-12-en",
+      "ru1-13-en",
+      "ru1-14-en",
+      "ru1-15-en",
+      "ru1-16-en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "ru1-1-en",
+      "localId": "1",
+      "setId": "ru1",
+      "language": "en",
+      "name": "Venusaur",
+      "rarity": "None",
+      "dexId": 3,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pl/ru1/1/high.png",
+      "externalIds": {
+        "tcgdex": "ru1-1"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "ru1-2-en",
+      "localId": "2",
+      "setId": "ru1",
+      "language": "en",
+      "name": "Cherrim",
+      "rarity": "None",
+      "dexId": 421,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pl/ru1/2/high.png",
+      "externalIds": {
+        "tcgdex": "ru1-2"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "ru1-3-en",
+      "localId": "3",
+      "setId": "ru1",
+      "language": "en",
+      "name": "Ninetales",
+      "rarity": "None",
+      "dexId": 38,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pl/ru1/3/high.png",
+      "externalIds": {
+        "tcgdex": "ru1-3"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "ru1-4-en",
+      "localId": "4",
+      "setId": "ru1",
+      "language": "en",
+      "name": "Heatran",
+      "rarity": "None",
+      "dexId": 485,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pl/ru1/4/high.png",
+      "externalIds": {
+        "tcgdex": "ru1-4"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "ru1-5-en",
+      "localId": "5",
+      "setId": "ru1",
+      "language": "en",
+      "name": "Starmie",
+      "rarity": "None",
+      "dexId": 121,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pl/ru1/5/high.png",
+      "externalIds": {
+        "tcgdex": "ru1-5"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "ru1-6-en",
+      "localId": "6",
+      "setId": "ru1",
+      "language": "en",
+      "name": "Gyarados",
+      "rarity": "None",
+      "dexId": 130,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pl/ru1/6/high.png",
+      "externalIds": {
+        "tcgdex": "ru1-6"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "ru1-7-en",
+      "localId": "7",
+      "setId": "ru1",
+      "language": "en",
+      "name": "Pikachu",
+      "rarity": "None",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pl/ru1/7/high.png",
+      "externalIds": {
+        "tcgdex": "ru1-7"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "ru1-8-en",
+      "localId": "8",
+      "setId": "ru1",
+      "language": "en",
+      "name": "Zapdos",
+      "rarity": "None",
+      "dexId": 145,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pl/ru1/8/high.png",
+      "externalIds": {
+        "tcgdex": "ru1-8"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "ru1-9-en",
+      "localId": "9",
+      "setId": "ru1",
+      "language": "en",
+      "name": "Mewtwo",
+      "rarity": "None",
+      "dexId": 150,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pl/ru1/9/high.png",
+      "externalIds": {
+        "tcgdex": "ru1-9"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "ru1-10-en",
+      "localId": "10",
+      "setId": "ru1",
+      "language": "en",
+      "name": "Mew",
+      "rarity": "None",
+      "dexId": 151,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pl/ru1/10/high.png",
+      "externalIds": {
+        "tcgdex": "ru1-10"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "ru1-11-en",
+      "localId": "11",
+      "setId": "ru1",
+      "language": "en",
+      "name": "Diglett",
+      "rarity": "None",
+      "dexId": 50,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pl/ru1/11/high.png",
+      "externalIds": {
+        "tcgdex": "ru1-11"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "ru1-12-en",
+      "localId": "12",
+      "setId": "ru1",
+      "language": "en",
+      "name": "Lucario",
+      "rarity": "None",
+      "dexId": 448,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pl/ru1/12/high.png",
+      "externalIds": {
+        "tcgdex": "ru1-12"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "ru1-13-en",
+      "localId": "13",
+      "setId": "ru1",
+      "language": "en",
+      "name": "Skuntank",
+      "rarity": "None",
+      "dexId": 435,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pl/ru1/13/high.png",
+      "externalIds": {
+        "tcgdex": "ru1-13"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Darkness"
+        ]
+      }
+    },
+    {
+      "id": "ru1-14-en",
+      "localId": "14",
+      "setId": "ru1",
+      "language": "en",
+      "name": "Bastiodon",
+      "rarity": "None",
+      "dexId": 411,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pl/ru1/14/high.png",
+      "externalIds": {
+        "tcgdex": "ru1-14"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Metal"
+        ]
+      }
+    },
+    {
+      "id": "ru1-15-en",
+      "localId": "15",
+      "setId": "ru1",
+      "language": "en",
+      "name": "Rattata",
+      "rarity": "None",
+      "dexId": 19,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pl/ru1/15/high.png",
+      "externalIds": {
+        "tcgdex": "ru1-15"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "ru1-16-en",
+      "localId": "16",
+      "setId": "ru1",
+      "language": "en",
+      "name": "Bibarel",
+      "rarity": "None",
+      "dexId": 400,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pl/ru1/16/high.png",
+      "externalIds": {
+        "tcgdex": "ru1-16"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Colorless"
+        ]
+      }
+    }
+  ]
+}

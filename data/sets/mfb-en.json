@@ -1,0 +1,936 @@
+{
+  "set": {
+    "id": "mfb",
+    "language": "en",
+    "name": "My First Battle",
+    "code": "sv",
+    "releaseDate": "2023-09-29",
+    "totalCards": 48,
+    "logoUrl": null,
+    "symbolUrl": null,
+    "cardIds": [
+      "mfb-1-en",
+      "mfb-2-en",
+      "mfb-3-en",
+      "mfb-4-en",
+      "mfb-5-en",
+      "mfb-6-en",
+      "mfb-7-en",
+      "mfb-8-en",
+      "mfb-9-en",
+      "mfb-10-en",
+      "mfb-11-en",
+      "mfb-12-en",
+      "mfb-13-en",
+      "mfb-14-en",
+      "mfb-15-en",
+      "mfb-16-en",
+      "mfb-17-en",
+      "mfb-18-en",
+      "mfb-19-en",
+      "mfb-20-en",
+      "mfb-21-en",
+      "mfb-22-en",
+      "mfb-23-en",
+      "mfb-24-en",
+      "mfb-25-en",
+      "mfb-26-en",
+      "mfb-27-en",
+      "mfb-28-en",
+      "mfb-29-en",
+      "mfb-30-en",
+      "mfb-31-en",
+      "mfb-32-en",
+      "mfb-33-en",
+      "mfb-34-en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "mfb-1-en",
+      "localId": "1",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Bulbasaur",
+      "rarity": "None",
+      "dexId": 1,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-1"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Saya Tsuruta"
+      }
+    },
+    {
+      "id": "mfb-2-en",
+      "localId": "2",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Ivysaur",
+      "rarity": "None",
+      "dexId": 2,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-2"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Narumi Sato"
+      }
+    },
+    {
+      "id": "mfb-3-en",
+      "localId": "3",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Oddish",
+      "rarity": "None",
+      "dexId": 2,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-3"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Gemi"
+      }
+    },
+    {
+      "id": "mfb-4-en",
+      "localId": "4",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Gloom",
+      "rarity": "None",
+      "dexId": 44,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-4"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Natsumi Yashida"
+      }
+    },
+    {
+      "id": "mfb-5-en",
+      "localId": "5",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Exeggcute",
+      "rarity": "None",
+      "dexId": 102,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-5"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Jerky"
+      }
+    },
+    {
+      "id": "mfb-6-en",
+      "localId": "6",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Exeggutor",
+      "rarity": "None",
+      "dexId": 103,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-6"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "nagimiso"
+      }
+    },
+    {
+      "id": "mfb-7-en",
+      "localId": "7",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Scyther",
+      "rarity": "None",
+      "dexId": 123,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-7"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "mfb-8-en",
+      "localId": "8",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Grass Energy",
+      "rarity": "None",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-8"
+      },
+      "meta": {}
+    },
+    {
+      "id": "mfb-9-en",
+      "localId": "9",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Charmander",
+      "rarity": "None",
+      "dexId": 4,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-9"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Kurata So"
+      }
+    },
+    {
+      "id": "mfb-10-en",
+      "localId": "10",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Charmeleon",
+      "rarity": "None",
+      "dexId": 5,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-10"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "kirisAki"
+      }
+    },
+    {
+      "id": "mfb-11-en",
+      "localId": "11",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Vulpix",
+      "rarity": "None",
+      "dexId": 37,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-11"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Mina Nakai"
+      }
+    },
+    {
+      "id": "mfb-12-en",
+      "localId": "12",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Ninetales",
+      "rarity": "None",
+      "dexId": 38,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-12"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "mfb-13-en",
+      "localId": "13",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Growlithe",
+      "rarity": "None",
+      "dexId": 58,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-13"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Mina Nakai"
+      }
+    },
+    {
+      "id": "mfb-14-en",
+      "localId": "14",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Arcanine",
+      "rarity": "None",
+      "dexId": 59,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-14"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "nisimana"
+      }
+    },
+    {
+      "id": "mfb-15-en",
+      "localId": "15",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Magmar",
+      "rarity": "None",
+      "dexId": 126,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-15"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Ryuta Fuse"
+      }
+    },
+    {
+      "id": "mfb-16-en",
+      "localId": "16",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Fire Energy",
+      "rarity": "None",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-16"
+      },
+      "meta": {}
+    },
+    {
+      "id": "mfb-17-en",
+      "localId": "17",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Pikachu",
+      "rarity": "None",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-17"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Saino Misaki"
+      }
+    },
+    {
+      "id": "mfb-18-en",
+      "localId": "18",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Raichu",
+      "rarity": "None",
+      "dexId": 26,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-18"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Kariya"
+      }
+    },
+    {
+      "id": "mfb-19-en",
+      "localId": "19",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Magnemite",
+      "rarity": "None",
+      "dexId": 81,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-19"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Shibuzoh"
+      }
+    },
+    {
+      "id": "mfb-20-en",
+      "localId": "20",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Magneton",
+      "rarity": "None",
+      "dexId": 82,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-20"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "GOSSAN"
+      }
+    },
+    {
+      "id": "mfb-21-en",
+      "localId": "21",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Voltorb",
+      "rarity": "None",
+      "dexId": 100,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-21"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "OKACHEKE"
+      }
+    },
+    {
+      "id": "mfb-22-en",
+      "localId": "22",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Electrode",
+      "rarity": "None",
+      "dexId": 130,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-22"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "miki kudo"
+      }
+    },
+    {
+      "id": "mfb-23-en",
+      "localId": "23",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Electabuzz",
+      "rarity": "None",
+      "dexId": 125,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-23"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "hncl"
+      }
+    },
+    {
+      "id": "mfb-24-en",
+      "localId": "24",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Lightning Energy",
+      "rarity": "None",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-24"
+      },
+      "meta": {}
+    },
+    {
+      "id": "mfb-25-en",
+      "localId": "25",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Squirtle",
+      "rarity": "None",
+      "dexId": 7,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-25"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "ryoma uratsuka"
+      }
+    },
+    {
+      "id": "mfb-26-en",
+      "localId": "26",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Wartortle",
+      "rarity": "None",
+      "dexId": 8,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-26"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Hitoshi Ariga"
+      }
+    },
+    {
+      "id": "mfb-27-en",
+      "localId": "27",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Poliwag",
+      "rarity": "None",
+      "dexId": 60,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-27"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "0313"
+      }
+    },
+    {
+      "id": "mfb-28-en",
+      "localId": "28",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Poliwhirl",
+      "rarity": "None",
+      "dexId": 61,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-28"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Mizue"
+      }
+    },
+    {
+      "id": "mfb-29-en",
+      "localId": "29",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Magikarp",
+      "rarity": "None",
+      "dexId": 129,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-29"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Amelicart"
+      }
+    },
+    {
+      "id": "mfb-30-en",
+      "localId": "30",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Gyarados",
+      "rarity": "None",
+      "dexId": 130,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-30"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "NC Empire"
+      }
+    },
+    {
+      "id": "mfb-31-en",
+      "localId": "31",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Lapras",
+      "rarity": "None",
+      "dexId": 129,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-31"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Akira Kamayama"
+      }
+    },
+    {
+      "id": "mfb-32-en",
+      "localId": "32",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Water Energy",
+      "rarity": "None",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-32"
+      },
+      "meta": {}
+    },
+    {
+      "id": "mfb-33-en",
+      "localId": "33",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Potion",
+      "rarity": "None",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-33"
+      },
+      "meta": {
+        "illustrator": "Ayaka Yoshida"
+      }
+    },
+    {
+      "id": "mfb-34-en",
+      "localId": "34",
+      "setId": "mfb",
+      "language": "en",
+      "name": "Switch",
+      "rarity": "None",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "mfb-34"
+      },
+      "meta": {
+        "illustrator": "Studio Bora Inc."
+      }
+    }
+  ]
+}

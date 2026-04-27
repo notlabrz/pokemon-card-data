@@ -1,0 +1,3239 @@
+{
+  "set": {
+    "id": "ex5",
+    "language": "en",
+    "name": "Hidden Legends",
+    "code": "ex",
+    "releaseDate": "2004-06-01",
+    "totalCards": 102,
+    "logoUrl": "https://assets.tcgdex.net/en/ex/ex5/logo.png",
+    "symbolUrl": "https://assets.tcgdex.net/univ/ex/ex5/symbol.png",
+    "cardIds": [
+      "ex5-1-en",
+      "ex5-2-en",
+      "ex5-3-en",
+      "ex5-4-en",
+      "ex5-5-en",
+      "ex5-6-en",
+      "ex5-7-en",
+      "ex5-8-en",
+      "ex5-9-en",
+      "ex5-10-en",
+      "ex5-11-en",
+      "ex5-12-en",
+      "ex5-13-en",
+      "ex5-14-en",
+      "ex5-15-en",
+      "ex5-16-en",
+      "ex5-17-en",
+      "ex5-18-en",
+      "ex5-19-en",
+      "ex5-20-en",
+      "ex5-21-en",
+      "ex5-22-en",
+      "ex5-23-en",
+      "ex5-24-en",
+      "ex5-25-en",
+      "ex5-26-en",
+      "ex5-27-en",
+      "ex5-28-en",
+      "ex5-29-en",
+      "ex5-30-en",
+      "ex5-31-en",
+      "ex5-32-en",
+      "ex5-33-en",
+      "ex5-34-en",
+      "ex5-35-en",
+      "ex5-36-en",
+      "ex5-37-en",
+      "ex5-38-en",
+      "ex5-39-en",
+      "ex5-40-en",
+      "ex5-41-en",
+      "ex5-42-en",
+      "ex5-43-en",
+      "ex5-44-en",
+      "ex5-45-en",
+      "ex5-46-en",
+      "ex5-47-en",
+      "ex5-48-en",
+      "ex5-49-en",
+      "ex5-50-en",
+      "ex5-51-en",
+      "ex5-52-en",
+      "ex5-53-en",
+      "ex5-54-en",
+      "ex5-55-en",
+      "ex5-56-en",
+      "ex5-57-en",
+      "ex5-58-en",
+      "ex5-59-en",
+      "ex5-60-en",
+      "ex5-61-en",
+      "ex5-62-en",
+      "ex5-63-en",
+      "ex5-64-en",
+      "ex5-65-en",
+      "ex5-66-en",
+      "ex5-67-en",
+      "ex5-68-en",
+      "ex5-69-en",
+      "ex5-70-en",
+      "ex5-71-en",
+      "ex5-72-en",
+      "ex5-73-en",
+      "ex5-74-en",
+      "ex5-75-en",
+      "ex5-76-en",
+      "ex5-77-en",
+      "ex5-78-en",
+      "ex5-79-en",
+      "ex5-80-en",
+      "ex5-81-en",
+      "ex5-82-en",
+      "ex5-83-en",
+      "ex5-84-en",
+      "ex5-85-en",
+      "ex5-86-en",
+      "ex5-87-en",
+      "ex5-88-en",
+      "ex5-89-en",
+      "ex5-90-en",
+      "ex5-91-en",
+      "ex5-92-en",
+      "ex5-93-en",
+      "ex5-94-en",
+      "ex5-95-en",
+      "ex5-96-en",
+      "ex5-97-en",
+      "ex5-98-en",
+      "ex5-99-en",
+      "ex5-100-en",
+      "ex5-101-en",
+      "ex5-102-en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "ex5-1-en",
+      "localId": "1",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Banette",
+      "rarity": "Rare",
+      "dexId": 354,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/1/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-1"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "ex5-2-en",
+      "localId": "2",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Claydol",
+      "rarity": "Rare",
+      "dexId": 344,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/2/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-2"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Kyoko Umemoto"
+      }
+    },
+    {
+      "id": "ex5-3-en",
+      "localId": "3",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Crobat",
+      "rarity": "Rare",
+      "dexId": 169,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/3/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-3"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "ex5-4-en",
+      "localId": "4",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Dark Celebi",
+      "rarity": "Rare",
+      "dexId": 251,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/4/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-4"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass",
+          "Darkness"
+        ],
+        "illustrator": "Ken Ikuji"
+      }
+    },
+    {
+      "id": "ex5-5-en",
+      "localId": "5",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Electrode",
+      "rarity": "Rare",
+      "dexId": 101,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/5/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-5"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Kyoko Umemoto"
+      }
+    },
+    {
+      "id": "ex5-6-en",
+      "localId": "6",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Exploud",
+      "rarity": "Rare",
+      "dexId": 295,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/6/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-6"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Tomokazu Komiya"
+      }
+    },
+    {
+      "id": "ex5-7-en",
+      "localId": "7",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Heracross",
+      "rarity": "Rare",
+      "dexId": 214,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/7/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-7"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Hajime Kusajima"
+      }
+    },
+    {
+      "id": "ex5-8-en",
+      "localId": "8",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Jirachi",
+      "rarity": "Rare",
+      "dexId": 385,
+      "variants": [
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/8/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-8"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic",
+          "Metal"
+        ],
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "ex5-9-en",
+      "localId": "9",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Machamp",
+      "rarity": "Rare",
+      "dexId": 68,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/9/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-9"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Hajime Kusajima"
+      }
+    },
+    {
+      "id": "ex5-10-en",
+      "localId": "10",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Medicham",
+      "rarity": "Rare",
+      "dexId": 308,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/10/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-10"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "ex5-11-en",
+      "localId": "11",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Metagross",
+      "rarity": "Rare",
+      "dexId": 376,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/11/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-11"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Psychic",
+          "Metal"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "ex5-12-en",
+      "localId": "12",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Milotic",
+      "rarity": "Rare",
+      "dexId": 350,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/12/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-12"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "ex5-13-en",
+      "localId": "13",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Pinsir",
+      "rarity": "Rare",
+      "dexId": 127,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/13/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-13"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Hajime Kusajima"
+      }
+    },
+    {
+      "id": "ex5-14-en",
+      "localId": "14",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Shiftry",
+      "rarity": "Rare",
+      "dexId": 275,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/14/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-14"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Hisao Nakamura"
+      }
+    },
+    {
+      "id": "ex5-15-en",
+      "localId": "15",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Walrein",
+      "rarity": "Rare",
+      "dexId": 365,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/15/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-15"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "ex5-16-en",
+      "localId": "16",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Bellossom",
+      "rarity": "Rare",
+      "dexId": 182,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/16/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-16"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Yuka Morii"
+      }
+    },
+    {
+      "id": "ex5-17-en",
+      "localId": "17",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Chimecho",
+      "rarity": "Rare",
+      "dexId": 358,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/17/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-17"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Miki Tanaka"
+      }
+    },
+    {
+      "id": "ex5-18-en",
+      "localId": "18",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Gorebyss",
+      "rarity": "Rare",
+      "dexId": 368,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/18/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-18"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "ex5-19-en",
+      "localId": "19",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Huntail",
+      "rarity": "Rare",
+      "dexId": 367,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/19/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-19"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "ex5-20-en",
+      "localId": "20",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Masquerain",
+      "rarity": "Rare",
+      "dexId": 284,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/20/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-20"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Toshinao Aoki"
+      }
+    },
+    {
+      "id": "ex5-21-en",
+      "localId": "21",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Metang",
+      "rarity": "Rare",
+      "dexId": 375,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/21/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-21"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "ex5-22-en",
+      "localId": "22",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Ninetales",
+      "rarity": "Rare",
+      "dexId": 38,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/22/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-22"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Toshinao Aoki"
+      }
+    },
+    {
+      "id": "ex5-23-en",
+      "localId": "23",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Rain Castform",
+      "rarity": "Rare",
+      "dexId": 351,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/23/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-23"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Jungo Suzuki"
+      }
+    },
+    {
+      "id": "ex5-24-en",
+      "localId": "24",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Relicanth",
+      "rarity": "Rare",
+      "dexId": 369,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/24/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-24"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "ex5-25-en",
+      "localId": "25",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Snow-cloud Castform",
+      "rarity": "Rare",
+      "dexId": 351,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/25/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-25"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "ex5-26-en",
+      "localId": "26",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Sunny Castform",
+      "rarity": "Rare",
+      "dexId": 351,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/26/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-26"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "ex5-27-en",
+      "localId": "27",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Tropius",
+      "rarity": "Rare",
+      "dexId": 357,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/27/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-27"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "ex5-28-en",
+      "localId": "28",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Beldum",
+      "rarity": "Uncommon",
+      "dexId": 374,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/28/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-28"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "ex5-29-en",
+      "localId": "29",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Beldum",
+      "rarity": "Uncommon",
+      "dexId": 374,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/29/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-29"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "ex5-30-en",
+      "localId": "30",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Castform",
+      "rarity": "Uncommon",
+      "dexId": 351,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/30/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-30"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "ex5-31-en",
+      "localId": "31",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Claydol",
+      "rarity": "Uncommon",
+      "dexId": 344,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/31/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-31"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "ex5-32-en",
+      "localId": "32",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Corsola",
+      "rarity": "Uncommon",
+      "dexId": 222,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/32/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-32"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    },
+    {
+      "id": "ex5-33-en",
+      "localId": "33",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Dodrio",
+      "rarity": "Uncommon",
+      "dexId": 85,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/33/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-33"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Miki Tanaka"
+      }
+    },
+    {
+      "id": "ex5-34-en",
+      "localId": "34",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Glalie",
+      "rarity": "Uncommon",
+      "dexId": 362,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/34/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-34"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "ex5-35-en",
+      "localId": "35",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Gloom",
+      "rarity": "Uncommon",
+      "dexId": 44,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/35/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-35"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Yuka Morii"
+      }
+    },
+    {
+      "id": "ex5-36-en",
+      "localId": "36",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Golbat",
+      "rarity": "Uncommon",
+      "dexId": 42,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/36/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-36"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "ex5-37-en",
+      "localId": "37",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Igglybuff",
+      "rarity": "Uncommon",
+      "dexId": 174,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/37/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-37"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    },
+    {
+      "id": "ex5-38-en",
+      "localId": "38",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Lanturn",
+      "rarity": "Uncommon",
+      "dexId": 171,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/38/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-38"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Aya Kusube"
+      }
+    },
+    {
+      "id": "ex5-39-en",
+      "localId": "39",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Loudred",
+      "rarity": "Uncommon",
+      "dexId": 294,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/39/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-39"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Tomokazu Komiya"
+      }
+    },
+    {
+      "id": "ex5-40-en",
+      "localId": "40",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Luvdisc",
+      "rarity": "Uncommon",
+      "dexId": 370,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/40/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-40"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Miki Tanaka"
+      }
+    },
+    {
+      "id": "ex5-41-en",
+      "localId": "41",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Machoke",
+      "rarity": "Uncommon",
+      "dexId": 67,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/41/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-41"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Hajime Kusajima"
+      }
+    },
+    {
+      "id": "ex5-42-en",
+      "localId": "42",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Medicham",
+      "rarity": "Uncommon",
+      "dexId": 308,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/42/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-42"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "ex5-43-en",
+      "localId": "43",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Metang",
+      "rarity": "Uncommon",
+      "dexId": 375,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/43/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-43"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "ex5-44-en",
+      "localId": "44",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Metang",
+      "rarity": "Uncommon",
+      "dexId": 375,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/44/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-44"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "ex5-45-en",
+      "localId": "45",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Nuzleaf",
+      "rarity": "Uncommon",
+      "dexId": 274,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/45/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-45"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Hisao Nakamura"
+      }
+    },
+    {
+      "id": "ex5-46-en",
+      "localId": "46",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Rhydon",
+      "rarity": "Uncommon",
+      "dexId": 112,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/46/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-46"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "ex5-47-en",
+      "localId": "47",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Sealeo",
+      "rarity": "Uncommon",
+      "dexId": 364,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/47/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-47"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "ex5-48-en",
+      "localId": "48",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Spinda",
+      "rarity": "Uncommon",
+      "dexId": 327,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/48/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-48"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "ex5-49-en",
+      "localId": "49",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Starmie",
+      "rarity": "Uncommon",
+      "dexId": 121,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/49/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-49"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Aya Kusube"
+      }
+    },
+    {
+      "id": "ex5-50-en",
+      "localId": "50",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Swalot",
+      "rarity": "Uncommon",
+      "dexId": 317,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/50/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-50"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Yuka Morii"
+      }
+    },
+    {
+      "id": "ex5-51-en",
+      "localId": "51",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Tentacruel",
+      "rarity": "Uncommon",
+      "dexId": 73,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/51/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-51"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Hisao Nakamura"
+      }
+    },
+    {
+      "id": "ex5-52-en",
+      "localId": "52",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Baltoy",
+      "rarity": "Common",
+      "dexId": 343,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/52/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-52"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Kyoko Umemoto"
+      }
+    },
+    {
+      "id": "ex5-53-en",
+      "localId": "53",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Baltoy",
+      "rarity": "Common",
+      "dexId": 343,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/53/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-53"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "ex5-54-en",
+      "localId": "54",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Beldum",
+      "rarity": "Common",
+      "dexId": 374,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/54/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-54"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "ex5-55-en",
+      "localId": "55",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Chikorita",
+      "rarity": "Common",
+      "dexId": 152,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/55/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-55"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Shin-ichi Yoshikawa"
+      }
+    },
+    {
+      "id": "ex5-56-en",
+      "localId": "56",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Chinchou",
+      "rarity": "Common",
+      "dexId": 170,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/56/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-56"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Aya Kusube"
+      }
+    },
+    {
+      "id": "ex5-57-en",
+      "localId": "57",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Chinchou",
+      "rarity": "Common",
+      "dexId": 170,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/57/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-57"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Nakaoka"
+      }
+    },
+    {
+      "id": "ex5-58-en",
+      "localId": "58",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Clamperl",
+      "rarity": "Common",
+      "dexId": 366,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/58/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-58"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "ex5-59-en",
+      "localId": "59",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Cyndaquil",
+      "rarity": "Common",
+      "dexId": 155,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/59/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-59"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Ken Ikuji"
+      }
+    },
+    {
+      "id": "ex5-60-en",
+      "localId": "60",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Doduo",
+      "rarity": "Common",
+      "dexId": 84,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/60/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-60"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Miki Tanaka"
+      }
+    },
+    {
+      "id": "ex5-61-en",
+      "localId": "61",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Feebas",
+      "rarity": "Common",
+      "dexId": 349,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/61/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-61"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Tomokazu Komiya"
+      }
+    },
+    {
+      "id": "ex5-62-en",
+      "localId": "62",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Gulpin",
+      "rarity": "Common",
+      "dexId": 316,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/62/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-62"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Yuka Morii"
+      }
+    },
+    {
+      "id": "ex5-63-en",
+      "localId": "63",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Jigglypuff",
+      "rarity": "Common",
+      "dexId": 39,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/63/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-63"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    },
+    {
+      "id": "ex5-64-en",
+      "localId": "64",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Machop",
+      "rarity": "Common",
+      "dexId": 66,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/64/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-64"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Hajime Kusajima"
+      }
+    },
+    {
+      "id": "ex5-65-en",
+      "localId": "65",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Meditite",
+      "rarity": "Common",
+      "dexId": 307,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/65/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-65"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "ex5-66-en",
+      "localId": "66",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Meditite",
+      "rarity": "Common",
+      "dexId": 307,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/66/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-66"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "ex5-67-en",
+      "localId": "67",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Minun",
+      "rarity": "Common",
+      "dexId": 312,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/67/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-67"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "ex5-68-en",
+      "localId": "68",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Oddish",
+      "rarity": "Common",
+      "dexId": 43,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/68/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-68"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Yuka Morii"
+      }
+    },
+    {
+      "id": "ex5-69-en",
+      "localId": "69",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Plusle",
+      "rarity": "Common",
+      "dexId": 311,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/69/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-69"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "ex5-70-en",
+      "localId": "70",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Rhyhorn",
+      "rarity": "Common",
+      "dexId": 111,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/70/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-70"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "ex5-71-en",
+      "localId": "71",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Seedot",
+      "rarity": "Common",
+      "dexId": 273,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/71/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-71"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Hisao Nakamura"
+      }
+    },
+    {
+      "id": "ex5-72-en",
+      "localId": "72",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Shuppet",
+      "rarity": "Common",
+      "dexId": 353,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/72/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-72"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "ex5-73-en",
+      "localId": "73",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Snorunt",
+      "rarity": "Common",
+      "dexId": 361,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/73/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-73"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "ex5-74-en",
+      "localId": "74",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Spheal",
+      "rarity": "Common",
+      "dexId": 363,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/74/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-74"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "ex5-75-en",
+      "localId": "75",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Staryu",
+      "rarity": "Common",
+      "dexId": 120,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/75/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-75"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Aya Kusube"
+      }
+    },
+    {
+      "id": "ex5-76-en",
+      "localId": "76",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Surskit",
+      "rarity": "Common",
+      "dexId": 283,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/76/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-76"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Toshinao Aoki"
+      }
+    },
+    {
+      "id": "ex5-77-en",
+      "localId": "77",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Tentacool",
+      "rarity": "Common",
+      "dexId": 72,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/77/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-77"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Hisao Nakamura"
+      }
+    },
+    {
+      "id": "ex5-78-en",
+      "localId": "78",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Togepi",
+      "rarity": "Common",
+      "dexId": 175,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/78/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-78"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Nakaoka"
+      }
+    },
+    {
+      "id": "ex5-79-en",
+      "localId": "79",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Totodile",
+      "rarity": "Common",
+      "dexId": 158,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/79/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-79"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Shin-ichi Yoshikawa"
+      }
+    },
+    {
+      "id": "ex5-80-en",
+      "localId": "80",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Voltorb",
+      "rarity": "Common",
+      "dexId": 100,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/80/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-80"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Kyoko Umemoto"
+      }
+    },
+    {
+      "id": "ex5-81-en",
+      "localId": "81",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Vulpix",
+      "rarity": "Common",
+      "dexId": 37,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/81/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-81"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Toshinao Aoki"
+      }
+    },
+    {
+      "id": "ex5-82-en",
+      "localId": "82",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Whismur",
+      "rarity": "Common",
+      "dexId": 293,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/82/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-82"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Tomokazu Komiya"
+      }
+    },
+    {
+      "id": "ex5-83-en",
+      "localId": "83",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Zubat",
+      "rarity": "Common",
+      "dexId": 41,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/83/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-83"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "ex5-84-en",
+      "localId": "84",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Ancient Technical Machine (Ice)",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/84/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-84"
+      },
+      "meta": {
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "ex5-85-en",
+      "localId": "85",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Ancient Technical Machine (Rock)",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/85/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-85"
+      },
+      "meta": {
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "ex5-86-en",
+      "localId": "86",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Ancient Technical Machine (Steel)",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/86/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-86"
+      },
+      "meta": {
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "ex5-87-en",
+      "localId": "87",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Ancient Tomb",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/87/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-87"
+      },
+      "meta": {
+        "illustrator": "Ken Ikuji"
+      }
+    },
+    {
+      "id": "ex5-88-en",
+      "localId": "88",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Desert Ruins",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/88/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-88"
+      },
+      "meta": {
+        "illustrator": "Shin-ichi Yoshikawa"
+      }
+    },
+    {
+      "id": "ex5-89-en",
+      "localId": "89",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Island Cave",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/89/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-89"
+      },
+      "meta": {
+        "illustrator": "Ken Ikugi"
+      }
+    },
+    {
+      "id": "ex5-90-en",
+      "localId": "90",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Life Herb",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/90/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-90"
+      },
+      "meta": {
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "ex5-91-en",
+      "localId": "91",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Magnetic Storm",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/91/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-91"
+      },
+      "meta": {
+        "illustrator": "Shin-ichi Yoshikawa"
+      }
+    },
+    {
+      "id": "ex5-92-en",
+      "localId": "92",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Steven's Advice",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/92/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-92"
+      },
+      "meta": {
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "ex5-93-en",
+      "localId": "93",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Groudon ex",
+      "rarity": "Rare",
+      "dexId": 383,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/93/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-93"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Hikaru Koike"
+      }
+    },
+    {
+      "id": "ex5-94-en",
+      "localId": "94",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Kyogre ex",
+      "rarity": "Rare",
+      "dexId": 382,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/94/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-94"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Hikaru Koike"
+      }
+    },
+    {
+      "id": "ex5-95-en",
+      "localId": "95",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Metagross ex",
+      "rarity": "Rare",
+      "dexId": 376,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/95/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-95"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "ex5-96-en",
+      "localId": "96",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Ninetales ex",
+      "rarity": "Rare",
+      "dexId": 38,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/96/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-96"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "ex5-97-en",
+      "localId": "97",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Regice ex",
+      "rarity": "Rare",
+      "dexId": 378,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/97/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-97"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "ex5-98-en",
+      "localId": "98",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Regirock ex",
+      "rarity": "Rare",
+      "dexId": 377,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/98/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-98"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "ex5-99-en",
+      "localId": "99",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Registeel ex",
+      "rarity": "Rare",
+      "dexId": 379,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/99/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-99"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "ex5-100-en",
+      "localId": "100",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Vileplume ex",
+      "rarity": "Rare",
+      "dexId": 45,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/100/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-100"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "ex5-101-en",
+      "localId": "101",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Wigglytuff ex",
+      "rarity": "Rare",
+      "dexId": 40,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/101/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-101"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "ex5-102-en",
+      "localId": "102",
+      "setId": "ex5",
+      "language": "en",
+      "name": "Groudon",
+      "rarity": "Rare",
+      "dexId": 383,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/ex/ex5/102/high.png",
+      "externalIds": {
+        "tcgdex": "ex5-102"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    }
+  ]
+}

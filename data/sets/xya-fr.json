@@ -1,0 +1,176 @@
+{
+  "set": {
+    "id": "xya",
+    "language": "fr",
+    "name": "carte alternative A Jaune",
+    "code": "xy",
+    "releaseDate": "2014-02-05",
+    "totalCards": 6,
+    "logoUrl": null,
+    "symbolUrl": null,
+    "cardIds": [
+      "xya-24a-fr",
+      "xya-28a-fr",
+      "xya-54a-fr",
+      "xya-55a-fr",
+      "xya-92a-fr",
+      "xya-107a-fr"
+    ]
+  },
+  "cards": [
+    {
+      "id": "xya-24a-fr",
+      "localId": "24a",
+      "setId": "xya",
+      "language": "fr",
+      "name": "M-Élecsprint-ex",
+      "rarity": "Rare",
+      "dexId": 310,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "xya-24a"
+      },
+      "meta": {
+        "hp": 210,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "xya-28a-fr",
+      "localId": "28a",
+      "setId": "xya",
+      "language": "fr",
+      "name": "Voltali-ex",
+      "rarity": "Rare",
+      "dexId": 135,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "xya-28a"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "xya-54a-fr",
+      "localId": "54a",
+      "setId": "xya",
+      "language": "fr",
+      "name": "Zygarde-ex",
+      "rarity": "Rare",
+      "dexId": 718,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "xya-54a"
+      },
+      "meta": {
+        "hp": 190,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "xya-55a-fr",
+      "localId": "55a",
+      "setId": "xya",
+      "language": "fr",
+      "name": "M-Lucario-ex",
+      "rarity": "Rare",
+      "dexId": 448,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "xya-55a"
+      },
+      "meta": {
+        "hp": 220,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "xya-92a-fr",
+      "localId": "92a",
+      "setId": "xya",
+      "language": "fr",
+      "name": "Courrier du Dresseur",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "xya-92a"
+      },
+      "meta": {
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "xya-107a-fr",
+      "localId": "107a",
+      "setId": "xya",
+      "language": "fr",
+      "name": "Professeur Platane",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "xya-107a"
+      },
+      "meta": {
+        "illustrator": "Naoki Saito"
+      }
+    }
+  ]
+}

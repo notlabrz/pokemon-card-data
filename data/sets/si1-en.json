@@ -1,0 +1,520 @@
+{
+  "set": {
+    "id": "si1",
+    "language": "en",
+    "name": "Southern Islands",
+    "code": "neo",
+    "releaseDate": "2001-07-31",
+    "totalCards": 18,
+    "logoUrl": "https://assets.tcgdex.net/en/neo/si1/logo.png",
+    "symbolUrl": "https://assets.tcgdex.net/univ/neo/si1/symbol.png",
+    "cardIds": [
+      "si1-1-en",
+      "si1-2-en",
+      "si1-3-en",
+      "si1-4-en",
+      "si1-5-en",
+      "si1-6-en",
+      "si1-7-en",
+      "si1-8-en",
+      "si1-9-en",
+      "si1-10-en",
+      "si1-11-en",
+      "si1-12-en",
+      "si1-13-en",
+      "si1-14-en",
+      "si1-15-en",
+      "si1-16-en",
+      "si1-17-en",
+      "si1-18-en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "si1-1-en",
+      "localId": "1",
+      "setId": "si1",
+      "language": "en",
+      "name": "Mew",
+      "rarity": "Common",
+      "dexId": 151,
+      "variants": [
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/si1/1/high.png",
+      "externalIds": {
+        "tcgdex": "si1-1"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Keiko Fukuyama"
+      }
+    },
+    {
+      "id": "si1-2-en",
+      "localId": "2",
+      "setId": "si1",
+      "language": "en",
+      "name": "Pidgeot",
+      "rarity": "Common",
+      "dexId": 18,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/si1/2/high.png",
+      "externalIds": {
+        "tcgdex": "si1-2"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Keiko Fukuyama"
+      }
+    },
+    {
+      "id": "si1-3-en",
+      "localId": "3",
+      "setId": "si1",
+      "language": "en",
+      "name": "Onix",
+      "rarity": "Common",
+      "dexId": 95,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/si1/3/high.png",
+      "externalIds": {
+        "tcgdex": "si1-3"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Keiko Fukuyama"
+      }
+    },
+    {
+      "id": "si1-4-en",
+      "localId": "4",
+      "setId": "si1",
+      "language": "en",
+      "name": "Togepi",
+      "rarity": "Common",
+      "dexId": 175,
+      "variants": [
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/si1/4/high.png",
+      "externalIds": {
+        "tcgdex": "si1-4"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Keiko Fukuyama"
+      }
+    },
+    {
+      "id": "si1-5-en",
+      "localId": "5",
+      "setId": "si1",
+      "language": "en",
+      "name": "Ivysaur",
+      "rarity": "Common",
+      "dexId": 2,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/si1/5/high.png",
+      "externalIds": {
+        "tcgdex": "si1-5"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Keiko Fukuyama"
+      }
+    },
+    {
+      "id": "si1-6-en",
+      "localId": "6",
+      "setId": "si1",
+      "language": "en",
+      "name": "Raticate",
+      "rarity": "Common",
+      "dexId": 20,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/si1/6/high.png",
+      "externalIds": {
+        "tcgdex": "si1-6"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Keiko Fukuyama"
+      }
+    },
+    {
+      "id": "si1-7-en",
+      "localId": "7",
+      "setId": "si1",
+      "language": "en",
+      "name": "Ledyba",
+      "rarity": "Common",
+      "dexId": 165,
+      "variants": [
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/si1/7/high.png",
+      "externalIds": {
+        "tcgdex": "si1-7"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Keiko Fukuyama"
+      }
+    },
+    {
+      "id": "si1-8-en",
+      "localId": "8",
+      "setId": "si1",
+      "language": "en",
+      "name": "Jigglypuff",
+      "rarity": "Common",
+      "dexId": 39,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/si1/8/high.png",
+      "externalIds": {
+        "tcgdex": "si1-8"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Keiko Fukuyama"
+      }
+    },
+    {
+      "id": "si1-9-en",
+      "localId": "9",
+      "setId": "si1",
+      "language": "en",
+      "name": "Butterfree",
+      "rarity": "Common",
+      "dexId": 12,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/si1/9/high.png",
+      "externalIds": {
+        "tcgdex": "si1-9"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Keiko Fukuyama"
+      }
+    },
+    {
+      "id": "si1-10-en",
+      "localId": "10",
+      "setId": "si1",
+      "language": "en",
+      "name": "Tentacruel",
+      "rarity": "Common",
+      "dexId": 73,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/si1/10/high.png",
+      "externalIds": {
+        "tcgdex": "si1-10"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    },
+    {
+      "id": "si1-11-en",
+      "localId": "11",
+      "setId": "si1",
+      "language": "en",
+      "name": "Marill",
+      "rarity": "Common",
+      "dexId": 183,
+      "variants": [
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/si1/11/high.png",
+      "externalIds": {
+        "tcgdex": "si1-11"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    },
+    {
+      "id": "si1-12-en",
+      "localId": "12",
+      "setId": "si1",
+      "language": "en",
+      "name": "Lapras",
+      "rarity": "Common",
+      "dexId": 131,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/si1/12/high.png",
+      "externalIds": {
+        "tcgdex": "si1-12"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    },
+    {
+      "id": "si1-13-en",
+      "localId": "13",
+      "setId": "si1",
+      "language": "en",
+      "name": "Exeggutor",
+      "rarity": "Common",
+      "dexId": 103,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/si1/13/high.png",
+      "externalIds": {
+        "tcgdex": "si1-13"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    },
+    {
+      "id": "si1-14-en",
+      "localId": "14",
+      "setId": "si1",
+      "language": "en",
+      "name": "Slowking",
+      "rarity": "Common",
+      "dexId": 199,
+      "variants": [
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/si1/14/high.png",
+      "externalIds": {
+        "tcgdex": "si1-14"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    },
+    {
+      "id": "si1-15-en",
+      "localId": "15",
+      "setId": "si1",
+      "language": "en",
+      "name": "Wartortle",
+      "rarity": "Common",
+      "dexId": 8,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/si1/15/high.png",
+      "externalIds": {
+        "tcgdex": "si1-15"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    },
+    {
+      "id": "si1-16-en",
+      "localId": "16",
+      "setId": "si1",
+      "language": "en",
+      "name": "Lickitung",
+      "rarity": "Common",
+      "dexId": 108,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/si1/16/high.png",
+      "externalIds": {
+        "tcgdex": "si1-16"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    },
+    {
+      "id": "si1-17-en",
+      "localId": "17",
+      "setId": "si1",
+      "language": "en",
+      "name": "Vileplume",
+      "rarity": "Common",
+      "dexId": 45,
+      "variants": [
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/si1/17/high.png",
+      "externalIds": {
+        "tcgdex": "si1-17"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    },
+    {
+      "id": "si1-18-en",
+      "localId": "18",
+      "setId": "si1",
+      "language": "en",
+      "name": "Primeape",
+      "rarity": "Common",
+      "dexId": 57,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/si1/18/high.png",
+      "externalIds": {
+        "tcgdex": "si1-18"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    }
+  ]
+}

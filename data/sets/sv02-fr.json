@@ -1,0 +1,6892 @@
+{
+  "set": {
+    "id": "sv02",
+    "language": "fr",
+    "name": "Évolutions à Paldea",
+    "code": "sv",
+    "releaseDate": "2023-06-09",
+    "totalCards": 279,
+    "logoUrl": "https://assets.tcgdex.net/fr/sv/sv02/logo.png",
+    "symbolUrl": "https://assets.tcgdex.net/univ/sv/sv02/symbol.png",
+    "cardIds": [
+      "sv02-001-fr",
+      "sv02-002-fr",
+      "sv02-003-fr",
+      "sv02-004-fr",
+      "sv02-005-fr",
+      "sv02-006-fr",
+      "sv02-007-fr",
+      "sv02-008-fr",
+      "sv02-009-fr",
+      "sv02-010-fr",
+      "sv02-011-fr",
+      "sv02-012-fr",
+      "sv02-013-fr",
+      "sv02-014-fr",
+      "sv02-015-fr",
+      "sv02-016-fr",
+      "sv02-017-fr",
+      "sv02-018-fr",
+      "sv02-019-fr",
+      "sv02-020-fr",
+      "sv02-021-fr",
+      "sv02-022-fr",
+      "sv02-023-fr",
+      "sv02-024-fr",
+      "sv02-025-fr",
+      "sv02-026-fr",
+      "sv02-027-fr",
+      "sv02-028-fr",
+      "sv02-029-fr",
+      "sv02-030-fr",
+      "sv02-031-fr",
+      "sv02-032-fr",
+      "sv02-033-fr",
+      "sv02-034-fr",
+      "sv02-035-fr",
+      "sv02-036-fr",
+      "sv02-037-fr",
+      "sv02-038-fr",
+      "sv02-039-fr",
+      "sv02-040-fr",
+      "sv02-041-fr",
+      "sv02-042-fr",
+      "sv02-043-fr",
+      "sv02-044-fr",
+      "sv02-045-fr",
+      "sv02-046-fr",
+      "sv02-047-fr",
+      "sv02-048-fr",
+      "sv02-049-fr",
+      "sv02-050-fr",
+      "sv02-051-fr",
+      "sv02-052-fr",
+      "sv02-053-fr",
+      "sv02-054-fr",
+      "sv02-055-fr",
+      "sv02-056-fr",
+      "sv02-057-fr",
+      "sv02-058-fr",
+      "sv02-059-fr",
+      "sv02-060-fr",
+      "sv02-061-fr",
+      "sv02-062-fr",
+      "sv02-063-fr",
+      "sv02-064-fr",
+      "sv02-065-fr",
+      "sv02-066-fr",
+      "sv02-067-fr",
+      "sv02-068-fr",
+      "sv02-069-fr",
+      "sv02-070-fr",
+      "sv02-071-fr",
+      "sv02-072-fr",
+      "sv02-073-fr",
+      "sv02-074-fr",
+      "sv02-075-fr",
+      "sv02-076-fr",
+      "sv02-077-fr",
+      "sv02-078-fr",
+      "sv02-079-fr",
+      "sv02-080-fr",
+      "sv02-081-fr",
+      "sv02-082-fr",
+      "sv02-083-fr",
+      "sv02-084-fr",
+      "sv02-085-fr",
+      "sv02-086-fr",
+      "sv02-087-fr",
+      "sv02-088-fr",
+      "sv02-089-fr",
+      "sv02-090-fr",
+      "sv02-091-fr",
+      "sv02-092-fr",
+      "sv02-093-fr",
+      "sv02-094-fr",
+      "sv02-095-fr",
+      "sv02-096-fr",
+      "sv02-097-fr",
+      "sv02-098-fr",
+      "sv02-099-fr",
+      "sv02-100-fr",
+      "sv02-101-fr",
+      "sv02-102-fr",
+      "sv02-103-fr",
+      "sv02-104-fr",
+      "sv02-105-fr",
+      "sv02-106-fr",
+      "sv02-107-fr",
+      "sv02-108-fr",
+      "sv02-109-fr",
+      "sv02-110-fr",
+      "sv02-111-fr",
+      "sv02-112-fr",
+      "sv02-113-fr",
+      "sv02-114-fr",
+      "sv02-115-fr",
+      "sv02-116-fr",
+      "sv02-117-fr",
+      "sv02-118-fr",
+      "sv02-119-fr",
+      "sv02-120-fr",
+      "sv02-121-fr",
+      "sv02-122-fr",
+      "sv02-123-fr",
+      "sv02-124-fr",
+      "sv02-125-fr",
+      "sv02-126-fr",
+      "sv02-127-fr",
+      "sv02-128-fr",
+      "sv02-129-fr",
+      "sv02-130-fr",
+      "sv02-131-fr",
+      "sv02-132-fr",
+      "sv02-133-fr",
+      "sv02-134-fr",
+      "sv02-135-fr",
+      "sv02-136-fr",
+      "sv02-137-fr",
+      "sv02-138-fr",
+      "sv02-139-fr",
+      "sv02-140-fr",
+      "sv02-141-fr",
+      "sv02-142-fr",
+      "sv02-143-fr",
+      "sv02-144-fr",
+      "sv02-145-fr",
+      "sv02-146-fr",
+      "sv02-147-fr",
+      "sv02-148-fr",
+      "sv02-149-fr",
+      "sv02-150-fr",
+      "sv02-151-fr",
+      "sv02-152-fr",
+      "sv02-153-fr",
+      "sv02-154-fr",
+      "sv02-155-fr",
+      "sv02-156-fr",
+      "sv02-157-fr",
+      "sv02-158-fr",
+      "sv02-159-fr",
+      "sv02-160-fr",
+      "sv02-161-fr",
+      "sv02-162-fr",
+      "sv02-163-fr",
+      "sv02-164-fr",
+      "sv02-165-fr",
+      "sv02-166-fr",
+      "sv02-167-fr",
+      "sv02-168-fr",
+      "sv02-169-fr",
+      "sv02-170-fr",
+      "sv02-171-fr",
+      "sv02-172-fr",
+      "sv02-173-fr",
+      "sv02-174-fr",
+      "sv02-175-fr",
+      "sv02-176-fr",
+      "sv02-177-fr",
+      "sv02-178-fr",
+      "sv02-179-fr",
+      "sv02-180-fr",
+      "sv02-181-fr",
+      "sv02-182-fr",
+      "sv02-183-fr",
+      "sv02-184-fr",
+      "sv02-185-fr",
+      "sv02-186-fr",
+      "sv02-187-fr",
+      "sv02-188-fr",
+      "sv02-189-fr",
+      "sv02-190-fr",
+      "sv02-191-fr",
+      "sv02-192-fr",
+      "sv02-193-fr",
+      "sv02-194-fr",
+      "sv02-195-fr",
+      "sv02-196-fr",
+      "sv02-197-fr",
+      "sv02-198-fr",
+      "sv02-199-fr",
+      "sv02-200-fr",
+      "sv02-201-fr",
+      "sv02-202-fr",
+      "sv02-203-fr",
+      "sv02-204-fr",
+      "sv02-205-fr",
+      "sv02-206-fr",
+      "sv02-207-fr",
+      "sv02-208-fr",
+      "sv02-209-fr",
+      "sv02-210-fr",
+      "sv02-211-fr",
+      "sv02-212-fr",
+      "sv02-213-fr",
+      "sv02-214-fr",
+      "sv02-215-fr",
+      "sv02-216-fr",
+      "sv02-217-fr",
+      "sv02-218-fr",
+      "sv02-219-fr",
+      "sv02-220-fr",
+      "sv02-221-fr",
+      "sv02-222-fr",
+      "sv02-223-fr",
+      "sv02-224-fr",
+      "sv02-225-fr",
+      "sv02-226-fr",
+      "sv02-227-fr",
+      "sv02-228-fr",
+      "sv02-229-fr",
+      "sv02-230-fr",
+      "sv02-231-fr",
+      "sv02-232-fr",
+      "sv02-233-fr",
+      "sv02-234-fr",
+      "sv02-235-fr",
+      "sv02-236-fr",
+      "sv02-237-fr",
+      "sv02-238-fr",
+      "sv02-239-fr",
+      "sv02-240-fr",
+      "sv02-241-fr",
+      "sv02-242-fr",
+      "sv02-243-fr",
+      "sv02-244-fr",
+      "sv02-245-fr",
+      "sv02-246-fr",
+      "sv02-247-fr",
+      "sv02-248-fr",
+      "sv02-249-fr",
+      "sv02-250-fr",
+      "sv02-251-fr",
+      "sv02-252-fr",
+      "sv02-253-fr",
+      "sv02-254-fr",
+      "sv02-255-fr",
+      "sv02-256-fr",
+      "sv02-257-fr",
+      "sv02-258-fr",
+      "sv02-259-fr",
+      "sv02-260-fr",
+      "sv02-261-fr",
+      "sv02-262-fr",
+      "sv02-263-fr",
+      "sv02-264-fr",
+      "sv02-265-fr",
+      "sv02-266-fr",
+      "sv02-267-fr",
+      "sv02-268-fr",
+      "sv02-269-fr",
+      "sv02-270-fr",
+      "sv02-271-fr",
+      "sv02-272-fr",
+      "sv02-273-fr",
+      "sv02-274-fr",
+      "sv02-275-fr",
+      "sv02-276-fr",
+      "sv02-277-fr",
+      "sv02-278-fr",
+      "sv02-279-fr"
+    ]
+  },
+  "cards": [
+    {
+      "id": "sv02-001-fr",
+      "localId": "001",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Granivol",
+      "rarity": "Commune",
+      "dexId": 187,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/001/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-001"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Yukiko Baba"
+      }
+    },
+    {
+      "id": "sv02-002-fr",
+      "localId": "002",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Floravol",
+      "rarity": "Peu Commune",
+      "dexId": 188,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/002/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-002"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Yoriyuki Ikegami"
+      }
+    },
+    {
+      "id": "sv02-003-fr",
+      "localId": "003",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Cotovol",
+      "rarity": "Rare",
+      "dexId": 189,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/003/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-003"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    },
+    {
+      "id": "sv02-004-fr",
+      "localId": "004",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Pomdepik",
+      "rarity": "Commune",
+      "dexId": 204,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/004/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-004"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "sv02-005-fr",
+      "localId": "005",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Foretress-ex",
+      "rarity": "Double rare",
+      "dexId": 205,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/005/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-005"
+      },
+      "meta": {
+        "hp": 270,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sv02-006-fr",
+      "localId": "006",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Scarhino",
+      "rarity": "Peu Commune",
+      "dexId": 214,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/006/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-006"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "GOSSAN"
+      }
+    },
+    {
+      "id": "sv02-007-fr",
+      "localId": "007",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Tropius",
+      "rarity": "Commune",
+      "dexId": 357,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/007/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-007"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Taira Akitsu"
+      }
+    },
+    {
+      "id": "sv02-008-fr",
+      "localId": "008",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Apitrini",
+      "rarity": "Commune",
+      "dexId": 415,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/008/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-008"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Yoriyuki Ikegami"
+      }
+    },
+    {
+      "id": "sv02-009-fr",
+      "localId": "009",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Apireine",
+      "rarity": "Peu Commune",
+      "dexId": 416,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/009/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-009"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Megumi Higuchi"
+      }
+    },
+    {
+      "id": "sv02-010-fr",
+      "localId": "010",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Blizzi",
+      "rarity": "Commune",
+      "dexId": 459,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/010/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-010"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Taira Akitsu"
+      }
+    },
+    {
+      "id": "sv02-011-fr",
+      "localId": "011",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Blizzaroi",
+      "rarity": "Rare",
+      "dexId": 460,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/011/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-011"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Ryuta Fuse"
+      }
+    },
+    {
+      "id": "sv02-012-fr",
+      "localId": "012",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Poussacha",
+      "rarity": "Commune",
+      "dexId": 906,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/012/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-012"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Megumi Mizutani"
+      }
+    },
+    {
+      "id": "sv02-013-fr",
+      "localId": "013",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Poussacha",
+      "rarity": "Commune",
+      "dexId": 906,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/013/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-013"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    },
+    {
+      "id": "sv02-014-fr",
+      "localId": "014",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Matourgeon",
+      "rarity": "Peu Commune",
+      "dexId": 907,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/014/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-014"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "nagimiso"
+      }
+    },
+    {
+      "id": "sv02-015-fr",
+      "localId": "015",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Miascarade-ex",
+      "rarity": "Double rare",
+      "dexId": 908,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/015/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-015"
+      },
+      "meta": {
+        "hp": 310,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sv02-016-fr",
+      "localId": "016",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Tissenboule",
+      "rarity": "Commune",
+      "dexId": 917,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/016/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-016"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Kyoko Umemoto"
+      }
+    },
+    {
+      "id": "sv02-017-fr",
+      "localId": "017",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Tissenboule",
+      "rarity": "Commune",
+      "dexId": 917,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/017/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-017"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Mina Nakai"
+      }
+    },
+    {
+      "id": "sv02-018-fr",
+      "localId": "018",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Filentrappe",
+      "rarity": "Peu Commune",
+      "dexId": 918,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/018/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-018"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Oswaldo KATO"
+      }
+    },
+    {
+      "id": "sv02-019-fr",
+      "localId": "019",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Lilliterelle",
+      "rarity": "Commune",
+      "dexId": 919,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/019/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-019"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "sv02-020-fr",
+      "localId": "020",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Lilliterelle",
+      "rarity": "Commune",
+      "dexId": 919,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/020/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-020"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Sekio"
+      }
+    },
+    {
+      "id": "sv02-021-fr",
+      "localId": "021",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Gambex",
+      "rarity": "Rare",
+      "dexId": 920,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/021/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-021"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Anesaki Dynamic"
+      }
+    },
+    {
+      "id": "sv02-022-fr",
+      "localId": "022",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Virovent",
+      "rarity": "Commune",
+      "dexId": 946,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/022/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-022"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Pani Kobayashi"
+      }
+    },
+    {
+      "id": "sv02-023-fr",
+      "localId": "023",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Virovent",
+      "rarity": "Commune",
+      "dexId": 946,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/023/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-023"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Miki Tanaka"
+      }
+    },
+    {
+      "id": "sv02-024-fr",
+      "localId": "024",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Virevorreur",
+      "rarity": "Peu Commune",
+      "dexId": 947,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/024/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-024"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "KEIICHIRO ITO"
+      }
+    },
+    {
+      "id": "sv02-025-fr",
+      "localId": "025",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Léboulérou",
+      "rarity": "Commune",
+      "dexId": 953,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/025/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-025"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "sv02-026-fr",
+      "localId": "026",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Léboulérou",
+      "rarity": "Commune",
+      "dexId": 953,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/026/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-026"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Anesaki Dynamic"
+      }
+    },
+    {
+      "id": "sv02-027-fr",
+      "localId": "027",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Chongjian-ex",
+      "rarity": "Double rare",
+      "dexId": 1001,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/027/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-027"
+      },
+      "meta": {
+        "hp": 230,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sv02-028-fr",
+      "localId": "028",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Tauros de Paldea",
+      "rarity": "Peu Commune",
+      "dexId": 128,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/028/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-028"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "AKIRA EGAWA"
+      }
+    },
+    {
+      "id": "sv02-029-fr",
+      "localId": "029",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Braisillon",
+      "rarity": "Peu Commune",
+      "dexId": 662,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/029/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-029"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "kurumitsu"
+      }
+    },
+    {
+      "id": "sv02-030-fr",
+      "localId": "030",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Flambusard",
+      "rarity": "Peu Commune",
+      "dexId": 663,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/030/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-030"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Nisota Niso"
+      }
+    },
+    {
+      "id": "sv02-031-fr",
+      "localId": "031",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Hélionceau",
+      "rarity": "Commune",
+      "dexId": 667,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/031/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-031"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Yuu Nishida"
+      }
+    },
+    {
+      "id": "sv02-032-fr",
+      "localId": "032",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Némélios",
+      "rarity": "Peu Commune",
+      "dexId": 668,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/032/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-032"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Uta"
+      }
+    },
+    {
+      "id": "sv02-033-fr",
+      "localId": "033",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Plumeline",
+      "rarity": "Rare",
+      "dexId": 741,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/033/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-033"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Haru Akasaka"
+      }
+    },
+    {
+      "id": "sv02-034-fr",
+      "localId": "034",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Chochodile",
+      "rarity": "Commune",
+      "dexId": 909,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/034/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-034"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "sv02-035-fr",
+      "localId": "035",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Chochodile",
+      "rarity": "Commune",
+      "dexId": 909,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/035/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-035"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "ryoma uratsuka"
+      }
+    },
+    {
+      "id": "sv02-036-fr",
+      "localId": "036",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Crocogril",
+      "rarity": "Peu Commune",
+      "dexId": 910,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/036/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-036"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Hitoshi Ariga"
+      }
+    },
+    {
+      "id": "sv02-037-fr",
+      "localId": "037",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Flâmigator-ex",
+      "rarity": "Double rare",
+      "dexId": 911,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/037/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-037"
+      },
+      "meta": {
+        "hp": 340,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sv02-038-fr",
+      "localId": "038",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Charbambin",
+      "rarity": "Commune",
+      "dexId": 935,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/038/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-038"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "takuyoa"
+      }
+    },
+    {
+      "id": "sv02-039-fr",
+      "localId": "039",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Charbambin",
+      "rarity": "Commune",
+      "dexId": 935,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/039/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-039"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "KEIICHIRO ITO"
+      }
+    },
+    {
+      "id": "sv02-040-fr",
+      "localId": "040",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Yuyu-ex",
+      "rarity": "Double rare",
+      "dexId": 1004,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/040/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-040"
+      },
+      "meta": {
+        "hp": 190,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sv02-041-fr",
+      "localId": "041",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Tauros de Paldea",
+      "rarity": "Peu Commune",
+      "dexId": 128,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/041/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-041"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Oswaldo KATO"
+      }
+    },
+    {
+      "id": "sv02-042-fr",
+      "localId": "042",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Magicarpe",
+      "rarity": "Commune",
+      "dexId": 129,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/042/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-042"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "HYOGONOSUKE"
+      }
+    },
+    {
+      "id": "sv02-043-fr",
+      "localId": "043",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Léviator",
+      "rarity": "Rare",
+      "dexId": 130,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/043/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-043"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Yuya Oka"
+      }
+    },
+    {
+      "id": "sv02-044-fr",
+      "localId": "044",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Marill",
+      "rarity": "Commune",
+      "dexId": 183,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/044/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-044"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "saino misaki"
+      }
+    },
+    {
+      "id": "sv02-045-fr",
+      "localId": "045",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Azumarill",
+      "rarity": "Peu Commune",
+      "dexId": 184,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/045/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-045"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "En Morikura"
+      }
+    },
+    {
+      "id": "sv02-046-fr",
+      "localId": "046",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Cadoizo",
+      "rarity": "Commune",
+      "dexId": 225,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/046/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-046"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "miki kudo"
+      }
+    },
+    {
+      "id": "sv02-047-fr",
+      "localId": "047",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Lovdisc",
+      "rarity": "Commune",
+      "dexId": 370,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/047/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-047"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "ryoma uratsuka"
+      }
+    },
+    {
+      "id": "sv02-048-fr",
+      "localId": "048",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Bekaglaçon",
+      "rarity": "Peu Commune",
+      "dexId": 875,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/048/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-048"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "kawayoo"
+      }
+    },
+    {
+      "id": "sv02-049-fr",
+      "localId": "049",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Coiffeton",
+      "rarity": "Commune",
+      "dexId": 912,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/049/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-049"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "sui"
+      }
+    },
+    {
+      "id": "sv02-050-fr",
+      "localId": "050",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Coiffeton",
+      "rarity": "Commune",
+      "dexId": 912,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/050/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-050"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Naoki Saito"
+      }
+    },
+    {
+      "id": "sv02-051-fr",
+      "localId": "051",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Canarbello",
+      "rarity": "Peu Commune",
+      "dexId": 913,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/051/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-051"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Souichirou Gunjima"
+      }
+    },
+    {
+      "id": "sv02-052-fr",
+      "localId": "052",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Palmaval-ex",
+      "rarity": "Double rare",
+      "dexId": 914,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/052/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-052"
+      },
+      "meta": {
+        "hp": 320,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sv02-053-fr",
+      "localId": "053",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Piétacé",
+      "rarity": "Commune",
+      "dexId": 974,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/053/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-053"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Sekio"
+      }
+    },
+    {
+      "id": "sv02-054-fr",
+      "localId": "054",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Piétacé",
+      "rarity": "Commune",
+      "dexId": 974,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/054/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-054"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Saya Tsuruta"
+      }
+    },
+    {
+      "id": "sv02-055-fr",
+      "localId": "055",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Balbalèze",
+      "rarity": "Peu Commune",
+      "dexId": 975,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/055/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-055"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Pani Kobayashi"
+      }
+    },
+    {
+      "id": "sv02-056-fr",
+      "localId": "056",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Délestin",
+      "rarity": "Rare",
+      "dexId": 976,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/056/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-056"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Anesaki Dynamic"
+      }
+    },
+    {
+      "id": "sv02-057-fr",
+      "localId": "057",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Frigodo",
+      "rarity": "Commune",
+      "dexId": 996,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/057/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-057"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Akira Komayama"
+      }
+    },
+    {
+      "id": "sv02-058-fr",
+      "localId": "058",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Frigodo",
+      "rarity": "Commune",
+      "dexId": 996,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/058/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-058"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "AKIRA EGAWA"
+      }
+    },
+    {
+      "id": "sv02-059-fr",
+      "localId": "059",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Cryodo",
+      "rarity": "Peu Commune",
+      "dexId": 997,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/059/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-059"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "sv02-060-fr",
+      "localId": "060",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Glaivodo",
+      "rarity": "Rare",
+      "dexId": 998,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/060/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-060"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "sv02-061-fr",
+      "localId": "061",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Baojian-ex",
+      "rarity": "Double rare",
+      "dexId": 1002,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/061/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-061"
+      },
+      "meta": {
+        "hp": 220,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "aky CG Works"
+      }
+    },
+    {
+      "id": "sv02-062-fr",
+      "localId": "062",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Pikachu",
+      "rarity": "Commune",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/062/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-062"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "OKACHEKE"
+      }
+    },
+    {
+      "id": "sv02-063-fr",
+      "localId": "063",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Pikachu-ex",
+      "rarity": "Double rare",
+      "dexId": 25,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/063/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-063"
+      },
+      "meta": {
+        "hp": 190,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "N-DESIGN Inc."
+      }
+    },
+    {
+      "id": "sv02-064-fr",
+      "localId": "064",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Raichu",
+      "rarity": "Peu Commune",
+      "dexId": 26,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/064/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-064"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Teeziro"
+      }
+    },
+    {
+      "id": "sv02-065-fr",
+      "localId": "065",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Magnéti",
+      "rarity": "Commune",
+      "dexId": 81,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/065/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-065"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "ryoma uratsuka"
+      }
+    },
+    {
+      "id": "sv02-066-fr",
+      "localId": "066",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Voltorbe",
+      "rarity": "Commune",
+      "dexId": 100,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/066/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-066"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "sui"
+      }
+    },
+    {
+      "id": "sv02-067-fr",
+      "localId": "067",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Électrode",
+      "rarity": "Peu Commune",
+      "dexId": 101,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/067/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-067"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Scav"
+      }
+    },
+    {
+      "id": "sv02-068-fr",
+      "localId": "068",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Lixy",
+      "rarity": "Commune",
+      "dexId": 403,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/068/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-068"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "kurumitsu"
+      }
+    },
+    {
+      "id": "sv02-069-fr",
+      "localId": "069",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Lixy",
+      "rarity": "Commune",
+      "dexId": 403,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/069/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-069"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Oswaldo KATO"
+      }
+    },
+    {
+      "id": "sv02-070-fr",
+      "localId": "070",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Luxio",
+      "rarity": "Peu Commune",
+      "dexId": 404,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/070/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-070"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Narumi Sato"
+      }
+    },
+    {
+      "id": "sv02-071-fr",
+      "localId": "071",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Luxray",
+      "rarity": "Rare",
+      "dexId": 405,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/071/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-071"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "aoki"
+      }
+    },
+    {
+      "id": "sv02-072-fr",
+      "localId": "072",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Wattapik",
+      "rarity": "Commune",
+      "dexId": 871,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/072/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-072"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Yuka Morii"
+      }
+    },
+    {
+      "id": "sv02-073-fr",
+      "localId": "073",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Wattapik",
+      "rarity": "Peu Commune",
+      "dexId": 871,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/073/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-073"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "miki kudo"
+      }
+    },
+    {
+      "id": "sv02-074-fr",
+      "localId": "074",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Pohm",
+      "rarity": "Commune",
+      "dexId": 921,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/074/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-074"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "sowsow"
+      }
+    },
+    {
+      "id": "sv02-075-fr",
+      "localId": "075",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Pohmotte",
+      "rarity": "Peu Commune",
+      "dexId": 922,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/075/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-075"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Hitoshi Ariga"
+      }
+    },
+    {
+      "id": "sv02-076-fr",
+      "localId": "076",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Pohmarmotte",
+      "rarity": "Rare",
+      "dexId": 923,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/076/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-076"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "kodama"
+      }
+    },
+    {
+      "id": "sv02-077-fr",
+      "localId": "077",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Têtampoule",
+      "rarity": "Commune",
+      "dexId": 938,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/077/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-077"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Pani Kobayashi"
+      }
+    },
+    {
+      "id": "sv02-078-fr",
+      "localId": "078",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Têtampoule",
+      "rarity": "Commune",
+      "dexId": 938,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/078/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-078"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Tika Matsuno"
+      }
+    },
+    {
+      "id": "sv02-079-fr",
+      "localId": "079",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Ampibidou-ex",
+      "rarity": "Double rare",
+      "dexId": 939,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/079/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-079"
+      },
+      "meta": {
+        "hp": 280,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "PLANETA Yamashita"
+      }
+    },
+    {
+      "id": "sv02-080-fr",
+      "localId": "080",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Zapétrel",
+      "rarity": "Commune",
+      "dexId": 940,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/080/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-080"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Shibuzoh."
+      }
+    },
+    {
+      "id": "sv02-081-fr",
+      "localId": "081",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Zapétrel",
+      "rarity": "Commune",
+      "dexId": 940,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/081/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-081"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "sowsow"
+      }
+    },
+    {
+      "id": "sv02-082-fr",
+      "localId": "082",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Fulgulairo",
+      "rarity": "Peu Commune",
+      "dexId": 941,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/082/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-082"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Pani Kobayashi"
+      }
+    },
+    {
+      "id": "sv02-083-fr",
+      "localId": "083",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Rondoudou",
+      "rarity": "Commune",
+      "dexId": 39,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/083/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-083"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Yuu Nishida"
+      }
+    },
+    {
+      "id": "sv02-084-fr",
+      "localId": "084",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Grodoudou",
+      "rarity": "Rare",
+      "dexId": 40,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/084/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-084"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Hitoshi Ariga"
+      }
+    },
+    {
+      "id": "sv02-085-fr",
+      "localId": "085",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Ramoloss",
+      "rarity": "Commune",
+      "dexId": 79,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/085/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-085"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "sowsow"
+      }
+    },
+    {
+      "id": "sv02-086-fr",
+      "localId": "086",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Roigada-ex",
+      "rarity": "Double rare",
+      "dexId": 199,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/086/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-086"
+      },
+      "meta": {
+        "hp": 270,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sv02-087-fr",
+      "localId": "087",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Feuforêve",
+      "rarity": "Commune",
+      "dexId": 200,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/087/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-087"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Megumi Higuchi"
+      }
+    },
+    {
+      "id": "sv02-088-fr",
+      "localId": "088",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Magirêve",
+      "rarity": "Peu Commune",
+      "dexId": 429,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/088/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-088"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Atsushi Furusawa"
+      }
+    },
+    {
+      "id": "sv02-089-fr",
+      "localId": "089",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Spiritomb",
+      "rarity": "Rare",
+      "dexId": 442,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/089/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-089"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Aya Kusube"
+      }
+    },
+    {
+      "id": "sv02-090-fr",
+      "localId": "090",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Scrutella",
+      "rarity": "Commune",
+      "dexId": 574,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/090/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-090"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "0313"
+      }
+    },
+    {
+      "id": "sv02-091-fr",
+      "localId": "091",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Mesmérella",
+      "rarity": "Peu Commune",
+      "dexId": 575,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/091/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-091"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Aya Kusube"
+      }
+    },
+    {
+      "id": "sv02-092-fr",
+      "localId": "092",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Sidérella",
+      "rarity": "Peu Commune",
+      "dexId": 576,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/092/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-092"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Shiburingaru"
+      }
+    },
+    {
+      "id": "sv02-093-fr",
+      "localId": "093",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Dedenne-ex",
+      "rarity": "Double rare",
+      "dexId": 702,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/093/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-093"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "aky CG Works"
+      }
+    },
+    {
+      "id": "sv02-094-fr",
+      "localId": "094",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Gouroutan",
+      "rarity": "Peu Commune",
+      "dexId": 765,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/094/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-094"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Toshinao Aoki"
+      }
+    },
+    {
+      "id": "sv02-095-fr",
+      "localId": "095",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Bacabouh",
+      "rarity": "Commune",
+      "dexId": 769,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/095/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-095"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "sv02-096-fr",
+      "localId": "096",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Trépassable",
+      "rarity": "Peu Commune",
+      "dexId": 770,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/096/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-096"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "HYOGONOSUKE"
+      }
+    },
+    {
+      "id": "sv02-097-fr",
+      "localId": "097",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Mimiqui",
+      "rarity": "Rare",
+      "dexId": 778,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/097/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-097"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "sv02-098-fr",
+      "localId": "098",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Malvalame",
+      "rarity": "Rare",
+      "dexId": 937,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/098/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-098"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Ryota Murayama"
+      }
+    },
+    {
+      "id": "sv02-099-fr",
+      "localId": "099",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Bérasca",
+      "rarity": "Rare",
+      "dexId": 954,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/099/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-099"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Oswaldo KATO"
+      }
+    },
+    {
+      "id": "sv02-100-fr",
+      "localId": "100",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Forgerette",
+      "rarity": "Commune",
+      "dexId": 957,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/100/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-100"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Mizue"
+      }
+    },
+    {
+      "id": "sv02-101-fr",
+      "localId": "101",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Forgerette",
+      "rarity": "Commune",
+      "dexId": 957,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/101/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-101"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Shibuzoh."
+      }
+    },
+    {
+      "id": "sv02-102-fr",
+      "localId": "102",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Forgerette",
+      "rarity": "Commune",
+      "dexId": 957,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/102/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-102"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Pani Kobayashi"
+      }
+    },
+    {
+      "id": "sv02-103-fr",
+      "localId": "103",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Forgella",
+      "rarity": "Peu Commune",
+      "dexId": 958,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/103/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-103"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Akira Komayama"
+      }
+    },
+    {
+      "id": "sv02-104-fr",
+      "localId": "104",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Forgella",
+      "rarity": "Peu Commune",
+      "dexId": 958,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/104/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-104"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "sowsow"
+      }
+    },
+    {
+      "id": "sv02-105-fr",
+      "localId": "105",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Forgelina",
+      "rarity": "Rare",
+      "dexId": 959,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/105/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-105"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "sv02-106-fr",
+      "localId": "106",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Férosinge",
+      "rarity": "Commune",
+      "dexId": 56,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/106/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-106"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "kurumitsu"
+      }
+    },
+    {
+      "id": "sv02-107-fr",
+      "localId": "107",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Colossinge",
+      "rarity": "Peu Commune",
+      "dexId": 57,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/107/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-107"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "sv02-108-fr",
+      "localId": "108",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Tauros de Paldea",
+      "rarity": "Peu Commune",
+      "dexId": 128,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/108/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-108"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "sv02-109-fr",
+      "localId": "109",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Simularbre",
+      "rarity": "Peu Commune",
+      "dexId": 185,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/109/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-109"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Jerky"
+      }
+    },
+    {
+      "id": "sv02-110-fr",
+      "localId": "110",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Embrylex",
+      "rarity": "Commune",
+      "dexId": 246,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/110/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-110"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Haru Akasaka"
+      }
+    },
+    {
+      "id": "sv02-111-fr",
+      "localId": "111",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Ymphect",
+      "rarity": "Peu Commune",
+      "dexId": 247,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/111/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-111"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Shigenori Negishi"
+      }
+    },
+    {
+      "id": "sv02-112-fr",
+      "localId": "112",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Makuhita",
+      "rarity": "Commune",
+      "dexId": 296,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/112/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-112"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Kurata So"
+      }
+    },
+    {
+      "id": "sv02-113-fr",
+      "localId": "113",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Hariyama",
+      "rarity": "Rare",
+      "dexId": 297,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/113/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-113"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Hasuno"
+      }
+    },
+    {
+      "id": "sv02-114-fr",
+      "localId": "114",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Cradopaud",
+      "rarity": "Commune",
+      "dexId": 453,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/114/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-114"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "kawayoo"
+      }
+    },
+    {
+      "id": "sv02-115-fr",
+      "localId": "115",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Coatox",
+      "rarity": "Peu Commune",
+      "dexId": 454,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/115/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-115"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Yuya Oka"
+      }
+    },
+    {
+      "id": "sv02-116-fr",
+      "localId": "116",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Rocabot",
+      "rarity": "Commune",
+      "dexId": 744,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/116/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-116"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "0313"
+      }
+    },
+    {
+      "id": "sv02-117-fr",
+      "localId": "117",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Lougaroc-ex",
+      "rarity": "Double rare",
+      "dexId": 745,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/117/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-117"
+      },
+      "meta": {
+        "hp": 260,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "kawayoo"
+      }
+    },
+    {
+      "id": "sv02-118-fr",
+      "localId": "118",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Quartermac",
+      "rarity": "Peu Commune",
+      "dexId": 766,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/118/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-118"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Jerky"
+      }
+    },
+    {
+      "id": "sv02-119-fr",
+      "localId": "119",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Hexadron",
+      "rarity": "Commune",
+      "dexId": 870,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/119/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-119"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "kurumitsu"
+      }
+    },
+    {
+      "id": "sv02-120-fr",
+      "localId": "120",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Selutin",
+      "rarity": "Commune",
+      "dexId": 932,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/120/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-120"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "yuu"
+      }
+    },
+    {
+      "id": "sv02-121-fr",
+      "localId": "121",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Selutin",
+      "rarity": "Commune",
+      "dexId": 932,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/121/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-121"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "sv02-122-fr",
+      "localId": "122",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Amassel",
+      "rarity": "Peu Commune",
+      "dexId": 933,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/122/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-122"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "GIDORA"
+      }
+    },
+    {
+      "id": "sv02-123-fr",
+      "localId": "123",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Gigansel",
+      "rarity": "Rare",
+      "dexId": 934,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/123/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-123"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Anesaki Dynamic"
+      }
+    },
+    {
+      "id": "sv02-124-fr",
+      "localId": "124",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Germéclat",
+      "rarity": "Commune",
+      "dexId": 969,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/124/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-124"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Mizue"
+      }
+    },
+    {
+      "id": "sv02-125-fr",
+      "localId": "125",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Germéclat",
+      "rarity": "Commune",
+      "dexId": 969,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/125/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-125"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Sekio"
+      }
+    },
+    {
+      "id": "sv02-126-fr",
+      "localId": "126",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Floréclat",
+      "rarity": "Rare",
+      "dexId": 970,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/126/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-126"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "sv02-127-fr",
+      "localId": "127",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Dinglu-ex",
+      "rarity": "Double rare",
+      "dexId": 1003,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/127/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-127"
+      },
+      "meta": {
+        "hp": 240,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sv02-128-fr",
+      "localId": "128",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Axoloto de Paldea",
+      "rarity": "Commune",
+      "dexId": 194,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/128/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-128"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "sv02-129-fr",
+      "localId": "129",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Axoloto de Paldea",
+      "rarity": "Commune",
+      "dexId": 194,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/129/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-129"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Saya Tsuruta"
+      }
+    },
+    {
+      "id": "sv02-130-fr",
+      "localId": "130",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Terraiste de Paldea-ex",
+      "rarity": "Double rare",
+      "dexId": 980,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/130/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-130"
+      },
+      "meta": {
+        "hp": 280,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "PLANETA Mochizuki"
+      }
+    },
+    {
+      "id": "sv02-131-fr",
+      "localId": "131",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Cornèbre",
+      "rarity": "Commune",
+      "dexId": 198,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/131/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-131"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Teeziro"
+      }
+    },
+    {
+      "id": "sv02-132-fr",
+      "localId": "132",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Corboss",
+      "rarity": "Peu Commune",
+      "dexId": 430,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/132/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-132"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Nisota Niso"
+      }
+    },
+    {
+      "id": "sv02-133-fr",
+      "localId": "133",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Farfuret",
+      "rarity": "Commune",
+      "dexId": 215,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/133/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-133"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "sv02-134-fr",
+      "localId": "134",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Dimoret",
+      "rarity": "Rare",
+      "dexId": 461,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/134/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-134"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "saino misaki"
+      }
+    },
+    {
+      "id": "sv02-135-fr",
+      "localId": "135",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Tyranocif",
+      "rarity": "Rare",
+      "dexId": 248,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/135/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-135"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "hncl"
+      }
+    },
+    {
+      "id": "sv02-136-fr",
+      "localId": "136",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Ténéfix",
+      "rarity": "Rare",
+      "dexId": 302,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/136/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-136"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Nagomi Nijo"
+      }
+    },
+    {
+      "id": "sv02-137-fr",
+      "localId": "137",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Séviper",
+      "rarity": "Peu Commune",
+      "dexId": 336,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/137/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-137"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Nisota Niso"
+      }
+    },
+    {
+      "id": "sv02-138-fr",
+      "localId": "138",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Solochi",
+      "rarity": "Commune",
+      "dexId": 633,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/138/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-138"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Narumi Sato"
+      }
+    },
+    {
+      "id": "sv02-139-fr",
+      "localId": "139",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Diamat",
+      "rarity": "Peu Commune",
+      "dexId": 634,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/139/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-139"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "nagimiso"
+      }
+    },
+    {
+      "id": "sv02-140-fr",
+      "localId": "140",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Trioxhydre",
+      "rarity": "Rare",
+      "dexId": 635,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/140/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-140"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Teeziro"
+      }
+    },
+    {
+      "id": "sv02-141-fr",
+      "localId": "141",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Grondogue",
+      "rarity": "Commune",
+      "dexId": 942,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/141/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-141"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "DOM"
+      }
+    },
+    {
+      "id": "sv02-142-fr",
+      "localId": "142",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Grondogue",
+      "rarity": "Commune",
+      "dexId": 942,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/142/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-142"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Shibuzoh."
+      }
+    },
+    {
+      "id": "sv02-143-fr",
+      "localId": "143",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Dogrino",
+      "rarity": "Peu Commune",
+      "dexId": 943,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/143/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-143"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Souichirou Gunjima"
+      }
+    },
+    {
+      "id": "sv02-144-fr",
+      "localId": "144",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Gribouraigne",
+      "rarity": "Commune",
+      "dexId": 944,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/144/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-144"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Akira Komayama"
+      }
+    },
+    {
+      "id": "sv02-145-fr",
+      "localId": "145",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Gribouraigne",
+      "rarity": "Commune",
+      "dexId": 944,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/145/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-145"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Anesaki Dynamic"
+      }
+    },
+    {
+      "id": "sv02-146-fr",
+      "localId": "146",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Tag-Tag",
+      "rarity": "Peu Commune",
+      "dexId": 945,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/146/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-146"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Souichirou Gunjima"
+      }
+    },
+    {
+      "id": "sv02-147-fr",
+      "localId": "147",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Lestombaile",
+      "rarity": "Peu Commune",
+      "dexId": 962,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/147/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-147"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Sekio"
+      }
+    },
+    {
+      "id": "sv02-148-fr",
+      "localId": "148",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Corvaillus",
+      "rarity": "Peu Commune",
+      "dexId": 823,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/148/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-148"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "Scav"
+      }
+    },
+    {
+      "id": "sv02-149-fr",
+      "localId": "149",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Charibari",
+      "rarity": "Commune",
+      "dexId": 878,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/149/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-149"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "Oswaldo KATO"
+      }
+    },
+    {
+      "id": "sv02-150-fr",
+      "localId": "150",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Pachyradjah-ex",
+      "rarity": "Double rare",
+      "dexId": 879,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/150/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-150"
+      },
+      "meta": {
+        "hp": 300,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "Uta"
+      }
+    },
+    {
+      "id": "sv02-151-fr",
+      "localId": "151",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Ferdeter",
+      "rarity": "Rare",
+      "dexId": 968,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/151/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-151"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "Hitoshi Ariga"
+      }
+    },
+    {
+      "id": "sv02-152-fr",
+      "localId": "152",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Sonistrelle",
+      "rarity": "Commune",
+      "dexId": 714,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/152/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-152"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "chibi"
+      }
+    },
+    {
+      "id": "sv02-153-fr",
+      "localId": "153",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Bruyverne-ex",
+      "rarity": "Double rare",
+      "dexId": 715,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/153/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-153"
+      },
+      "meta": {
+        "hp": 260,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Nisota Niso"
+      }
+    },
+    {
+      "id": "sv02-154-fr",
+      "localId": "154",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Girafarig",
+      "rarity": "Commune",
+      "dexId": 203,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/154/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-154"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "kirisAki"
+      }
+    },
+    {
+      "id": "sv02-155-fr",
+      "localId": "155",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Farigiraf",
+      "rarity": "Peu Commune",
+      "dexId": 981,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/155/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-155"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "sv02-156-fr",
+      "localId": "156",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Insolourdo",
+      "rarity": "Commune",
+      "dexId": 206,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/156/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-156"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Nagomi Nijo"
+      }
+    },
+    {
+      "id": "sv02-157-fr",
+      "localId": "157",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Deusolourdo",
+      "rarity": "Peu Commune",
+      "dexId": 982,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/157/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-157"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Mina Nakai"
+      }
+    },
+    {
+      "id": "sv02-158-fr",
+      "localId": "158",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Goélise",
+      "rarity": "Commune",
+      "dexId": 278,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/158/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-158"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "sv02-159-fr",
+      "localId": "159",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Bekipan",
+      "rarity": "Peu Commune",
+      "dexId": 279,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/159/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-159"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Shinya Komatsu"
+      }
+    },
+    {
+      "id": "sv02-160-fr",
+      "localId": "160",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Parecool",
+      "rarity": "Commune",
+      "dexId": 287,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/160/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-160"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Shigenori Negishi"
+      }
+    },
+    {
+      "id": "sv02-161-fr",
+      "localId": "161",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Vigoroth",
+      "rarity": "Peu Commune",
+      "dexId": 288,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/161/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-161"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "GIDORA"
+      }
+    },
+    {
+      "id": "sv02-162-fr",
+      "localId": "162",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Monaflèmit",
+      "rarity": "Rare",
+      "dexId": 289,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/162/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-162"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Yuya Oka"
+      }
+    },
+    {
+      "id": "sv02-163-fr",
+      "localId": "163",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Passerouge",
+      "rarity": "Commune",
+      "dexId": 661,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/163/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-163"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "sui"
+      }
+    },
+    {
+      "id": "sv02-164-fr",
+      "localId": "164",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Minisange",
+      "rarity": "Commune",
+      "dexId": 821,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/164/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-164"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Naoki Saito"
+      }
+    },
+    {
+      "id": "sv02-165-fr",
+      "localId": "165",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Bleuseille",
+      "rarity": "Peu Commune",
+      "dexId": 822,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/165/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-165"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "sui"
+      }
+    },
+    {
+      "id": "sv02-166-fr",
+      "localId": "166",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Compagnol",
+      "rarity": "Commune",
+      "dexId": 924,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/166/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-166"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Oswaldo KATO"
+      }
+    },
+    {
+      "id": "sv02-167-fr",
+      "localId": "167",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Compagnol",
+      "rarity": "Commune",
+      "dexId": 924,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/167/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-167"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Sekio"
+      }
+    },
+    {
+      "id": "sv02-168-fr",
+      "localId": "168",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Famignol",
+      "rarity": "Peu Commune",
+      "dexId": 925,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/168/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-168"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Saya Tsuruta"
+      }
+    },
+    {
+      "id": "sv02-169-fr",
+      "localId": "169",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Tapatoès-ex",
+      "rarity": "Double rare",
+      "dexId": 931,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/169/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-169"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "PLANETA Mochizuki"
+      }
+    },
+    {
+      "id": "sv02-170-fr",
+      "localId": "170",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Flamenroule",
+      "rarity": "Peu Commune",
+      "dexId": 973,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/170/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-170"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "nagimiso"
+      }
+    },
+    {
+      "id": "sv02-171-fr",
+      "localId": "171",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Cuencia",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/171/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-171"
+      },
+      "meta": {
+        "illustrator": "Oswaldo KATO"
+      }
+    },
+    {
+      "id": "sv02-172-fr",
+      "localId": "172",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Ordres du Boss",
+      "rarity": "Rare",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/172/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-172"
+      },
+      "meta": {
+        "illustrator": "NC Empire"
+      }
+    },
+    {
+      "id": "sv02-173-fr",
+      "localId": "173",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Amulette Bravoure",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/173/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-173"
+      },
+      "meta": {
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "sv02-174-fr",
+      "localId": "174",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Montagne Enneigée de Désastre",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/174/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-174"
+      },
+      "meta": {
+        "illustrator": "AYUMI ODASHIMA"
+      }
+    },
+    {
+      "id": "sv02-175-fr",
+      "localId": "175",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Terres Arides de Désastre",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/175/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-175"
+      },
+      "meta": {
+        "illustrator": "AYUMI ODASHIMA"
+      }
+    },
+    {
+      "id": "sv02-176-fr",
+      "localId": "176",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Ceinture Choix",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/176/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-176"
+      },
+      "meta": {
+        "illustrator": "Studio Bora Inc."
+      }
+    },
+    {
+      "id": "sv02-177-fr",
+      "localId": "177",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Clavel",
+      "rarity": "Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/177/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-177"
+      },
+      "meta": {
+        "illustrator": "Hitoshi Ariga"
+      }
+    },
+    {
+      "id": "sv02-178-fr",
+      "localId": "178",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Drone Livreur",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/178/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-178"
+      },
+      "meta": {
+        "illustrator": "inose yukie"
+      }
+    },
+    {
+      "id": "sv02-179-fr",
+      "localId": "179",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Élige",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/179/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-179"
+      },
+      "meta": {
+        "illustrator": "yuu"
+      }
+    },
+    {
+      "id": "sv02-180-fr",
+      "localId": "180",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Albert",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/180/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-180"
+      },
+      "meta": {
+        "illustrator": "Ryuta Fuse"
+      }
+    },
+    {
+      "id": "sv02-181-fr",
+      "localId": "181",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Combat au Lait",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/181/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-181"
+      },
+      "meta": {
+        "illustrator": "Ayaka Yoshida"
+      }
+    },
+    {
+      "id": "sv02-182-fr",
+      "localId": "182",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Brome",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/182/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-182"
+      },
+      "meta": {
+        "illustrator": "Akira Komayama"
+      }
+    },
+    {
+      "id": "sv02-183-fr",
+      "localId": "183",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Super Ball",
+      "rarity": "Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/183/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-183"
+      },
+      "meta": {
+        "illustrator": "Studio Bora Inc."
+      }
+    },
+    {
+      "id": "sv02-184-fr",
+      "localId": "184",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Grusha",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/184/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-184"
+      },
+      "meta": {
+        "illustrator": "GIDORA"
+      }
+    },
+    {
+      "id": "sv02-185-fr",
+      "localId": "185",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Mashynn",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/185/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-185"
+      },
+      "meta": {
+        "illustrator": "Sanosuke Sakuma"
+      }
+    },
+    {
+      "id": "sv02-186-fr",
+      "localId": "186",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Studio d'Entraînement",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/186/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-186"
+      },
+      "meta": {
+        "illustrator": "AYUMI ODASHIMA"
+      }
+    },
+    {
+      "id": "sv02-187-fr",
+      "localId": "187",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Saguaro",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/187/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-187"
+      },
+      "meta": {
+        "illustrator": "nagimiso"
+      }
+    },
+    {
+      "id": "sv02-188-fr",
+      "localId": "188",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Méga Canne",
+      "rarity": "Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/188/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-188"
+      },
+      "meta": {
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "sv02-189-fr",
+      "localId": "189",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Récupération d'Énergie Supérieure",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/189/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-189"
+      },
+      "meta": {
+        "illustrator": "Studio Bora Inc."
+      }
+    },
+    {
+      "id": "sv02-190-fr",
+      "localId": "190",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Énergie Propulsion",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/190/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-190"
+      },
+      "meta": {}
+    },
+    {
+      "id": "sv02-191-fr",
+      "localId": "191",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Énergie Lumineuse",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/191/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-191"
+      },
+      "meta": {}
+    },
+    {
+      "id": "sv02-192-fr",
+      "localId": "192",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Énergie Inversion",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/192/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-192"
+      },
+      "meta": {}
+    },
+    {
+      "id": "sv02-193-fr",
+      "localId": "193",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Énergie Thérapeutique",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/193/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-193"
+      },
+      "meta": {}
+    },
+    {
+      "id": "sv02-194-fr",
+      "localId": "194",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Scarhino",
+      "rarity": "Illustration rare",
+      "dexId": 214,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/194/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-194"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Kurata So"
+      }
+    },
+    {
+      "id": "sv02-195-fr",
+      "localId": "195",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Tropius",
+      "rarity": "Illustration rare",
+      "dexId": 357,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/195/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-195"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Jerky"
+      }
+    },
+    {
+      "id": "sv02-196-fr",
+      "localId": "196",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Poussacha",
+      "rarity": "Illustration rare",
+      "dexId": 906,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/196/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-196"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "sv02-197-fr",
+      "localId": "197",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Matourgeon",
+      "rarity": "Illustration rare",
+      "dexId": 907,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/197/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-197"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "sv02-198-fr",
+      "localId": "198",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Virovent",
+      "rarity": "Illustration rare",
+      "dexId": 946,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/198/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-198"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "sowsow"
+      }
+    },
+    {
+      "id": "sv02-199-fr",
+      "localId": "199",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Braisillon",
+      "rarity": "Illustration rare",
+      "dexId": 662,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/199/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-199"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Atsushi Furusawa"
+      }
+    },
+    {
+      "id": "sv02-200-fr",
+      "localId": "200",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Némélios",
+      "rarity": "Illustration rare",
+      "dexId": 668,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/200/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-200"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Po-Suzuki"
+      }
+    },
+    {
+      "id": "sv02-201-fr",
+      "localId": "201",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Chochodile",
+      "rarity": "Illustration rare",
+      "dexId": 909,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/201/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-201"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "kantaro"
+      }
+    },
+    {
+      "id": "sv02-202-fr",
+      "localId": "202",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Crocogril",
+      "rarity": "Illustration rare",
+      "dexId": 910,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/202/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-202"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "kantaro"
+      }
+    },
+    {
+      "id": "sv02-203-fr",
+      "localId": "203",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Magicarpe",
+      "rarity": "Illustration rare",
+      "dexId": 129,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/203/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-203"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Shinji Kanda"
+      }
+    },
+    {
+      "id": "sv02-204-fr",
+      "localId": "204",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Marill",
+      "rarity": "Illustration rare",
+      "dexId": 183,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/204/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-204"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Atsuya Uki"
+      }
+    },
+    {
+      "id": "sv02-205-fr",
+      "localId": "205",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Bekaglaçon",
+      "rarity": "Illustration rare",
+      "dexId": 875,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/205/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-205"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Nelnal"
+      }
+    },
+    {
+      "id": "sv02-206-fr",
+      "localId": "206",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Coiffeton",
+      "rarity": "Illustration rare",
+      "dexId": 912,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/206/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-206"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Souichirou Gunjima"
+      }
+    },
+    {
+      "id": "sv02-207-fr",
+      "localId": "207",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Canarbello",
+      "rarity": "Illustration rare",
+      "dexId": 913,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/207/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-207"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Souichirou Gunjima"
+      }
+    },
+    {
+      "id": "sv02-208-fr",
+      "localId": "208",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Frigodo",
+      "rarity": "Illustration rare",
+      "dexId": 996,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/208/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-208"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Tomokazu Komiya"
+      }
+    },
+    {
+      "id": "sv02-209-fr",
+      "localId": "209",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Cryodo",
+      "rarity": "Illustration rare",
+      "dexId": 997,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/209/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-209"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Tomokazu Komiya"
+      }
+    },
+    {
+      "id": "sv02-210-fr",
+      "localId": "210",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Glaivodo",
+      "rarity": "Illustration rare",
+      "dexId": 998,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/210/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-210"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Tomokazu Komiya"
+      }
+    },
+    {
+      "id": "sv02-211-fr",
+      "localId": "211",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Raichu",
+      "rarity": "Illustration rare",
+      "dexId": 26,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/211/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-211"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Toshinao Aoki"
+      }
+    },
+    {
+      "id": "sv02-212-fr",
+      "localId": "212",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Magirêve",
+      "rarity": "Illustration rare",
+      "dexId": 429,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/212/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-212"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "aoki"
+      }
+    },
+    {
+      "id": "sv02-213-fr",
+      "localId": "213",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Mesmérella",
+      "rarity": "Illustration rare",
+      "dexId": 575,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/213/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-213"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "SIE NANAHARA"
+      }
+    },
+    {
+      "id": "sv02-214-fr",
+      "localId": "214",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Bacabouh",
+      "rarity": "Illustration rare",
+      "dexId": 769,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/214/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-214"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Teeziro"
+      }
+    },
+    {
+      "id": "sv02-215-fr",
+      "localId": "215",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Bérasca",
+      "rarity": "Illustration rare",
+      "dexId": 954,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/215/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-215"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "nagimiso"
+      }
+    },
+    {
+      "id": "sv02-216-fr",
+      "localId": "216",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Forgerette",
+      "rarity": "Illustration rare",
+      "dexId": 957,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/216/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-216"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Tika Matsuno"
+      }
+    },
+    {
+      "id": "sv02-217-fr",
+      "localId": "217",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Forgella",
+      "rarity": "Illustration rare",
+      "dexId": 958,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/217/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-217"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Tika Matsuno"
+      }
+    },
+    {
+      "id": "sv02-218-fr",
+      "localId": "218",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Tauros de Paldea",
+      "rarity": "Illustration rare",
+      "dexId": 128,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/218/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-218"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Anesaki Dynamic"
+      }
+    },
+    {
+      "id": "sv02-219-fr",
+      "localId": "219",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Simularbre",
+      "rarity": "Illustration rare",
+      "dexId": 185,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/219/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-219"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Narumi Sato"
+      }
+    },
+    {
+      "id": "sv02-220-fr",
+      "localId": "220",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Selutin",
+      "rarity": "Illustration rare",
+      "dexId": 932,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/220/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-220"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Ryota Murayama"
+      }
+    },
+    {
+      "id": "sv02-221-fr",
+      "localId": "221",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Axoloto de Paldea",
+      "rarity": "Illustration rare",
+      "dexId": 194,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/221/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-221"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Miki Tanaka"
+      }
+    },
+    {
+      "id": "sv02-222-fr",
+      "localId": "222",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Tyranocif",
+      "rarity": "Illustration rare",
+      "dexId": 248,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/222/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-222"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Nurikabe"
+      }
+    },
+    {
+      "id": "sv02-223-fr",
+      "localId": "223",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Tag-Tag",
+      "rarity": "Illustration rare",
+      "dexId": 945,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/223/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-223"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Oswaldo KATO"
+      }
+    },
+    {
+      "id": "sv02-224-fr",
+      "localId": "224",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Ferdeter",
+      "rarity": "Illustration rare",
+      "dexId": 968,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/224/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-224"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "OKACHEKE"
+      }
+    },
+    {
+      "id": "sv02-225-fr",
+      "localId": "225",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Minisange",
+      "rarity": "Illustration rare",
+      "dexId": 821,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/225/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-225"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "GOSSAN"
+      }
+    },
+    {
+      "id": "sv02-226-fr",
+      "localId": "226",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Famignol",
+      "rarity": "Illustration rare",
+      "dexId": 925,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/226/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-226"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Mizue"
+      }
+    },
+    {
+      "id": "sv02-227-fr",
+      "localId": "227",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Flamenroule",
+      "rarity": "Illustration rare",
+      "dexId": 973,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/227/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-227"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Shibuzoh."
+      }
+    },
+    {
+      "id": "sv02-228-fr",
+      "localId": "228",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Farigiraf",
+      "rarity": "Illustration rare",
+      "dexId": 981,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/228/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-228"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Mina Nakai"
+      }
+    },
+    {
+      "id": "sv02-229-fr",
+      "localId": "229",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Deusolourdo",
+      "rarity": "Illustration rare",
+      "dexId": 982,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/229/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-229"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Saya Tsuruta"
+      }
+    },
+    {
+      "id": "sv02-230-fr",
+      "localId": "230",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Foretress-ex",
+      "rarity": "Ultra Rare",
+      "dexId": 205,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/230/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-230"
+      },
+      "meta": {
+        "hp": 270,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sv02-231-fr",
+      "localId": "231",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Miascarade-ex",
+      "rarity": "Ultra Rare",
+      "dexId": 908,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/231/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-231"
+      },
+      "meta": {
+        "hp": 310,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sv02-232-fr",
+      "localId": "232",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Chongjian-ex",
+      "rarity": "Ultra Rare",
+      "dexId": 1001,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/232/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-232"
+      },
+      "meta": {
+        "hp": 230,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sv02-233-fr",
+      "localId": "233",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Flâmigator-ex",
+      "rarity": "Ultra Rare",
+      "dexId": 911,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/233/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-233"
+      },
+      "meta": {
+        "hp": 340,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sv02-234-fr",
+      "localId": "234",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Yuyu-ex",
+      "rarity": "Ultra Rare",
+      "dexId": 1004,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/234/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-234"
+      },
+      "meta": {
+        "hp": 190,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "PLANETA Yamashita"
+      }
+    },
+    {
+      "id": "sv02-235-fr",
+      "localId": "235",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Palmaval-ex",
+      "rarity": "Ultra Rare",
+      "dexId": 914,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/235/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-235"
+      },
+      "meta": {
+        "hp": 320,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sv02-236-fr",
+      "localId": "236",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Baojian-ex",
+      "rarity": "Ultra Rare",
+      "dexId": 1002,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/236/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-236"
+      },
+      "meta": {
+        "hp": 220,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "aky CG Works"
+      }
+    },
+    {
+      "id": "sv02-237-fr",
+      "localId": "237",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Ampibidou-ex",
+      "rarity": "Ultra Rare",
+      "dexId": 939,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/237/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-237"
+      },
+      "meta": {
+        "hp": 280,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "PLANETA Yamashita"
+      }
+    },
+    {
+      "id": "sv02-238-fr",
+      "localId": "238",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Roigada-ex",
+      "rarity": "Ultra Rare",
+      "dexId": 199,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/238/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-238"
+      },
+      "meta": {
+        "hp": 270,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sv02-239-fr",
+      "localId": "239",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Dedenne-ex",
+      "rarity": "Ultra Rare",
+      "dexId": 702,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/239/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-239"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "aky CG Works"
+      }
+    },
+    {
+      "id": "sv02-240-fr",
+      "localId": "240",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Forgelina-ex",
+      "rarity": "Ultra Rare",
+      "dexId": 959,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/240/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-240"
+      },
+      "meta": {
+        "hp": 300,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "takuyoa"
+      }
+    },
+    {
+      "id": "sv02-241-fr",
+      "localId": "241",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Lougaroc-ex",
+      "rarity": "Ultra Rare",
+      "dexId": 745,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/241/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-241"
+      },
+      "meta": {
+        "hp": 260,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Ayaka Yoshida"
+      }
+    },
+    {
+      "id": "sv02-242-fr",
+      "localId": "242",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Courrousinge-ex",
+      "rarity": "Ultra Rare",
+      "dexId": 979,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/242/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-242"
+      },
+      "meta": {
+        "hp": 320,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "PLANETA Hiiragi"
+      }
+    },
+    {
+      "id": "sv02-243-fr",
+      "localId": "243",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Dinglu-ex",
+      "rarity": "Ultra Rare",
+      "dexId": 1003,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/243/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-243"
+      },
+      "meta": {
+        "hp": 240,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sv02-244-fr",
+      "localId": "244",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Terraiste de Paldea-ex",
+      "rarity": "Ultra Rare",
+      "dexId": 980,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/244/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-244"
+      },
+      "meta": {
+        "hp": 280,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "PLANETA Mochizuki"
+      }
+    },
+    {
+      "id": "sv02-245-fr",
+      "localId": "245",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Pachyradjah-ex",
+      "rarity": "Ultra Rare",
+      "dexId": 879,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/245/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-245"
+      },
+      "meta": {
+        "hp": 300,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "Eske Yoshinob"
+      }
+    },
+    {
+      "id": "sv02-246-fr",
+      "localId": "246",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Bruyverne-ex",
+      "rarity": "Ultra Rare",
+      "dexId": 715,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/246/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-246"
+      },
+      "meta": {
+        "hp": 260,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Eske Yoshinob"
+      }
+    },
+    {
+      "id": "sv02-247-fr",
+      "localId": "247",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Tapatoès-ex",
+      "rarity": "Ultra Rare",
+      "dexId": 931,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/247/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-247"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "PLANETA Mochizuki"
+      }
+    },
+    {
+      "id": "sv02-248-fr",
+      "localId": "248",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Ordres du Boss",
+      "rarity": "Ultra Rare",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/248/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-248"
+      },
+      "meta": {
+        "illustrator": "Hideki Ishikawa"
+      }
+    },
+    {
+      "id": "sv02-249-fr",
+      "localId": "249",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Clavel",
+      "rarity": "Ultra Rare",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/249/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-249"
+      },
+      "meta": {
+        "illustrator": "Sanosuke Sakuma"
+      }
+    },
+    {
+      "id": "sv02-250-fr",
+      "localId": "250",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Élige",
+      "rarity": "Ultra Rare",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/250/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-250"
+      },
+      "meta": {
+        "illustrator": "yuu"
+      }
+    },
+    {
+      "id": "sv02-251-fr",
+      "localId": "251",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Albert",
+      "rarity": "Ultra Rare",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/251/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-251"
+      },
+      "meta": {
+        "illustrator": "Ryuta Fuse"
+      }
+    },
+    {
+      "id": "sv02-252-fr",
+      "localId": "252",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Brome",
+      "rarity": "Ultra Rare",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/252/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-252"
+      },
+      "meta": {
+        "illustrator": "kantaro"
+      }
+    },
+    {
+      "id": "sv02-253-fr",
+      "localId": "253",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Grusha",
+      "rarity": "Ultra Rare",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/253/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-253"
+      },
+      "meta": {
+        "illustrator": "GIDORA"
+      }
+    },
+    {
+      "id": "sv02-254-fr",
+      "localId": "254",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Mashynn",
+      "rarity": "Ultra Rare",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/254/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-254"
+      },
+      "meta": {
+        "illustrator": "Sanosuke Sakuma"
+      }
+    },
+    {
+      "id": "sv02-255-fr",
+      "localId": "255",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Saguaro",
+      "rarity": "Ultra Rare",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/255/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-255"
+      },
+      "meta": {
+        "illustrator": "nagimiso"
+      }
+    },
+    {
+      "id": "sv02-256-fr",
+      "localId": "256",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Miascarade-ex",
+      "rarity": "Illustration spéciale rare",
+      "dexId": 908,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/256/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-256"
+      },
+      "meta": {
+        "hp": 310,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "sv02-257-fr",
+      "localId": "257",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Chongjian-ex",
+      "rarity": "Illustration spéciale rare",
+      "dexId": 1001,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/257/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-257"
+      },
+      "meta": {
+        "hp": 230,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "takuyoa"
+      }
+    },
+    {
+      "id": "sv02-258-fr",
+      "localId": "258",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Flâmigator-ex",
+      "rarity": "Illustration spéciale rare",
+      "dexId": 911,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/258/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-258"
+      },
+      "meta": {
+        "hp": 340,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "kantaro"
+      }
+    },
+    {
+      "id": "sv02-259-fr",
+      "localId": "259",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Yuyu-ex",
+      "rarity": "Illustration spéciale rare",
+      "dexId": 1004,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/259/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-259"
+      },
+      "meta": {
+        "hp": 190,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "AKIRA EGAWA"
+      }
+    },
+    {
+      "id": "sv02-260-fr",
+      "localId": "260",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Palmaval-ex",
+      "rarity": "Illustration spéciale rare",
+      "dexId": 914,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/260/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-260"
+      },
+      "meta": {
+        "hp": 320,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Souichirou Gunjima"
+      }
+    },
+    {
+      "id": "sv02-261-fr",
+      "localId": "261",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Baojian-ex",
+      "rarity": "Illustration spéciale rare",
+      "dexId": 1002,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/261/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-261"
+      },
+      "meta": {
+        "hp": 220,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "kodama"
+      }
+    },
+    {
+      "id": "sv02-262-fr",
+      "localId": "262",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Forgelina-ex",
+      "rarity": "Illustration spéciale rare",
+      "dexId": 959,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/262/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-262"
+      },
+      "meta": {
+        "hp": 300,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Tika Matsuno"
+      }
+    },
+    {
+      "id": "sv02-263-fr",
+      "localId": "263",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Dinglu-ex",
+      "rarity": "Illustration spéciale rare",
+      "dexId": 1003,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/263/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-263"
+      },
+      "meta": {
+        "hp": 240,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "KEIICHIRO ITO"
+      }
+    },
+    {
+      "id": "sv02-264-fr",
+      "localId": "264",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Tapatoès-ex",
+      "rarity": "Illustration spéciale rare",
+      "dexId": 931,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/264/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-264"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Amelicart"
+      }
+    },
+    {
+      "id": "sv02-265-fr",
+      "localId": "265",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Ordres du Boss",
+      "rarity": "Illustration spéciale rare",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/265/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-265"
+      },
+      "meta": {
+        "illustrator": "hncl"
+      }
+    },
+    {
+      "id": "sv02-266-fr",
+      "localId": "266",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Élige",
+      "rarity": "Illustration spéciale rare",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/266/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-266"
+      },
+      "meta": {
+        "illustrator": "GIDORA"
+      }
+    },
+    {
+      "id": "sv02-267-fr",
+      "localId": "267",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Brome",
+      "rarity": "Illustration spéciale rare",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/267/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-267"
+      },
+      "meta": {
+        "illustrator": "KIYOTAKA OSHIYAMA"
+      }
+    },
+    {
+      "id": "sv02-268-fr",
+      "localId": "268",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Grusha",
+      "rarity": "Illustration spéciale rare",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/268/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-268"
+      },
+      "meta": {
+        "illustrator": "DOM"
+      }
+    },
+    {
+      "id": "sv02-269-fr",
+      "localId": "269",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Mashynn",
+      "rarity": "Illustration spéciale rare",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/269/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-269"
+      },
+      "meta": {
+        "illustrator": "kirisAki"
+      }
+    },
+    {
+      "id": "sv02-270-fr",
+      "localId": "270",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Saguaro",
+      "rarity": "Illustration spéciale rare",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/270/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-270"
+      },
+      "meta": {
+        "illustrator": "Sanosuke Sakuma"
+      }
+    },
+    {
+      "id": "sv02-271-fr",
+      "localId": "271",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Miascarade-ex",
+      "rarity": "Hyper rare",
+      "dexId": 908,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/271/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-271"
+      },
+      "meta": {
+        "hp": 310,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sv02-272-fr",
+      "localId": "272",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Flâmigator-ex",
+      "rarity": "Hyper rare",
+      "dexId": 911,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/272/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-272"
+      },
+      "meta": {
+        "hp": 340,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sv02-273-fr",
+      "localId": "273",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Palmaval-ex",
+      "rarity": "Hyper rare",
+      "dexId": 914,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/273/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-273"
+      },
+      "meta": {
+        "hp": 320,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sv02-274-fr",
+      "localId": "274",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Baojian-ex",
+      "rarity": "Hyper rare",
+      "dexId": 1002,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/274/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-274"
+      },
+      "meta": {
+        "hp": 220,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "aky CG Works"
+      }
+    },
+    {
+      "id": "sv02-275-fr",
+      "localId": "275",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Dinglu-ex",
+      "rarity": "Hyper rare",
+      "dexId": 1003,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/275/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-275"
+      },
+      "meta": {
+        "hp": 240,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sv02-276-fr",
+      "localId": "276",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Méga Canne",
+      "rarity": "Hyper rare",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/276/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-276"
+      },
+      "meta": {
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "sv02-277-fr",
+      "localId": "277",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Récupération d'Énergie Supérieure",
+      "rarity": "Hyper rare",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/277/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-277"
+      },
+      "meta": {
+        "illustrator": "Studio Bora Inc."
+      }
+    },
+    {
+      "id": "sv02-278-fr",
+      "localId": "278",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Énergie Grass de base",
+      "rarity": "Hyper rare",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/278/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-278"
+      },
+      "meta": {
+        "types": [
+          "Plante"
+        ]
+      }
+    },
+    {
+      "id": "sv02-279-fr",
+      "localId": "279",
+      "setId": "sv02",
+      "language": "fr",
+      "name": "Énergie Water de base",
+      "rarity": "Hyper rare",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/sv/sv02/279/high.png",
+      "externalIds": {
+        "tcgdex": "sv02-279"
+      },
+      "meta": {
+        "types": [
+          "Eau"
+        ]
+      }
+    }
+  ]
+}

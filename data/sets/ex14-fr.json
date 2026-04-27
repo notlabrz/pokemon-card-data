@@ -1,0 +1,2772 @@
+{
+  "set": {
+    "id": "ex14",
+    "language": "fr",
+    "name": "EX Gardiens de Cristal",
+    "code": "ex",
+    "releaseDate": "2006-08-30",
+    "totalCards": 100,
+    "logoUrl": "https://assets.tcgdex.net/fr/ex/ex14/logo.png",
+    "symbolUrl": "https://assets.tcgdex.net/univ/ex/ex14/symbol.png",
+    "cardIds": [
+      "ex14-1-fr",
+      "ex14-2-fr",
+      "ex14-3-fr",
+      "ex14-4-fr",
+      "ex14-5-fr",
+      "ex14-6-fr",
+      "ex14-7-fr",
+      "ex14-8-fr",
+      "ex14-9-fr",
+      "ex14-10-fr",
+      "ex14-11-fr",
+      "ex14-12-fr",
+      "ex14-13-fr",
+      "ex14-14-fr",
+      "ex14-15-fr",
+      "ex14-16-fr",
+      "ex14-17-fr",
+      "ex14-18-fr",
+      "ex14-19-fr",
+      "ex14-20-fr",
+      "ex14-21-fr",
+      "ex14-22-fr",
+      "ex14-23-fr",
+      "ex14-24-fr",
+      "ex14-25-fr",
+      "ex14-26-fr",
+      "ex14-27-fr",
+      "ex14-28-fr",
+      "ex14-29-fr",
+      "ex14-30-fr",
+      "ex14-31-fr",
+      "ex14-32-fr",
+      "ex14-33-fr",
+      "ex14-34-fr",
+      "ex14-35-fr",
+      "ex14-36-fr",
+      "ex14-37-fr",
+      "ex14-38-fr",
+      "ex14-39-fr",
+      "ex14-40-fr",
+      "ex14-41-fr",
+      "ex14-42-fr",
+      "ex14-43-fr",
+      "ex14-44-fr",
+      "ex14-45-fr",
+      "ex14-46-fr",
+      "ex14-47-fr",
+      "ex14-48-fr",
+      "ex14-49-fr",
+      "ex14-50-fr",
+      "ex14-51-fr",
+      "ex14-52-fr",
+      "ex14-53-fr",
+      "ex14-54-fr",
+      "ex14-55-fr",
+      "ex14-56-fr",
+      "ex14-57-fr",
+      "ex14-58-fr",
+      "ex14-59-fr",
+      "ex14-60-fr",
+      "ex14-61-fr",
+      "ex14-62-fr",
+      "ex14-63-fr",
+      "ex14-64-fr",
+      "ex14-65-fr",
+      "ex14-66-fr",
+      "ex14-67-fr",
+      "ex14-68-fr",
+      "ex14-69-fr",
+      "ex14-70-fr",
+      "ex14-71-fr",
+      "ex14-72-fr",
+      "ex14-73-fr",
+      "ex14-74-fr",
+      "ex14-75-fr",
+      "ex14-76-fr",
+      "ex14-77-fr",
+      "ex14-78-fr",
+      "ex14-79-fr",
+      "ex14-80-fr",
+      "ex14-81-fr",
+      "ex14-82-fr",
+      "ex14-83-fr",
+      "ex14-84-fr",
+      "ex14-85-fr",
+      "ex14-86-fr",
+      "ex14-87-fr",
+      "ex14-88-fr",
+      "ex14-89-fr",
+      "ex14-90-fr",
+      "ex14-91-fr",
+      "ex14-92-fr",
+      "ex14-93-fr",
+      "ex14-94-fr",
+      "ex14-95-fr",
+      "ex14-96-fr",
+      "ex14-97-fr",
+      "ex14-98-fr",
+      "ex14-99-fr",
+      "ex14-100-fr"
+    ]
+  },
+  "cards": [
+    {
+      "id": "ex14-1-fr",
+      "localId": "1",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Branette",
+      "rarity": "Rare",
+      "dexId": 354,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/1/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-1"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Kyoko Umemoto"
+      }
+    },
+    {
+      "id": "ex14-2-fr",
+      "localId": "2",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Tortank δ",
+      "rarity": "Rare",
+      "dexId": 9,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/2/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-2"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Combat",
+          "Métal"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "ex14-3-fr",
+      "localId": "3",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Camerupt",
+      "rarity": "Rare",
+      "dexId": 323,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/3/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-3"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "ex14-4-fr",
+      "localId": "4",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Dracaufeu δ",
+      "rarity": "Rare",
+      "dexId": 6,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/4/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-4"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Électrique",
+          "Métal"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "ex14-5-fr",
+      "localId": "5",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Triopikeur",
+      "rarity": "Rare",
+      "dexId": 51,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/5/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-5"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Tomokazu Komiya"
+      }
+    },
+    {
+      "id": "ex14-6-fr",
+      "localId": "6",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Ludicolo δ",
+      "rarity": "Rare",
+      "dexId": 272,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/6/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-6"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "ex14-7-fr",
+      "localId": "7",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Lovdisc",
+      "rarity": "Rare",
+      "dexId": 370,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/7/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-7"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Kyoko Umemoto"
+      }
+    },
+    {
+      "id": "ex14-8-fr",
+      "localId": "8",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Elecsprint",
+      "rarity": "Rare",
+      "dexId": 310,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/8/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-8"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Hisao Nakamura"
+      }
+    },
+    {
+      "id": "ex14-9-fr",
+      "localId": "9",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Mysdibule",
+      "rarity": "Rare",
+      "dexId": 303,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/9/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-9"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "ex14-10-fr",
+      "localId": "10",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Tenefix",
+      "rarity": "Rare",
+      "dexId": 302,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/10/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-10"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Yukiko Baba"
+      }
+    },
+    {
+      "id": "ex14-11-fr",
+      "localId": "11",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Avaltout",
+      "rarity": "Rare",
+      "dexId": 317,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/11/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-11"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "ex14-12-fr",
+      "localId": "12",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Tauros",
+      "rarity": "Rare",
+      "dexId": 128,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/12/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-12"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Hajime Kusajima"
+      }
+    },
+    {
+      "id": "ex14-13-fr",
+      "localId": "13",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Grodoudou",
+      "rarity": "Rare",
+      "dexId": 40,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/13/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-13"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "ex14-14-fr",
+      "localId": "14",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Tortank",
+      "rarity": "Rare",
+      "dexId": 9,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/14/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-14"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "ex14-15-fr",
+      "localId": "15",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Cacturne δ",
+      "rarity": "Rare",
+      "dexId": 332,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/15/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-15"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "ex14-16-fr",
+      "localId": "16",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Galifeu",
+      "rarity": "Rare",
+      "dexId": 256,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/16/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-16"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Suwama Chiaki"
+      }
+    },
+    {
+      "id": "ex14-17-fr",
+      "localId": "17",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Teraclope",
+      "rarity": "Rare",
+      "dexId": 356,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/17/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-17"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "ex14-18-fr",
+      "localId": "18",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Rapasdepic δ",
+      "rarity": "Rare",
+      "dexId": 22,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/18/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-18"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "ex14-19-fr",
+      "localId": "19",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Massko δ",
+      "rarity": "Rare",
+      "dexId": 253,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/19/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-19"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "ex14-20-fr",
+      "localId": "20",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Groret",
+      "rarity": "Rare",
+      "dexId": 326,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/20/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-20"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "ex14-21-fr",
+      "localId": "21",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Toudoudou",
+      "rarity": "Rare",
+      "dexId": 174,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/21/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-21"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Miki Tanaka"
+      }
+    },
+    {
+      "id": "ex14-22-fr",
+      "localId": "22",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Krabboss δ",
+      "rarity": "Rare",
+      "dexId": 99,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/22/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-22"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Feu",
+          "Métal"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "ex14-23-fr",
+      "localId": "23",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Ramboum",
+      "rarity": "Rare",
+      "dexId": 294,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/23/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-23"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "ex14-24-fr",
+      "localId": "24",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Flobio",
+      "rarity": "Rare",
+      "dexId": 259,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/24/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-24"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "ex14-25-fr",
+      "localId": "25",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Charmina",
+      "rarity": "Rare",
+      "dexId": 308,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/25/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-25"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "ex14-26-fr",
+      "localId": "26",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Bekipan δ",
+      "rarity": "Rare",
+      "dexId": 279,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/26/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-26"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "ex14-27-fr",
+      "localId": "27",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Laggron",
+      "rarity": "Rare",
+      "dexId": 260,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/27/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-27"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Hisao Nakamura"
+      }
+    },
+    {
+      "id": "ex14-28-fr",
+      "localId": "28",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Florizarre",
+      "rarity": "Rare",
+      "dexId": 3,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/28/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-28"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Hajime Kusajima"
+      }
+    },
+    {
+      "id": "ex14-29-fr",
+      "localId": "29",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Reptincel",
+      "rarity": "Peu Commune",
+      "dexId": 5,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/29/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-29"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "ex14-30-fr",
+      "localId": "30",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Reptincel δ",
+      "rarity": "Peu Commune",
+      "dexId": 5,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/30/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-30"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "ex14-31-fr",
+      "localId": "31",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Galifeu",
+      "rarity": "Peu Commune",
+      "dexId": 256,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/31/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-31"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Sachiko Adachi"
+      }
+    },
+    {
+      "id": "ex14-32-fr",
+      "localId": "32",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Massko",
+      "rarity": "Peu Commune",
+      "dexId": 253,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/32/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-32"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Hisao Nakamura"
+      }
+    },
+    {
+      "id": "ex14-33-fr",
+      "localId": "33",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Gloupti",
+      "rarity": "Peu Commune",
+      "dexId": 316,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/33/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-33"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Kyoko Umemoto"
+      }
+    },
+    {
+      "id": "ex14-34-fr",
+      "localId": "34",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Herbizarre",
+      "rarity": "Peu Commune",
+      "dexId": 2,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/34/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-34"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "ex14-35-fr",
+      "localId": "35",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Herbizarre",
+      "rarity": "Peu Commune",
+      "dexId": 2,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/35/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-35"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Hisao Nakamura"
+      }
+    },
+    {
+      "id": "ex14-36-fr",
+      "localId": "36",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Galegon",
+      "rarity": "Peu Commune",
+      "dexId": 305,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/36/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-36"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "Hajime Kusajima"
+      }
+    },
+    {
+      "id": "ex14-37-fr",
+      "localId": "37",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Lombre",
+      "rarity": "Peu Commune",
+      "dexId": 271,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/37/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-37"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "ex14-38-fr",
+      "localId": "38",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Flobio",
+      "rarity": "Peu Commune",
+      "dexId": 259,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/38/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-38"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Hisao Nakamura"
+      }
+    },
+    {
+      "id": "ex14-39-fr",
+      "localId": "39",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Pifeuil",
+      "rarity": "Peu Commune",
+      "dexId": 274,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/39/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-39"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Tomokazu Komiya"
+      }
+    },
+    {
+      "id": "ex14-40-fr",
+      "localId": "40",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Polichombr",
+      "rarity": "Peu Commune",
+      "dexId": 353,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/40/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-40"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "ex14-41-fr",
+      "localId": "41",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Skitty",
+      "rarity": "Peu Commune",
+      "dexId": 300,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/41/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-41"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Miki Tanaka"
+      }
+    },
+    {
+      "id": "ex14-42-fr",
+      "localId": "42",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Carabaffe",
+      "rarity": "Peu Commune",
+      "dexId": 8,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/42/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-42"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "ex14-43-fr",
+      "localId": "43",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Carabaffe",
+      "rarity": "Peu Commune",
+      "dexId": 8,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/43/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-43"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "ex14-44-fr",
+      "localId": "44",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Galekid",
+      "rarity": "Commune",
+      "dexId": 304,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/44/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-44"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "Aya Kusube"
+      }
+    },
+    {
+      "id": "ex14-45-fr",
+      "localId": "45",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Bulbizarre",
+      "rarity": "Commune",
+      "dexId": 1,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/45/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-45"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "ex14-46-fr",
+      "localId": "46",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Bulbizarre",
+      "rarity": "Commune",
+      "dexId": 1,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/46/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-46"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "ex14-47-fr",
+      "localId": "47",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Cacnea",
+      "rarity": "Commune",
+      "dexId": 331,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/47/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-47"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Tomokazu Komiya"
+      }
+    },
+    {
+      "id": "ex14-48-fr",
+      "localId": "48",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Salamèche",
+      "rarity": "Commune",
+      "dexId": 4,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/48/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-48"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "ex14-49-fr",
+      "localId": "49",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Salamèche δ",
+      "rarity": "Commune",
+      "dexId": 4,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/49/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-49"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "ex14-50-fr",
+      "localId": "50",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Taupiqueur",
+      "rarity": "Commune",
+      "dexId": 50,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/50/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-50"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Kyoko Umemoto"
+      }
+    },
+    {
+      "id": "ex14-51-fr",
+      "localId": "51",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Skelenox",
+      "rarity": "Commune",
+      "dexId": 355,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/51/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-51"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Yukiko Baba"
+      }
+    },
+    {
+      "id": "ex14-52-fr",
+      "localId": "52",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Dynavolt",
+      "rarity": "Commune",
+      "dexId": 309,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/52/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-52"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "ex14-53-fr",
+      "localId": "53",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Rondoudou",
+      "rarity": "Commune",
+      "dexId": 39,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/53/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-53"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "ex14-54-fr",
+      "localId": "54",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Krabby",
+      "rarity": "Commune",
+      "dexId": 98,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/54/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-54"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Tomokazu Komiya"
+      }
+    },
+    {
+      "id": "ex14-55-fr",
+      "localId": "55",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Nenupiot",
+      "rarity": "Commune",
+      "dexId": 270,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/55/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-55"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Aya Kusube"
+      }
+    },
+    {
+      "id": "ex14-56-fr",
+      "localId": "56",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Meditikka",
+      "rarity": "Commune",
+      "dexId": 307,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/56/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-56"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Hisao Nakamura"
+      }
+    },
+    {
+      "id": "ex14-57-fr",
+      "localId": "57",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Gobou",
+      "rarity": "Commune",
+      "dexId": 258,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/57/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-57"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Hisao Nakamura"
+      }
+    },
+    {
+      "id": "ex14-58-fr",
+      "localId": "58",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Gobou",
+      "rarity": "Commune",
+      "dexId": 258,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/58/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-58"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Hajime Kusajima"
+      }
+    },
+    {
+      "id": "ex14-59-fr",
+      "localId": "59",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Chamallot",
+      "rarity": "Commune",
+      "dexId": 322,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/59/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-59"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Miki Tanaka"
+      }
+    },
+    {
+      "id": "ex14-60-fr",
+      "localId": "60",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Grainipiot",
+      "rarity": "Commune",
+      "dexId": 273,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/60/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-60"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Yukiko Baba"
+      }
+    },
+    {
+      "id": "ex14-61-fr",
+      "localId": "61",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Piafabec",
+      "rarity": "Commune",
+      "dexId": 21,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/61/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-61"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "ex14-62-fr",
+      "localId": "62",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Spoink",
+      "rarity": "Commune",
+      "dexId": 325,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/62/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-62"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "ex14-63-fr",
+      "localId": "63",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Carapuce",
+      "rarity": "Commune",
+      "dexId": 7,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/63/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-63"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "ex14-64-fr",
+      "localId": "64",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Carapuce",
+      "rarity": "Commune",
+      "dexId": 7,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/64/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-64"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Hajime Kusajima"
+      }
+    },
+    {
+      "id": "ex14-65-fr",
+      "localId": "65",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Poussifeu",
+      "rarity": "Commune",
+      "dexId": 255,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/65/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-65"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Sachiko Adachi"
+      }
+    },
+    {
+      "id": "ex14-66-fr",
+      "localId": "66",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Poussifeu",
+      "rarity": "Commune",
+      "dexId": 255,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/66/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-66"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "ex14-67-fr",
+      "localId": "67",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Arcko",
+      "rarity": "Commune",
+      "dexId": 252,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/67/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-67"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Sachiko Adachi"
+      }
+    },
+    {
+      "id": "ex14-68-fr",
+      "localId": "68",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Arcko δ",
+      "rarity": "Commune",
+      "dexId": 252,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/68/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-68"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "ex14-69-fr",
+      "localId": "69",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Chuchmur",
+      "rarity": "Commune",
+      "dexId": 293,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/69/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-69"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "ex14-70-fr",
+      "localId": "70",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Goelise",
+      "rarity": "Commune",
+      "dexId": 278,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/70/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-70"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "ex14-71-fr",
+      "localId": "71",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Entretien de Leo",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/71/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-71"
+      },
+      "meta": {
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "ex14-72-fr",
+      "localId": "72",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Naufragé",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/72/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-72"
+      },
+      "meta": {
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "ex14-73-fr",
+      "localId": "73",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Le réseau de Cileo",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/73/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-73"
+      },
+      "meta": {
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "ex14-74-fr",
+      "localId": "74",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Arrêt de cristal",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/74/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-74"
+      },
+      "meta": {
+        "illustrator": "Takumi Akabane"
+      }
+    },
+    {
+      "id": "ex14-75-fr",
+      "localId": "75",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Plage de cristal",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/75/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-75"
+      },
+      "meta": {
+        "illustrator": "Shizurow"
+      }
+    },
+    {
+      "id": "ex14-76-fr",
+      "localId": "76",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Écharde de cristal",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/76/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-76"
+      },
+      "meta": {
+        "illustrator": "Takumi Akabane"
+      }
+    },
+    {
+      "id": "ex14-77-fr",
+      "localId": "77",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Double guérison totale",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/77/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-77"
+      },
+      "meta": {
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "ex14-78-fr",
+      "localId": "78",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Double boule",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/78/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-78"
+      },
+      "meta": {
+        "illustrator": "\"Big Mama\" Tagawa"
+      }
+    },
+    {
+      "id": "ex14-79-fr",
+      "localId": "79",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Cercle Holon",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/79/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-79"
+      },
+      "meta": {
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "ex14-80-fr",
+      "localId": "80",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Baie de mémoire",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/80/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-80"
+      },
+      "meta": {
+        "illustrator": "Shizurow"
+      }
+    },
+    {
+      "id": "ex14-81-fr",
+      "localId": "81",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Écharde mystérieuse",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/81/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-81"
+      },
+      "meta": {
+        "illustrator": "Takumi Akabane"
+      }
+    },
+    {
+      "id": "ex14-82-fr",
+      "localId": "82",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Poké Balle",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/82/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-82"
+      },
+      "meta": {
+        "illustrator": "Shin-ichi Yoshikawa"
+      }
+    },
+    {
+      "id": "ex14-83-fr",
+      "localId": "83",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "PokéNav",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/83/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-83"
+      },
+      "meta": {
+        "illustrator": "Katsura Tabata"
+      }
+    },
+    {
+      "id": "ex14-84-fr",
+      "localId": "84",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Point d'échange",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/84/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-84"
+      },
+      "meta": {
+        "illustrator": "Keiji Kinebuchi"
+      }
+    },
+    {
+      "id": "ex14-85-fr",
+      "localId": "85",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Tempête",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/85/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-85"
+      },
+      "meta": {
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "ex14-86-fr",
+      "localId": "86",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Recherche d'énergie",
+      "rarity": "Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/86/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-86"
+      },
+      "meta": {
+        "illustrator": "Kai Ishikawa"
+      }
+    },
+    {
+      "id": "ex14-87-fr",
+      "localId": "87",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Potion",
+      "rarity": "Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/87/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-87"
+      },
+      "meta": {
+        "illustrator": "Shin-ichi Yoshikawa"
+      }
+    },
+    {
+      "id": "ex14-88-fr",
+      "localId": "88",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Double Énergie Multicolore",
+      "rarity": "Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/88/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-88"
+      },
+      "meta": {
+        "illustrator": "Takumi Akabane"
+      }
+    },
+    {
+      "id": "ex14-89-fr",
+      "localId": "89",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Galeking ex",
+      "rarity": "Rare",
+      "dexId": 306,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/89/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-89"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "ex14-90-fr",
+      "localId": "90",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Brasegali ex",
+      "rarity": "Rare",
+      "dexId": 257,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/90/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-90"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "ex14-91-fr",
+      "localId": "91",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Delcatty ex",
+      "rarity": "Rare",
+      "dexId": 301,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/91/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-91"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Shizurow"
+      }
+    },
+    {
+      "id": "ex14-92-fr",
+      "localId": "92",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Brouhabam ex",
+      "rarity": "Rare",
+      "dexId": 295,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/92/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-92"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "ex14-93-fr",
+      "localId": "93",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Groudon ex",
+      "rarity": "Rare",
+      "dexId": 383,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/93/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-93"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Takabon"
+      }
+    },
+    {
+      "id": "ex14-94-fr",
+      "localId": "94",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Jirachi ex",
+      "rarity": "Rare",
+      "dexId": 385,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/94/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-94"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Shizurow"
+      }
+    },
+    {
+      "id": "ex14-95-fr",
+      "localId": "95",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Kyogre ex",
+      "rarity": "Rare",
+      "dexId": 382,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/95/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-95"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Yasuki Watanabe"
+      }
+    },
+    {
+      "id": "ex14-96-fr",
+      "localId": "96",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Jungko ex δ",
+      "rarity": "Rare",
+      "dexId": 254,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/96/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-96"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Shizurow"
+      }
+    },
+    {
+      "id": "ex14-97-fr",
+      "localId": "97",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Tengalice ex",
+      "rarity": "Rare",
+      "dexId": 275,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/97/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-97"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "ex14-98-fr",
+      "localId": "98",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Laggron ex",
+      "rarity": "Rare",
+      "dexId": 260,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/98/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-98"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "ex14-99-fr",
+      "localId": "99",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Alakazam",
+      "rarity": "Rare",
+      "dexId": 65,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/99/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-99"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "ex14-100-fr",
+      "localId": "100",
+      "setId": "ex14",
+      "language": "fr",
+      "name": "Celebi",
+      "rarity": "Rare",
+      "dexId": 251,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/ex/ex14/100/high.png",
+      "externalIds": {
+        "tcgdex": "ex14-100"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "set": {
+    "id": "xya",
+    "language": "en",
+    "name": "Yellow A Alternate",
+    "code": "xy",
+    "releaseDate": "2014-02-05",
+    "totalCards": 6,
+    "logoUrl": null,
+    "symbolUrl": null,
+    "cardIds": [
+      "xya-24a-en",
+      "xya-28a-en",
+      "xya-54a-en",
+      "xya-55a-en",
+      "xya-92a-en",
+      "xya-107a-en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "xya-24a-en",
+      "localId": "24a",
+      "setId": "xya",
+      "language": "en",
+      "name": "M Manectric-EX",
+      "rarity": "Rare",
+      "dexId": 310,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "xya-24a"
+      },
+      "meta": {
+        "hp": 210,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "xya-28a-en",
+      "localId": "28a",
+      "setId": "xya",
+      "language": "en",
+      "name": "Jolteon-EX",
+      "rarity": "Rare",
+      "dexId": 135,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "xya-28a"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "xya-54a-en",
+      "localId": "54a",
+      "setId": "xya",
+      "language": "en",
+      "name": "Zygarde-EX",
+      "rarity": "Rare",
+      "dexId": 718,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "xya-54a"
+      },
+      "meta": {
+        "hp": 190,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "xya-55a-en",
+      "localId": "55a",
+      "setId": "xya",
+      "language": "en",
+      "name": "M Lucario-EX",
+      "rarity": "Rare",
+      "dexId": 448,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "xya-55a"
+      },
+      "meta": {
+        "hp": 220,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "xya-92a-en",
+      "localId": "92a",
+      "setId": "xya",
+      "language": "en",
+      "name": "Trainers’ Mail",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "xya-92a"
+      },
+      "meta": {
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "xya-107a-en",
+      "localId": "107a",
+      "setId": "xya",
+      "language": "en",
+      "name": "Professor Sycamore",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "xya-107a"
+      },
+      "meta": {
+        "illustrator": "Naoki Saito"
+      }
+    }
+  ]
+}

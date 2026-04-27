@@ -1,0 +1,334 @@
+{
+  "set": {
+    "id": "2018sm",
+    "language": "en",
+    "name": "McDonald's Collection 2018",
+    "code": "mc",
+    "releaseDate": "2018-10-19",
+    "totalCards": 12,
+    "logoUrl": null,
+    "symbolUrl": null,
+    "cardIds": [
+      "2018sm-1-en",
+      "2018sm-2-en",
+      "2018sm-3-en",
+      "2018sm-4-en",
+      "2018sm-5-en",
+      "2018sm-6-en",
+      "2018sm-7-en",
+      "2018sm-8-en",
+      "2018sm-9-en",
+      "2018sm-10-en",
+      "2018sm-11-en",
+      "2018sm-12-en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "2018sm-1-en",
+      "localId": "1",
+      "setId": "2018sm",
+      "language": "en",
+      "name": "Growlithe",
+      "rarity": "None",
+      "dexId": 58,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2018sm-1"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "2018sm-2-en",
+      "localId": "2",
+      "setId": "2018sm",
+      "language": "en",
+      "name": "Psyduck",
+      "rarity": "None",
+      "dexId": 54,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2018sm-2"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "2018sm-3-en",
+      "localId": "3",
+      "setId": "2018sm",
+      "language": "en",
+      "name": "Horsea",
+      "rarity": "None",
+      "dexId": 116,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2018sm-3"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "2018sm-4-en",
+      "localId": "4",
+      "setId": "2018sm",
+      "language": "en",
+      "name": "Pikachu",
+      "rarity": "None",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2018sm-4"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "2018sm-5-en",
+      "localId": "5",
+      "setId": "2018sm",
+      "language": "en",
+      "name": "Slowpoke",
+      "rarity": "None",
+      "dexId": 79,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2018sm-5"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "2018sm-6-en",
+      "localId": "6",
+      "setId": "2018sm",
+      "language": "en",
+      "name": "Machop",
+      "rarity": "None",
+      "dexId": 66,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2018sm-6"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "2018sm-7-en",
+      "localId": "7",
+      "setId": "2018sm",
+      "language": "en",
+      "name": "Cubone",
+      "rarity": "None",
+      "dexId": 104,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2018sm-7"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "2018sm-8-en",
+      "localId": "8",
+      "setId": "2018sm",
+      "language": "en",
+      "name": "Magnemite",
+      "rarity": "None",
+      "dexId": 81,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2018sm-8"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Metal"
+        ]
+      }
+    },
+    {
+      "id": "2018sm-9-en",
+      "localId": "9",
+      "setId": "2018sm",
+      "language": "en",
+      "name": "Dratini",
+      "rarity": "None",
+      "dexId": 147,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2018sm-9"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Dragon"
+        ]
+      }
+    },
+    {
+      "id": "2018sm-10-en",
+      "localId": "10",
+      "setId": "2018sm",
+      "language": "en",
+      "name": "Chansey",
+      "rarity": "None",
+      "dexId": 113,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2018sm-10"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "2018sm-11-en",
+      "localId": "11",
+      "setId": "2018sm",
+      "language": "en",
+      "name": "Eevee",
+      "rarity": "None",
+      "dexId": 133,
+      "variants": [],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2018sm-11"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "2018sm-12-en",
+      "localId": "12",
+      "setId": "2018sm",
+      "language": "en",
+      "name": "Porygon",
+      "rarity": "None",
+      "dexId": 137,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2018sm-12"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Colorless"
+        ]
+      }
+    }
+  ]
+}

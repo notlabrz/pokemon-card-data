@@ -1,0 +1,304 @@
+{
+  "set": {
+    "id": "2017sm",
+    "language": "fr",
+    "name": "Collection McDonald's 2017",
+    "code": "mc",
+    "releaseDate": "2017-08-03",
+    "totalCards": 12,
+    "logoUrl": null,
+    "symbolUrl": null,
+    "cardIds": [
+      "2017sm-1-fr",
+      "2017sm-2-fr",
+      "2017sm-3-fr",
+      "2017sm-4-fr",
+      "2017sm-5-fr",
+      "2017sm-6-fr",
+      "2017sm-7-fr",
+      "2017sm-8-fr",
+      "2017sm-9-fr",
+      "2017sm-10-fr",
+      "2017sm-11-fr",
+      "2017sm-12-fr"
+    ]
+  },
+  "cards": [
+    {
+      "id": "2017sm-1-fr",
+      "localId": "1",
+      "setId": "2017sm",
+      "language": "fr",
+      "name": "Brindibou",
+      "rarity": "Sans Rareté",
+      "dexId": 722,
+      "variants": [],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2017sm-1"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Plante"
+        ]
+      }
+    },
+    {
+      "id": "2017sm-2-fr",
+      "localId": "2",
+      "setId": "2017sm",
+      "language": "fr",
+      "name": "Larvibule",
+      "rarity": "Sans Rareté",
+      "dexId": 736,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2017sm-2"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Plante"
+        ]
+      }
+    },
+    {
+      "id": "2017sm-3-fr",
+      "localId": "3",
+      "setId": "2017sm",
+      "language": "fr",
+      "name": "Flamiaou",
+      "rarity": "Sans Rareté",
+      "dexId": 725,
+      "variants": [],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2017sm-3"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Feu"
+        ]
+      }
+    },
+    {
+      "id": "2017sm-4-fr",
+      "localId": "4",
+      "setId": "2017sm",
+      "language": "fr",
+      "name": "Otaquin",
+      "rarity": "Sans Rareté",
+      "dexId": 728,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2017sm-4"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Eau"
+        ]
+      }
+    },
+    {
+      "id": "2017sm-5-fr",
+      "localId": "5",
+      "setId": "2017sm",
+      "language": "fr",
+      "name": "Pikachu",
+      "rarity": "Sans Rareté",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2017sm-5"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Électrique"
+        ]
+      }
+    },
+    {
+      "id": "2017sm-6-fr",
+      "localId": "6",
+      "setId": "2017sm",
+      "language": "fr",
+      "name": "Cosmog",
+      "rarity": "Sans Rareté",
+      "dexId": 789,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2017sm-6"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psy"
+        ]
+      }
+    },
+    {
+      "id": "2017sm-7-fr",
+      "localId": "7",
+      "setId": "2017sm",
+      "language": "fr",
+      "name": "Crabagarre",
+      "rarity": "Sans Rareté",
+      "dexId": 739,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2017sm-7"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Combat"
+        ]
+      }
+    },
+    {
+      "id": "2017sm-8-fr",
+      "localId": "8",
+      "setId": "2017sm",
+      "language": "fr",
+      "name": "Miaouss d'Alola",
+      "rarity": "Sans Rareté",
+      "dexId": 52,
+      "variants": [],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2017sm-8"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Obscurité"
+        ]
+      }
+    },
+    {
+      "id": "2017sm-9-fr",
+      "localId": "9",
+      "setId": "2017sm",
+      "language": "fr",
+      "name": "Taupiqueur d'Alola",
+      "rarity": "Sans Rareté",
+      "dexId": 50,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2017sm-9"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Métal"
+        ]
+      }
+    },
+    {
+      "id": "2017sm-10-fr",
+      "localId": "10",
+      "setId": "2017sm",
+      "language": "fr",
+      "name": "Bombydou",
+      "rarity": "Sans Rareté",
+      "dexId": 742,
+      "variants": [],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2017sm-10"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Fée"
+        ]
+      }
+    },
+    {
+      "id": "2017sm-11-fr",
+      "localId": "11",
+      "setId": "2017sm",
+      "language": "fr",
+      "name": "Picassaut",
+      "rarity": "Sans Rareté",
+      "dexId": 731,
+      "variants": [],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2017sm-11"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Incolore"
+        ]
+      }
+    },
+    {
+      "id": "2017sm-12-fr",
+      "localId": "12",
+      "setId": "2017sm",
+      "language": "fr",
+      "name": "Manglouton",
+      "rarity": "Sans Rareté",
+      "dexId": 734,
+      "variants": [],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2017sm-12"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Incolore"
+        ]
+      }
+    }
+  ]
+}

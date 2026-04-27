@@ -1,0 +1,2932 @@
+{
+  "set": {
+    "id": "SV8",
+    "language": "ja",
+    "name": "超電ブレイカー",
+    "code": "SV",
+    "releaseDate": "2024-10-18",
+    "totalCards": 106,
+    "logoUrl": null,
+    "symbolUrl": null,
+    "cardIds": [
+      "SV8-001-ja",
+      "SV8-002-ja",
+      "SV8-003-ja",
+      "SV8-004-ja",
+      "SV8-005-ja",
+      "SV8-006-ja",
+      "SV8-007-ja",
+      "SV8-008-ja",
+      "SV8-009-ja",
+      "SV8-010-ja",
+      "SV8-011-ja",
+      "SV8-012-ja",
+      "SV8-013-ja",
+      "SV8-014-ja",
+      "SV8-015-ja",
+      "SV8-016-ja",
+      "SV8-017-ja",
+      "SV8-018-ja",
+      "SV8-019-ja",
+      "SV8-020-ja",
+      "SV8-021-ja",
+      "SV8-022-ja",
+      "SV8-023-ja",
+      "SV8-024-ja",
+      "SV8-025-ja",
+      "SV8-026-ja",
+      "SV8-027-ja",
+      "SV8-028-ja",
+      "SV8-029-ja",
+      "SV8-030-ja",
+      "SV8-031-ja",
+      "SV8-032-ja",
+      "SV8-033-ja",
+      "SV8-034-ja",
+      "SV8-035-ja",
+      "SV8-036-ja",
+      "SV8-037-ja",
+      "SV8-038-ja",
+      "SV8-039-ja",
+      "SV8-040-ja",
+      "SV8-041-ja",
+      "SV8-042-ja",
+      "SV8-043-ja",
+      "SV8-044-ja",
+      "SV8-045-ja",
+      "SV8-046-ja",
+      "SV8-047-ja",
+      "SV8-048-ja",
+      "SV8-049-ja",
+      "SV8-050-ja",
+      "SV8-051-ja",
+      "SV8-052-ja",
+      "SV8-053-ja",
+      "SV8-054-ja",
+      "SV8-055-ja",
+      "SV8-056-ja",
+      "SV8-057-ja",
+      "SV8-058-ja",
+      "SV8-059-ja",
+      "SV8-060-ja",
+      "SV8-061-ja",
+      "SV8-062-ja",
+      "SV8-063-ja",
+      "SV8-064-ja",
+      "SV8-065-ja",
+      "SV8-066-ja",
+      "SV8-067-ja",
+      "SV8-068-ja",
+      "SV8-069-ja",
+      "SV8-070-ja",
+      "SV8-071-ja",
+      "SV8-072-ja",
+      "SV8-073-ja",
+      "SV8-074-ja",
+      "SV8-075-ja",
+      "SV8-076-ja",
+      "SV8-077-ja",
+      "SV8-078-ja",
+      "SV8-079-ja",
+      "SV8-080-ja",
+      "SV8-081-ja",
+      "SV8-082-ja",
+      "SV8-083-ja",
+      "SV8-084-ja",
+      "SV8-085-ja",
+      "SV8-086-ja",
+      "SV8-087-ja",
+      "SV8-088-ja",
+      "SV8-089-ja",
+      "SV8-090-ja",
+      "SV8-091-ja",
+      "SV8-092-ja",
+      "SV8-093-ja",
+      "SV8-094-ja",
+      "SV8-095-ja",
+      "SV8-096-ja",
+      "SV8-097-ja",
+      "SV8-098-ja",
+      "SV8-099-ja",
+      "SV8-100-ja",
+      "SV8-101-ja",
+      "SV8-102-ja",
+      "SV8-103-ja",
+      "SV8-104-ja",
+      "SV8-105-ja",
+      "SV8-106-ja"
+    ]
+  },
+  "cards": [
+    {
+      "id": "SV8-001-ja",
+      "localId": "001",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "タマタマ",
+      "rarity": "Common",
+      "dexId": 102,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/001/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-001"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "OKUBO"
+      }
+    },
+    {
+      "id": "SV8-002-ja",
+      "localId": "002",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ナッシー",
+      "rarity": "Uncommon",
+      "dexId": 103,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/002/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-002"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Oswaldo KATO"
+      }
+    },
+    {
+      "id": "SV8-003-ja",
+      "localId": "003",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "アイアントex",
+      "rarity": "Double rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/003/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-003"
+      },
+      "meta": {
+        "hp": 190,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "PLANETA Tsuji"
+      }
+    },
+    {
+      "id": "SV8-004-ja",
+      "localId": "004",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "コフキムシ",
+      "rarity": "Common",
+      "dexId": 664,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/004/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-004"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Iori Suzuki"
+      }
+    },
+    {
+      "id": "SV8-005-ja",
+      "localId": "005",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "コフーライ",
+      "rarity": "Common",
+      "dexId": 665,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/005/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-005"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "tono"
+      }
+    },
+    {
+      "id": "SV8-006-ja",
+      "localId": "006",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ビビヨン",
+      "rarity": "Uncommon",
+      "dexId": 666,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/006/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-006"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Amelicart"
+      }
+    },
+    {
+      "id": "SV8-007-ja",
+      "localId": "007",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "カプサイジ",
+      "rarity": "Common",
+      "dexId": 951,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/007/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-007"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Julie Hang"
+      }
+    },
+    {
+      "id": "SV8-008-ja",
+      "localId": "008",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "シガロコ",
+      "rarity": "Common",
+      "dexId": 953,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/008/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-008"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Toshinao Aoki"
+      }
+    },
+    {
+      "id": "SV8-009-ja",
+      "localId": "009",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ベラカス",
+      "rarity": "Rare",
+      "dexId": 954,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/009/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-009"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Masako Tomii"
+      }
+    },
+    {
+      "id": "SV8-010-ja",
+      "localId": "010",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "チオンジェン",
+      "rarity": "Uncommon",
+      "dexId": 1001,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/010/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-010"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "danciao"
+      }
+    },
+    {
+      "id": "SV8-011-ja",
+      "localId": "011",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "パルデア ケンタロス",
+      "rarity": "Uncommon",
+      "dexId": 128,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/011/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-011"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Taiga Kasai"
+      }
+    },
+    {
+      "id": "SV8-012-ja",
+      "localId": "012",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ビクティニ",
+      "rarity": "Uncommon",
+      "dexId": 494,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/012/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-012"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "313"
+      }
+    },
+    {
+      "id": "SV8-013-ja",
+      "localId": "013",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "メラルバ",
+      "rarity": "Common",
+      "dexId": 636,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/013/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-013"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "MARINA Chikazawa"
+      }
+    },
+    {
+      "id": "SV8-014-ja",
+      "localId": "014",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ウルガモス",
+      "rarity": "Common",
+      "dexId": 637,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/014/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-014"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "matazo"
+      }
+    },
+    {
+      "id": "SV8-015-ja",
+      "localId": "015",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ヤクデ",
+      "rarity": "Common",
+      "dexId": 850,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/015/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-015"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Minahamu"
+      }
+    },
+    {
+      "id": "SV8-016-ja",
+      "localId": "016",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "マルヤクデ",
+      "rarity": "Common",
+      "dexId": 851,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/016/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-016"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Aliya Chen"
+      }
+    },
+    {
+      "id": "SV8-017-ja",
+      "localId": "017",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ホゲータ",
+      "rarity": "Common",
+      "dexId": 909,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/017/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-017"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Tomomi Ozaki"
+      }
+    },
+    {
+      "id": "SV8-018-ja",
+      "localId": "018",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "アチゲータ",
+      "rarity": "Common",
+      "dexId": 910,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/018/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-018"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Atsuya Uki"
+      }
+    },
+    {
+      "id": "SV8-019-ja",
+      "localId": "019",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ラウドボーン",
+      "rarity": "Rare",
+      "dexId": 911,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/019/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-019"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "akagi"
+      }
+    },
+    {
+      "id": "SV8-020-ja",
+      "localId": "020",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "カルボウ",
+      "rarity": "Common",
+      "dexId": 935,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/020/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-020"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Mékayu"
+      }
+    },
+    {
+      "id": "SV8-021-ja",
+      "localId": "021",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "グレンアルマ",
+      "rarity": "Uncommon",
+      "dexId": 936,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/021/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-021"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "DOM"
+      }
+    },
+    {
+      "id": "SV8-022-ja",
+      "localId": "022",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ソウブレイズ",
+      "rarity": "Uncommon",
+      "dexId": 937,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/022/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-022"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "kantaro"
+      }
+    },
+    {
+      "id": "SV8-023-ja",
+      "localId": "023",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "スコヴィランex",
+      "rarity": "Double rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/023/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-023"
+      },
+      "meta": {
+        "hp": 260,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "PLANETA Mochizuki"
+      }
+    },
+    {
+      "id": "SV8-024-ja",
+      "localId": "024",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "パルデア ケンタロス",
+      "rarity": "Uncommon",
+      "dexId": 128,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/024/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-024"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "toi8"
+      }
+    },
+    {
+      "id": "SV8-025-ja",
+      "localId": "025",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ヒンバス",
+      "rarity": "Common",
+      "dexId": 349,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/025/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-025"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Kedamahadaitai Yawarakai"
+      }
+    },
+    {
+      "id": "SV8-026-ja",
+      "localId": "026",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ミロカロスex",
+      "rarity": "Double rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/026/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-026"
+      },
+      "meta": {
+        "hp": 270,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "hncl"
+      }
+    },
+    {
+      "id": "SV8-027-ja",
+      "localId": "027",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "タマザラシ",
+      "rarity": "Common",
+      "dexId": 363,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/027/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-027"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Teeziro"
+      }
+    },
+    {
+      "id": "SV8-028-ja",
+      "localId": "028",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "トドグラー",
+      "rarity": "Common",
+      "dexId": 364,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/028/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-028"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Mina Nakai"
+      }
+    },
+    {
+      "id": "SV8-029-ja",
+      "localId": "029",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "トドゼルガ",
+      "rarity": "Uncommon",
+      "dexId": 365,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/029/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-029"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "SV8-030-ja",
+      "localId": "030",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "カラナクシ",
+      "rarity": "Common",
+      "dexId": 422,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/030/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-030"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Shinya Komatsu"
+      }
+    },
+    {
+      "id": "SV8-031-ja",
+      "localId": "031",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "テツノツツミ",
+      "rarity": "Uncommon",
+      "dexId": 991,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/031/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-031"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "rika"
+      }
+    },
+    {
+      "id": "SV8-032-ja",
+      "localId": "032",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "パオジアン",
+      "rarity": "Rare",
+      "dexId": 1002,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/032/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-032"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Yuya Oka"
+      }
+    },
+    {
+      "id": "SV8-033-ja",
+      "localId": "033",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ピカチュウex",
+      "rarity": "Double rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/033/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-033"
+      },
+      "meta": {
+        "hp": 200,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "aky CG Works"
+      }
+    },
+    {
+      "id": "SV8-034-ja",
+      "localId": "034",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "コイル",
+      "rarity": "Common",
+      "dexId": 81,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/034/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-034"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Hoshino KURO"
+      }
+    },
+    {
+      "id": "SV8-035-ja",
+      "localId": "035",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "レアコイル",
+      "rarity": "Uncommon",
+      "dexId": 82,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/035/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-035"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Nisota Niso"
+      }
+    },
+    {
+      "id": "SV8-036-ja",
+      "localId": "036",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ジバコイル",
+      "rarity": "Uncommon",
+      "dexId": 462,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/036/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-036"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Po-Suzuki"
+      }
+    },
+    {
+      "id": "SV8-037-ja",
+      "localId": "037",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ロトム",
+      "rarity": "Common",
+      "dexId": 479,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/037/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-037"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Shinya Mizuno"
+      }
+    },
+    {
+      "id": "SV8-038-ja",
+      "localId": "038",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "シママ",
+      "rarity": "Common",
+      "dexId": 522,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/038/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-038"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "kamonabe"
+      }
+    },
+    {
+      "id": "SV8-039-ja",
+      "localId": "039",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ゼブライカ",
+      "rarity": "Common",
+      "dexId": 523,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/039/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-039"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Sanosuke Sakuma"
+      }
+    },
+    {
+      "id": "SV8-040-ja",
+      "localId": "040",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "マッギョ",
+      "rarity": "Common",
+      "dexId": 618,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/040/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-040"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Miki Tanaka"
+      }
+    },
+    {
+      "id": "SV8-041-ja",
+      "localId": "041",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "カプ・コケコ",
+      "rarity": "Rare",
+      "dexId": 785,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/041/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-041"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Souichirou Gunjima"
+      }
+    },
+    {
+      "id": "SV8-042-ja",
+      "localId": "042",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "カイデン",
+      "rarity": "Common",
+      "dexId": 940,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/042/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-042"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Pani Kobayashi"
+      }
+    },
+    {
+      "id": "SV8-043-ja",
+      "localId": "043",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "タイカイデン",
+      "rarity": "Uncommon",
+      "dexId": 941,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/043/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-043"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "KEIICHIRO ITO"
+      }
+    },
+    {
+      "id": "SV8-044-ja",
+      "localId": "044",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ミライドン",
+      "rarity": "Uncommon",
+      "dexId": 1008,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/044/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-044"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Nurikabe"
+      }
+    },
+    {
+      "id": "SV8-045-ja",
+      "localId": "045",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "トゲピー",
+      "rarity": "Common",
+      "dexId": 175,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/045/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-045"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Yoko Hishida"
+      }
+    },
+    {
+      "id": "SV8-046-ja",
+      "localId": "046",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "トゲチック",
+      "rarity": "Common",
+      "dexId": 176,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/046/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-046"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Teeziro"
+      }
+    },
+    {
+      "id": "SV8-047-ja",
+      "localId": "047",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "トゲキッス",
+      "rarity": "Rare",
+      "dexId": 468,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/047/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-047"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Narano"
+      }
+    },
+    {
+      "id": "SV8-048-ja",
+      "localId": "048",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ユクシー",
+      "rarity": "Common",
+      "dexId": 480,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/048/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-048"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "HYOGONOSUKE"
+      }
+    },
+    {
+      "id": "SV8-049-ja",
+      "localId": "049",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "エムリット",
+      "rarity": "Common",
+      "dexId": 481,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/049/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-049"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "HYOGONOSUKE"
+      }
+    },
+    {
+      "id": "SV8-050-ja",
+      "localId": "050",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "アグノム",
+      "rarity": "Common",
+      "dexId": 482,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/050/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-050"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "HYOGONOSUKE"
+      }
+    },
+    {
+      "id": "SV8-051-ja",
+      "localId": "051",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "デスマス",
+      "rarity": "Common",
+      "dexId": 562,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/051/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-051"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "IKEDA Saki"
+      }
+    },
+    {
+      "id": "SV8-052-ja",
+      "localId": "052",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "デスカーン",
+      "rarity": "Rare",
+      "dexId": 563,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/052/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-052"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Shiburingaru"
+      }
+    },
+    {
+      "id": "SV8-053-ja",
+      "localId": "053",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ニャスパー",
+      "rarity": "Common",
+      "dexId": 677,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/053/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-053"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Natsumi Yoshida"
+      }
+    },
+    {
+      "id": "SV8-054-ja",
+      "localId": "054",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ニャオニクス",
+      "rarity": "Uncommon",
+      "dexId": 678,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/054/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-054"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Yoriyuki Ikegami"
+      }
+    },
+    {
+      "id": "SV8-055-ja",
+      "localId": "055",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "デデンネ",
+      "rarity": "Common",
+      "dexId": 702,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/055/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-055"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Uninori"
+      }
+    },
+    {
+      "id": "SV8-056-ja",
+      "localId": "056",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "スナバァ",
+      "rarity": "Common",
+      "dexId": 769,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/056/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-056"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Koji Nakata"
+      }
+    },
+    {
+      "id": "SV8-057-ja",
+      "localId": "057",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "シロデスナex",
+      "rarity": "Double rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/057/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-057"
+      },
+      "meta": {
+        "hp": 280,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "SV8-058-ja",
+      "localId": "058",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "イエッサン",
+      "rarity": "Uncommon",
+      "dexId": 876,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/058/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-058"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Sekio"
+      }
+    },
+    {
+      "id": "SV8-059-ja",
+      "localId": "059",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ハバタクカミ",
+      "rarity": "Uncommon",
+      "dexId": 987,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/059/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-059"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Ebila"
+      }
+    },
+    {
+      "id": "SV8-060-ja",
+      "localId": "060",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "マンキー",
+      "rarity": "Common",
+      "dexId": 56,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/060/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-060"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Apios"
+      }
+    },
+    {
+      "id": "SV8-061-ja",
+      "localId": "061",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "オコリザル",
+      "rarity": "Common",
+      "dexId": 57,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/061/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-061"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Felicia Chen"
+      }
+    },
+    {
+      "id": "SV8-062-ja",
+      "localId": "062",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "コノヨザル",
+      "rarity": "Uncommon",
+      "dexId": 979,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/062/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-062"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "SIE NANAHARA"
+      }
+    },
+    {
+      "id": "SV8-063-ja",
+      "localId": "063",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "パルデア ケンタロス",
+      "rarity": "Uncommon",
+      "dexId": 128,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/063/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-063"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Uta"
+      }
+    },
+    {
+      "id": "SV8-064-ja",
+      "localId": "064",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ゴマゾウ",
+      "rarity": "Common",
+      "dexId": 231,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/064/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-064"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "ryoma uratsuka"
+      }
+    },
+    {
+      "id": "SV8-065-ja",
+      "localId": "065",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ドンファン",
+      "rarity": "Common",
+      "dexId": 232,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/065/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-065"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "GOSSAN"
+      }
+    },
+    {
+      "id": "SV8-066-ja",
+      "localId": "066",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "トリトドン",
+      "rarity": "Rare",
+      "dexId": 423,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/066/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-066"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Scav"
+      }
+    },
+    {
+      "id": "SV8-067-ja",
+      "localId": "067",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "キラーメ",
+      "rarity": "Common",
+      "dexId": 969,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/067/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-067"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Eri Kamei"
+      }
+    },
+    {
+      "id": "SV8-068-ja",
+      "localId": "068",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "キラフロル",
+      "rarity": "Common",
+      "dexId": 970,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/068/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-068"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "takashi shiraishi"
+      }
+    },
+    {
+      "id": "SV8-069-ja",
+      "localId": "069",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "コライドン",
+      "rarity": "Uncommon",
+      "dexId": 1007,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/069/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-069"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Ryuta Fuse"
+      }
+    },
+    {
+      "id": "SV8-070-ja",
+      "localId": "070",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "モノズ",
+      "rarity": "Common",
+      "dexId": 633,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/070/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-070"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "YASHIRO Nanaco"
+      }
+    },
+    {
+      "id": "SV8-071-ja",
+      "localId": "071",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ジヘッド",
+      "rarity": "Common",
+      "dexId": 634,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/071/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-071"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "chibi"
+      }
+    },
+    {
+      "id": "SV8-072-ja",
+      "localId": "072",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "サザンドラex",
+      "rarity": "Double rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/072/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-072"
+      },
+      "meta": {
+        "hp": 330,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "SV8-073-ja",
+      "localId": "073",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "シルシュルー",
+      "rarity": "Common",
+      "dexId": 944,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/073/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-073"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Yukiko Baba"
+      }
+    },
+    {
+      "id": "SV8-074-ja",
+      "localId": "074",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "タギングル",
+      "rarity": "Uncommon",
+      "dexId": 945,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/074/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-074"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "NC Empire"
+      }
+    },
+    {
+      "id": "SV8-075-ja",
+      "localId": "075",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "モモワロウ",
+      "rarity": "Uncommon",
+      "dexId": 1025,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/075/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-075"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Souichirou Gunjima"
+      }
+    },
+    {
+      "id": "SV8-076-ja",
+      "localId": "076",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "アローラ ディグダ",
+      "rarity": "Common",
+      "dexId": 50,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/076/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-076"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Akino Fukuji"
+      }
+    },
+    {
+      "id": "SV8-077-ja",
+      "localId": "077",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "アローラ ダグトリオ",
+      "rarity": "Uncommon",
+      "dexId": 51,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/077/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-077"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Dsuke"
+      }
+    },
+    {
+      "id": "SV8-078-ja",
+      "localId": "078",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ドーミラー",
+      "rarity": "Common",
+      "dexId": 436,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/078/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-078"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Nabatame Kazutaka"
+      }
+    },
+    {
+      "id": "SV8-079-ja",
+      "localId": "079",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ドータクン",
+      "rarity": "Common",
+      "dexId": 437,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/079/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-079"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "kawayoo"
+      }
+    },
+    {
+      "id": "SV8-080-ja",
+      "localId": "080",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ムゲンダイナ",
+      "rarity": "Rare",
+      "dexId": 890,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/080/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-080"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "AKIRA EGAWA"
+      }
+    },
+    {
+      "id": "SV8-081-ja",
+      "localId": "081",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "シャリタツex",
+      "rarity": "Double rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/081/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-081"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "SV8-082-ja",
+      "localId": "082",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ナマケロ",
+      "rarity": "Common",
+      "dexId": 287,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/082/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-082"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Aya Kusube"
+      }
+    },
+    {
+      "id": "SV8-083-ja",
+      "localId": "083",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ヤルキモノ",
+      "rarity": "Common",
+      "dexId": 288,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/083/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-083"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Kurata So"
+      }
+    },
+    {
+      "id": "SV8-084-ja",
+      "localId": "084",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ケッキングex",
+      "rarity": "Double rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/084/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-084"
+      },
+      "meta": {
+        "hp": 340,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "PLANETA Igarashi"
+      }
+    },
+    {
+      "id": "SV8-085-ja",
+      "localId": "085",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ザングース",
+      "rarity": "Common",
+      "dexId": 335,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/085/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-085"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Ligton"
+      }
+    },
+    {
+      "id": "SV8-086-ja",
+      "localId": "086",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "カクレオン",
+      "rarity": "Common",
+      "dexId": 352,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/086/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-086"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Shinji Kanda"
+      }
+    },
+    {
+      "id": "SV8-087-ja",
+      "localId": "087",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "バッフロン",
+      "rarity": "Common",
+      "dexId": 626,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/087/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-087"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Anesaki Dynamic"
+      }
+    },
+    {
+      "id": "SV8-088-ja",
+      "localId": "088",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "エリキテル",
+      "rarity": "Common",
+      "dexId": 694,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/088/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-088"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "miki kudo"
+      }
+    },
+    {
+      "id": "SV8-089-ja",
+      "localId": "089",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "エレザード",
+      "rarity": "Common",
+      "dexId": 695,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/089/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-089"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Ryota Murayama"
+      }
+    },
+    {
+      "id": "SV8-090-ja",
+      "localId": "090",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ヤレユータン",
+      "rarity": "Common",
+      "dexId": 765,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/090/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-090"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Saboteri"
+      }
+    },
+    {
+      "id": "SV8-091-ja",
+      "localId": "091",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ワッカネズミ",
+      "rarity": "Common",
+      "dexId": 924,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/091/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-091"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "USGMEN"
+      }
+    },
+    {
+      "id": "SV8-092-ja",
+      "localId": "092",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "イッカネズミ",
+      "rarity": "Uncommon",
+      "dexId": 925,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/092/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-092"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "DOM"
+      }
+    },
+    {
+      "id": "SV8-093-ja",
+      "localId": "093",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "テラパゴス",
+      "rarity": "Rare",
+      "dexId": 1024,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/093/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-093"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "GIDORA"
+      }
+    },
+    {
+      "id": "SV8-094-ja",
+      "localId": "094",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "推理セット",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/094/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-094"
+      },
+      "meta": {
+        "illustrator": "AYUMI ODASHIMA"
+      }
+    },
+    {
+      "id": "SV8-095-ja",
+      "localId": "095",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "スクランブルスイッチ",
+      "rarity": "None",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/095/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-095"
+      },
+      "meta": {
+        "illustrator": "Ayaka Yoshida"
+      }
+    },
+    {
+      "id": "SV8-096-ja",
+      "localId": "096",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "のんびりじゃらし",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/096/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-096"
+      },
+      "meta": {
+        "illustrator": "AYUMI ODASHIMA"
+      }
+    },
+    {
+      "id": "SV8-097-ja",
+      "localId": "097",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ミラクルインカム",
+      "rarity": "None",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/097/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-097"
+      },
+      "meta": {
+        "illustrator": "inose yukie"
+      }
+    },
+    {
+      "id": "SV8-098-ja",
+      "localId": "098",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "希望のアミュレット",
+      "rarity": "None",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/098/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-098"
+      },
+      "meta": {
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "SV8-099-ja",
+      "localId": "099",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ナモのみ",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/099/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-099"
+      },
+      "meta": {
+        "illustrator": "Studio Bora Inc."
+      }
+    },
+    {
+      "id": "SV8-100-ja",
+      "localId": "100",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "リリバのみ",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/100/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-100"
+      },
+      "meta": {
+        "illustrator": "Studio Bora Inc."
+      }
+    },
+    {
+      "id": "SV8-101-ja",
+      "localId": "101",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ワザマシン フローライト",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/101/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-101"
+      },
+      "meta": {
+        "illustrator": "Studio Bora Inc."
+      }
+    },
+    {
+      "id": "SV8-102-ja",
+      "localId": "102",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "シアノ",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/102/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-102"
+      },
+      "meta": {
+        "illustrator": "Akira Komayama"
+      }
+    },
+    {
+      "id": "SV8-103-ja",
+      "localId": "103",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "シトロンの機転",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/103/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-103"
+      },
+      "meta": {
+        "illustrator": "Naoki Saito"
+      }
+    },
+    {
+      "id": "SV8-104-ja",
+      "localId": "104",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "ミカンのまなざし",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/104/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-104"
+      },
+      "meta": {
+        "illustrator": "Taira Akitsu"
+      }
+    },
+    {
+      "id": "SV8-105-ja",
+      "localId": "105",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "エキサイトスタジアム",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/105/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-105"
+      },
+      "meta": {
+        "illustrator": "imoniii"
+      }
+    },
+    {
+      "id": "SV8-106-ja",
+      "localId": "106",
+      "setId": "SV8",
+      "language": "ja",
+      "name": "グラビティーマウンテン",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/ja/SV/SV8/106/high.png",
+      "externalIds": {
+        "tcgdex": "SV8-106"
+      },
+      "meta": {
+        "illustrator": "AYUMI ODASHIMA"
+      }
+    }
+  ]
+}

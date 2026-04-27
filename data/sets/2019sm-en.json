@@ -1,0 +1,304 @@
+{
+  "set": {
+    "id": "2019sm",
+    "language": "en",
+    "name": "McDonald's Collection 2019",
+    "code": "mc",
+    "releaseDate": "2019-10-15",
+    "totalCards": 12,
+    "logoUrl": null,
+    "symbolUrl": null,
+    "cardIds": [
+      "2019sm-1-en",
+      "2019sm-2-en",
+      "2019sm-3-en",
+      "2019sm-4-en",
+      "2019sm-5-en",
+      "2019sm-6-en",
+      "2019sm-7-en",
+      "2019sm-8-en",
+      "2019sm-9-en",
+      "2019sm-10-en",
+      "2019sm-11-en",
+      "2019sm-12-en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "2019sm-1-en",
+      "localId": "1",
+      "setId": "2019sm",
+      "language": "en",
+      "name": "Caterpie",
+      "rarity": "None",
+      "dexId": 10,
+      "variants": [],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2019sm-1"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Sekio"
+      }
+    },
+    {
+      "id": "2019sm-2-en",
+      "localId": "2",
+      "setId": "2019sm",
+      "language": "en",
+      "name": "Alolan Exeggutor",
+      "rarity": "None",
+      "dexId": 103,
+      "variants": [],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2019sm-2"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Satoshi Shirai"
+      }
+    },
+    {
+      "id": "2019sm-3-en",
+      "localId": "3",
+      "setId": "2019sm",
+      "language": "en",
+      "name": "Magmar",
+      "rarity": "None",
+      "dexId": 126,
+      "variants": [],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2019sm-3"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Yumi"
+      }
+    },
+    {
+      "id": "2019sm-4-en",
+      "localId": "4",
+      "setId": "2019sm",
+      "language": "en",
+      "name": "Alolan Sandshrew",
+      "rarity": "None",
+      "dexId": 27,
+      "variants": [],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2019sm-4"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "2019sm-5-en",
+      "localId": "5",
+      "setId": "2019sm",
+      "language": "en",
+      "name": "Lapras",
+      "rarity": "None",
+      "dexId": 131,
+      "variants": [],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2019sm-5"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Saya Tsuruta"
+      }
+    },
+    {
+      "id": "2019sm-6-en",
+      "localId": "6",
+      "setId": "2019sm",
+      "language": "en",
+      "name": "Pikachu",
+      "rarity": "None",
+      "dexId": 25,
+      "variants": [],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2019sm-6"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "2019sm-7-en",
+      "localId": "7",
+      "setId": "2019sm",
+      "language": "en",
+      "name": "Gastly",
+      "rarity": "None",
+      "dexId": 92,
+      "variants": [],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2019sm-7"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Shibuzoh."
+      }
+    },
+    {
+      "id": "2019sm-8-en",
+      "localId": "8",
+      "setId": "2019sm",
+      "language": "en",
+      "name": "Mankey",
+      "rarity": "None",
+      "dexId": 56,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2019sm-8"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Miki Tanaka"
+      }
+    },
+    {
+      "id": "2019sm-9-en",
+      "localId": "9",
+      "setId": "2019sm",
+      "language": "en",
+      "name": "Onix",
+      "rarity": "None",
+      "dexId": 95,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2019sm-9"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "2019sm-10-en",
+      "localId": "10",
+      "setId": "2019sm",
+      "language": "en",
+      "name": "Alolan Meowth",
+      "rarity": "None",
+      "dexId": 52,
+      "variants": [],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2019sm-10"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Akira Komayama"
+      }
+    },
+    {
+      "id": "2019sm-11-en",
+      "localId": "11",
+      "setId": "2019sm",
+      "language": "en",
+      "name": "Alolan Dugtrio",
+      "rarity": "None",
+      "dexId": 51,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2019sm-11"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Megumi Mizutani"
+      }
+    },
+    {
+      "id": "2019sm-12-en",
+      "localId": "12",
+      "setId": "2019sm",
+      "language": "en",
+      "name": "Eevee",
+      "rarity": "None",
+      "dexId": 133,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "2019sm-12"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    }
+  ]
+}

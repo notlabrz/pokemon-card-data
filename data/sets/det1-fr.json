@@ -1,0 +1,520 @@
+{
+  "set": {
+    "id": "det1",
+    "language": "fr",
+    "name": "Détective Pikachu",
+    "code": "sm",
+    "releaseDate": "2019-03-29",
+    "totalCards": 18,
+    "logoUrl": "https://assets.tcgdex.net/fr/sm/det1/logo.png",
+    "symbolUrl": "https://assets.tcgdex.net/univ/sm/det1/symbol.png",
+    "cardIds": [
+      "det1-1-fr",
+      "det1-2-fr",
+      "det1-3-fr",
+      "det1-4-fr",
+      "det1-5-fr",
+      "det1-6-fr",
+      "det1-7-fr",
+      "det1-8-fr",
+      "det1-9-fr",
+      "det1-10-fr",
+      "det1-11-fr",
+      "det1-12-fr",
+      "det1-13-fr",
+      "det1-14-fr",
+      "det1-15-fr",
+      "det1-16-fr",
+      "det1-17-fr",
+      "det1-18-fr"
+    ]
+  },
+  "cards": [
+    {
+      "id": "det1-1-fr",
+      "localId": "1",
+      "setId": "det1",
+      "language": "fr",
+      "name": "Bulbizarre",
+      "rarity": "Commune",
+      "dexId": 1,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "det1-1"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "MPC Film"
+      }
+    },
+    {
+      "id": "det1-2-fr",
+      "localId": "2",
+      "setId": "det1",
+      "language": "fr",
+      "name": "Ludicolo",
+      "rarity": "Rare",
+      "dexId": 272,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "det1-2"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Framestore"
+      }
+    },
+    {
+      "id": "det1-3-fr",
+      "localId": "3",
+      "setId": "det1",
+      "language": "fr",
+      "name": "Spododo",
+      "rarity": "Commune",
+      "dexId": 755,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "det1-3"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "MPC Film"
+      }
+    },
+    {
+      "id": "det1-4-fr",
+      "localId": "4",
+      "setId": "det1",
+      "language": "fr",
+      "name": "Salamèche",
+      "rarity": "Commune",
+      "dexId": 4,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "det1-4"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "MPC Film"
+      }
+    },
+    {
+      "id": "det1-5-fr",
+      "localId": "5",
+      "setId": "det1",
+      "language": "fr",
+      "name": "Dracaufeu",
+      "rarity": "Ultra Rare",
+      "dexId": 6,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "det1-5"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Framestore"
+      }
+    },
+    {
+      "id": "det1-6-fr",
+      "localId": "6",
+      "setId": "det1",
+      "language": "fr",
+      "name": "Arcanin",
+      "rarity": "Rare",
+      "dexId": 59,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "det1-6"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "MPC Film"
+      }
+    },
+    {
+      "id": "det1-7-fr",
+      "localId": "7",
+      "setId": "det1",
+      "language": "fr",
+      "name": "Psykokwak",
+      "rarity": "Commune",
+      "dexId": 54,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "det1-7"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Framestore"
+      }
+    },
+    {
+      "id": "det1-8-fr",
+      "localId": "8",
+      "setId": "det1",
+      "language": "fr",
+      "name": "Magicarpe",
+      "rarity": "Commune",
+      "dexId": 129,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "det1-8"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Framestore"
+      }
+    },
+    {
+      "id": "det1-9-fr",
+      "localId": "9",
+      "setId": "det1",
+      "language": "fr",
+      "name": "Amphinobi",
+      "rarity": "Ultra Rare",
+      "dexId": 658,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "det1-9"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "MPC Film"
+      }
+    },
+    {
+      "id": "det1-10-fr",
+      "localId": "10",
+      "setId": "det1",
+      "language": "fr",
+      "name": "Détective Pikachu",
+      "rarity": "Rare",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "det1-10"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "MPC Film"
+      }
+    },
+    {
+      "id": "det1-11-fr",
+      "localId": "11",
+      "setId": "det1",
+      "language": "fr",
+      "name": "M. Mime",
+      "rarity": "Rare",
+      "dexId": 122,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "det1-11"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "MPC Film"
+      }
+    },
+    {
+      "id": "det1-12-fr",
+      "localId": "12",
+      "setId": "det1",
+      "language": "fr",
+      "name": "Mewtwo",
+      "rarity": "Ultra Rare",
+      "dexId": 150,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "det1-12"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "MPC Film"
+      }
+    },
+    {
+      "id": "det1-13-fr",
+      "localId": "13",
+      "setId": "det1",
+      "language": "fr",
+      "name": "Mackogneur",
+      "rarity": "Rare",
+      "dexId": 68,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "det1-13"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "MPC Film"
+      }
+    },
+    {
+      "id": "det1-14-fr",
+      "localId": "14",
+      "setId": "det1",
+      "language": "fr",
+      "name": "Rondoudou",
+      "rarity": "Commune",
+      "dexId": 39,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "det1-14"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fée"
+        ],
+        "illustrator": "Framestore"
+      }
+    },
+    {
+      "id": "det1-15-fr",
+      "localId": "15",
+      "setId": "det1",
+      "language": "fr",
+      "name": "Snubbull",
+      "rarity": "Commune",
+      "dexId": 209,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "det1-15"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fée"
+        ],
+        "illustrator": "Framestore"
+      }
+    },
+    {
+      "id": "det1-16-fr",
+      "localId": "16",
+      "setId": "det1",
+      "language": "fr",
+      "name": "Excelangue",
+      "rarity": "Commune",
+      "dexId": 108,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "det1-16"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "MPC Film"
+      }
+    },
+    {
+      "id": "det1-17-fr",
+      "localId": "17",
+      "setId": "det1",
+      "language": "fr",
+      "name": "Métamorph",
+      "rarity": "Ultra Rare",
+      "dexId": 132,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "det1-17"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "MPC Film"
+      }
+    },
+    {
+      "id": "det1-18-fr",
+      "localId": "18",
+      "setId": "det1",
+      "language": "fr",
+      "name": "Monaflèmit",
+      "rarity": "Rare",
+      "dexId": 289,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "det1-18"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Framestore"
+      }
+    }
+  ]
+}

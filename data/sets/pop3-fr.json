@@ -1,0 +1,439 @@
+{
+  "set": {
+    "id": "pop3",
+    "language": "fr",
+    "name": "POP Série 3",
+    "code": "pop",
+    "releaseDate": "2006-04-01",
+    "totalCards": 17,
+    "logoUrl": null,
+    "symbolUrl": "https://assets.tcgdex.net/univ/pop/pop3/symbol.png",
+    "cardIds": [
+      "pop3-1-fr",
+      "pop3-2-fr",
+      "pop3-3-fr",
+      "pop3-4-fr",
+      "pop3-5-fr",
+      "pop3-6-fr",
+      "pop3-7-fr",
+      "pop3-8-fr",
+      "pop3-9-fr",
+      "pop3-10-fr",
+      "pop3-11-fr",
+      "pop3-12-fr",
+      "pop3-13-fr",
+      "pop3-14-fr",
+      "pop3-15-fr",
+      "pop3-16-fr",
+      "pop3-17-fr"
+    ]
+  },
+  "cards": [
+    {
+      "id": "pop3-1-fr",
+      "localId": "1",
+      "setId": "pop3",
+      "language": "fr",
+      "name": "Tortank",
+      "rarity": "Rare",
+      "dexId": 9,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/pop/pop3/1/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-1"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "pop3-2-fr",
+      "localId": "2",
+      "setId": "pop3",
+      "language": "fr",
+      "name": "Pyroli",
+      "rarity": "Rare",
+      "dexId": 136,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/pop/pop3/2/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-2"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "pop3-3-fr",
+      "localId": "3",
+      "setId": "pop3",
+      "language": "fr",
+      "name": "Voltali",
+      "rarity": "Rare",
+      "dexId": 135,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/pop/pop3/3/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-3"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "pop3-4-fr",
+      "localId": "4",
+      "setId": "pop3",
+      "language": "fr",
+      "name": "Negapi",
+      "rarity": "Rare",
+      "dexId": 312,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/pop/pop3/4/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-4"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "pop3-5-fr",
+      "localId": "5",
+      "setId": "pop3",
+      "language": "fr",
+      "name": "Posipi",
+      "rarity": "Rare",
+      "dexId": 311,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/pop/pop3/5/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-5"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "pop3-6-fr",
+      "localId": "6",
+      "setId": "pop3",
+      "language": "fr",
+      "name": "Aquali",
+      "rarity": "Rare",
+      "dexId": 134,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/pop/pop3/6/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-6"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "pop3-7-fr",
+      "localId": "7",
+      "setId": "pop3",
+      "language": "fr",
+      "name": "Galifeu",
+      "rarity": "Peu Commune",
+      "dexId": 256,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/pop/pop3/7/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-7"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "pop3-8-fr",
+      "localId": "8",
+      "setId": "pop3",
+      "language": "fr",
+      "name": "Donphan",
+      "rarity": "Peu Commune",
+      "dexId": 232,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/pop/pop3/8/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-8"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Tomoaki Imakuni"
+      }
+    },
+    {
+      "id": "pop3-9-fr",
+      "localId": "9",
+      "setId": "pop3",
+      "language": "fr",
+      "name": "Foretress",
+      "rarity": "Peu Commune",
+      "dexId": 205,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/pop/pop3/9/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-9"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "pop3-10-fr",
+      "localId": "10",
+      "setId": "pop3",
+      "language": "fr",
+      "name": "Système à haute pression",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/pop/pop3/10/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-10"
+      },
+      "meta": {
+        "illustrator": "Ken Ikuji"
+      }
+    },
+    {
+      "id": "pop3-11-fr",
+      "localId": "11",
+      "setId": "pop3",
+      "language": "fr",
+      "name": "Système à basse pression",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/pop/pop3/11/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-11"
+      },
+      "meta": {
+        "illustrator": "Shin-ichi Yoshikawa"
+      }
+    },
+    {
+      "id": "pop3-12-fr",
+      "localId": "12",
+      "setId": "pop3",
+      "language": "fr",
+      "name": "Metamorph",
+      "rarity": "Commune",
+      "dexId": 132,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/pop/pop3/12/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-12"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Yuka Morii"
+      }
+    },
+    {
+      "id": "pop3-13-fr",
+      "localId": "13",
+      "setId": "pop3",
+      "language": "fr",
+      "name": "Evoli",
+      "rarity": "Commune",
+      "dexId": 133,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/pop/pop3/13/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-13"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "pop3-14-fr",
+      "localId": "14",
+      "setId": "pop3",
+      "language": "fr",
+      "name": "Herbizarre",
+      "rarity": "Commune",
+      "dexId": 2,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/pop/pop3/14/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-14"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "pop3-15-fr",
+      "localId": "15",
+      "setId": "pop3",
+      "language": "fr",
+      "name": "Flobio",
+      "rarity": "Commune",
+      "dexId": 259,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/pop/pop3/15/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-15"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "pop3-16-fr",
+      "localId": "16",
+      "setId": "pop3",
+      "language": "fr",
+      "name": "Pichu Bros.",
+      "rarity": "Commune",
+      "dexId": 172,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/pop/pop3/16/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-16"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "pop3-17-fr",
+      "localId": "17",
+      "setId": "pop3",
+      "language": "fr",
+      "name": "Ho-Oh ex",
+      "rarity": "Ultra Rare",
+      "dexId": 250,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/fr/pop/pop3/17/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-17"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    }
+  ]
+}

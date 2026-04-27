@@ -1,0 +1,2532 @@
+{
+  "set": {
+    "id": "M1S",
+    "language": "ja",
+    "name": "メガシンフォニア",
+    "code": "M",
+    "releaseDate": "2025-08-01",
+    "totalCards": 92,
+    "logoUrl": null,
+    "symbolUrl": null,
+    "cardIds": [
+      "M1S-001-ja",
+      "M1S-002-ja",
+      "M1S-003-ja",
+      "M1S-004-ja",
+      "M1S-005-ja",
+      "M1S-006-ja",
+      "M1S-007-ja",
+      "M1S-008-ja",
+      "M1S-009-ja",
+      "M1S-010-ja",
+      "M1S-011-ja",
+      "M1S-012-ja",
+      "M1S-013-ja",
+      "M1S-014-ja",
+      "M1S-015-ja",
+      "M1S-016-ja",
+      "M1S-017-ja",
+      "M1S-018-ja",
+      "M1S-019-ja",
+      "M1S-020-ja",
+      "M1S-021-ja",
+      "M1S-022-ja",
+      "M1S-023-ja",
+      "M1S-024-ja",
+      "M1S-025-ja",
+      "M1S-026-ja",
+      "M1S-027-ja",
+      "M1S-028-ja",
+      "M1S-029-ja",
+      "M1S-030-ja",
+      "M1S-031-ja",
+      "M1S-032-ja",
+      "M1S-033-ja",
+      "M1S-034-ja",
+      "M1S-035-ja",
+      "M1S-036-ja",
+      "M1S-037-ja",
+      "M1S-038-ja",
+      "M1S-039-ja",
+      "M1S-040-ja",
+      "M1S-041-ja",
+      "M1S-042-ja",
+      "M1S-043-ja",
+      "M1S-044-ja",
+      "M1S-045-ja",
+      "M1S-046-ja",
+      "M1S-047-ja",
+      "M1S-048-ja",
+      "M1S-049-ja",
+      "M1S-050-ja",
+      "M1S-051-ja",
+      "M1S-052-ja",
+      "M1S-053-ja",
+      "M1S-054-ja",
+      "M1S-055-ja",
+      "M1S-056-ja",
+      "M1S-057-ja",
+      "M1S-058-ja",
+      "M1S-059-ja",
+      "M1S-060-ja",
+      "M1S-061-ja",
+      "M1S-062-ja",
+      "M1S-063-ja",
+      "M1S-064-ja",
+      "M1S-065-ja",
+      "M1S-066-ja",
+      "M1S-067-ja",
+      "M1S-068-ja",
+      "M1S-069-ja",
+      "M1S-070-ja",
+      "M1S-071-ja",
+      "M1S-072-ja",
+      "M1S-073-ja",
+      "M1S-074-ja",
+      "M1S-075-ja",
+      "M1S-076-ja",
+      "M1S-077-ja",
+      "M1S-078-ja",
+      "M1S-079-ja",
+      "M1S-080-ja",
+      "M1S-081-ja",
+      "M1S-082-ja",
+      "M1S-083-ja",
+      "M1S-084-ja",
+      "M1S-085-ja",
+      "M1S-086-ja",
+      "M1S-087-ja",
+      "M1S-088-ja",
+      "M1S-089-ja",
+      "M1S-090-ja",
+      "M1S-091-ja",
+      "M1S-092-ja"
+    ]
+  },
+  "cards": [
+    {
+      "id": "M1S-001-ja",
+      "localId": "001",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "モンジャラ",
+      "rarity": "Common",
+      "dexId": 114,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-001"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Yuriko Akase"
+      }
+    },
+    {
+      "id": "M1S-002-ja",
+      "localId": "002",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "モジャンボ",
+      "rarity": "Uncommon",
+      "dexId": 465,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-002"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "REND"
+      }
+    },
+    {
+      "id": "M1S-003-ja",
+      "localId": "003",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "チコリータ",
+      "rarity": "Common",
+      "dexId": 152,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-003"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "kamonabe"
+      }
+    },
+    {
+      "id": "M1S-004-ja",
+      "localId": "004",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ベイリーフ",
+      "rarity": "Common",
+      "dexId": 153,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-004"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "nisimono"
+      }
+    },
+    {
+      "id": "M1S-005-ja",
+      "localId": "005",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "メガニウム",
+      "rarity": "Rare",
+      "dexId": 154,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-005"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Yoriyuki Ikegami"
+      }
+    },
+    {
+      "id": "M1S-006-ja",
+      "localId": "006",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ツボツボ",
+      "rarity": "Uncommon",
+      "dexId": 213,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-006"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Shinya Komatsu"
+      }
+    },
+    {
+      "id": "M1S-007-ja",
+      "localId": "007",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ツチニン",
+      "rarity": "Common",
+      "dexId": 290,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-007"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Kuroimori"
+      }
+    },
+    {
+      "id": "M1S-008-ja",
+      "localId": "008",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "テッカニン",
+      "rarity": "Uncommon",
+      "dexId": 291,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-008"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Apios"
+      }
+    },
+    {
+      "id": "M1S-009-ja",
+      "localId": "009",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ダダリン",
+      "rarity": "Common",
+      "dexId": 781,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-009"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Haru Akasaka"
+      }
+    },
+    {
+      "id": "M1S-010-ja",
+      "localId": "010",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "シシコ",
+      "rarity": "Common",
+      "dexId": 667,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-010"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Kurata So"
+      }
+    },
+    {
+      "id": "M1S-011-ja",
+      "localId": "011",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "カエンジシ",
+      "rarity": "Uncommon",
+      "dexId": 668,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-011"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "KEIICHIRO ITO"
+      }
+    },
+    {
+      "id": "M1S-012-ja",
+      "localId": "012",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ヤクデ",
+      "rarity": "Common",
+      "dexId": 850,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-012"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "GIDORA"
+      }
+    },
+    {
+      "id": "M1S-013-ja",
+      "localId": "013",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "マルヤクデ",
+      "rarity": "Uncommon",
+      "dexId": 851,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-013"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Shiburingaru"
+      }
+    },
+    {
+      "id": "M1S-014-ja",
+      "localId": "014",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "イーユイ",
+      "rarity": "Uncommon",
+      "dexId": 1004,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-014"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Gemi"
+      }
+    },
+    {
+      "id": "M1S-015-ja",
+      "localId": "015",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "マンタイン",
+      "rarity": "Common",
+      "dexId": 226,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-015"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Shimaris Yukichi"
+      }
+    },
+    {
+      "id": "M1S-016-ja",
+      "localId": "016",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "カイオーガ",
+      "rarity": "Rare",
+      "dexId": 382,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-016"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Nisota Niso"
+      }
+    },
+    {
+      "id": "M1S-017-ja",
+      "localId": "017",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ユキカブリ",
+      "rarity": "Common",
+      "dexId": 459,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-017"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Pani Kobayashi"
+      }
+    },
+    {
+      "id": "M1S-018-ja",
+      "localId": "018",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "メガユキノオーex",
+      "rarity": "Double rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-018"
+      },
+      "meta": {
+        "hp": 350,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "M1S-019-ja",
+      "localId": "019",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ウデッポウ",
+      "rarity": "Common",
+      "dexId": 692,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-019"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Tomokazu Komiya"
+      }
+    },
+    {
+      "id": "M1S-020-ja",
+      "localId": "020",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ブロスター",
+      "rarity": "Rare",
+      "dexId": 693,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-020"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Anesaki Dynamic"
+      }
+    },
+    {
+      "id": "M1S-021-ja",
+      "localId": "021",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "メッソン",
+      "rarity": "Common",
+      "dexId": 816,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-021"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Taira Akitsu"
+      }
+    },
+    {
+      "id": "M1S-022-ja",
+      "localId": "022",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ジメレオン",
+      "rarity": "Common",
+      "dexId": 817,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-022"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Souichirou Gunjima"
+      }
+    },
+    {
+      "id": "M1S-023-ja",
+      "localId": "023",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "インテレオン",
+      "rarity": "Uncommon",
+      "dexId": 818,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-023"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "akagi"
+      }
+    },
+    {
+      "id": "M1S-024-ja",
+      "localId": "024",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ユキハミ",
+      "rarity": "Common",
+      "dexId": 872,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-024"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "M1S-025-ja",
+      "localId": "025",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "モスノウ",
+      "rarity": "Uncommon",
+      "dexId": 873,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-025"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "miki kudo"
+      }
+    },
+    {
+      "id": "M1S-026-ja",
+      "localId": "026",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "コオリッポ",
+      "rarity": "Common",
+      "dexId": 875,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-026"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Akira Komayama"
+      }
+    },
+    {
+      "id": "M1S-027-ja",
+      "localId": "027",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "コイル",
+      "rarity": "Common",
+      "dexId": 81,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-027"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Krgc"
+      }
+    },
+    {
+      "id": "M1S-028-ja",
+      "localId": "028",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "レアコイル",
+      "rarity": "Common",
+      "dexId": 82,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-028"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Saboteri"
+      }
+    },
+    {
+      "id": "M1S-029-ja",
+      "localId": "029",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ジバコイル",
+      "rarity": "Uncommon",
+      "dexId": 462,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-029"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "nagimiso"
+      }
+    },
+    {
+      "id": "M1S-030-ja",
+      "localId": "030",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ライコウ",
+      "rarity": "Rare",
+      "dexId": 243,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-030"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Takumi Wada"
+      }
+    },
+    {
+      "id": "M1S-031-ja",
+      "localId": "031",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ラクライ",
+      "rarity": "Common",
+      "dexId": 309,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-031"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Naoki Saito"
+      }
+    },
+    {
+      "id": "M1S-032-ja",
+      "localId": "032",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "メガライボルトex",
+      "rarity": "Double rare",
+      "dexId": 310,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-032"
+      },
+      "meta": {
+        "hp": 330,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "M1S-033-ja",
+      "localId": "033",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "パチリス",
+      "rarity": "Common",
+      "dexId": 417,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-033"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "tono"
+      }
+    },
+    {
+      "id": "M1S-034-ja",
+      "localId": "034",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "エリキテル",
+      "rarity": "Common",
+      "dexId": 694,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-034"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Yuka Morii"
+      }
+    },
+    {
+      "id": "M1S-035-ja",
+      "localId": "035",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "エレザード",
+      "rarity": "Common",
+      "dexId": 695,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-035"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Nakamura Ippan"
+      }
+    },
+    {
+      "id": "M1S-036-ja",
+      "localId": "036",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ケーシィ",
+      "rarity": "Common",
+      "dexId": 63,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-036"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Orca"
+      }
+    },
+    {
+      "id": "M1S-037-ja",
+      "localId": "037",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ユンゲラー",
+      "rarity": "Uncommon",
+      "dexId": 64,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-037"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Saboteri"
+      }
+    },
+    {
+      "id": "M1S-038-ja",
+      "localId": "038",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "フーディン",
+      "rarity": "Rare",
+      "dexId": 65,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-038"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Bun Toujo"
+      }
+    },
+    {
+      "id": "M1S-039-ja",
+      "localId": "039",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ルージュラ",
+      "rarity": "Common",
+      "dexId": 124,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-039"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Minahamu"
+      }
+    },
+    {
+      "id": "M1S-040-ja",
+      "localId": "040",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ラルトス",
+      "rarity": "Common",
+      "dexId": 280,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-040"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Terada Tera"
+      }
+    },
+    {
+      "id": "M1S-041-ja",
+      "localId": "041",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "キルリア",
+      "rarity": "Common",
+      "dexId": 281,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-041"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "satoma"
+      }
+    },
+    {
+      "id": "M1S-042-ja",
+      "localId": "042",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "メガサーナイトex",
+      "rarity": "Double rare",
+      "dexId": 282,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-042"
+      },
+      "meta": {
+        "hp": 360,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "takuyoa"
+      }
+    },
+    {
+      "id": "M1S-043-ja",
+      "localId": "043",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ヌケニン",
+      "rarity": "Uncommon",
+      "dexId": 292,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-043"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "IKEDA Saki"
+      }
+    },
+    {
+      "id": "M1S-044-ja",
+      "localId": "044",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "バネブー",
+      "rarity": "Common",
+      "dexId": 325,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-044"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "toi8"
+      }
+    },
+    {
+      "id": "M1S-045-ja",
+      "localId": "045",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ブーピッグ",
+      "rarity": "Uncommon",
+      "dexId": 326,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-045"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "cochi8i"
+      }
+    },
+    {
+      "id": "M1S-046-ja",
+      "localId": "046",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ゼルネアス",
+      "rarity": "Rare",
+      "dexId": 716,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-046"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Kazumasa Yasukuni"
+      }
+    },
+    {
+      "id": "M1S-047-ja",
+      "localId": "047",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ボチ",
+      "rarity": "Common",
+      "dexId": 971,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-047"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Narumi Sato"
+      }
+    },
+    {
+      "id": "M1S-048-ja",
+      "localId": "048",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ハカドッグ",
+      "rarity": "Uncommon",
+      "dexId": 972,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-048"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "matazo"
+      }
+    },
+    {
+      "id": "M1S-049-ja",
+      "localId": "049",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "メガラティアスex",
+      "rarity": "Double rare",
+      "dexId": 380,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-049"
+      },
+      "meta": {
+        "hp": 280,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "M1S-050-ja",
+      "localId": "050",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ラティオス",
+      "rarity": "Uncommon",
+      "dexId": 381,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-050"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Uninori"
+      }
+    },
+    {
+      "id": "M1S-051-ja",
+      "localId": "051",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "メガガルーラex",
+      "rarity": "Double rare",
+      "dexId": 115,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-051"
+      },
+      "meta": {
+        "hp": 300,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "M1S-052-ja",
+      "localId": "052",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "デリバード",
+      "rarity": "Common",
+      "dexId": 225,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-052"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    },
+    {
+      "id": "M1S-053-ja",
+      "localId": "053",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ミミロル",
+      "rarity": "Common",
+      "dexId": 427,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-053"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "ryoma uratsuka"
+      }
+    },
+    {
+      "id": "M1S-054-ja",
+      "localId": "054",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ミミロップ",
+      "rarity": "Common",
+      "dexId": 428,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-054"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Oswaldo KATO"
+      }
+    },
+    {
+      "id": "M1S-055-ja",
+      "localId": "055",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ヌイコグマ",
+      "rarity": "Common",
+      "dexId": 759,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-055"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Shibuzoh."
+      }
+    },
+    {
+      "id": "M1S-056-ja",
+      "localId": "056",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "キテルグマ",
+      "rarity": "Common",
+      "dexId": 760,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-056"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "HYOGONOSUKE"
+      }
+    },
+    {
+      "id": "M1S-057-ja",
+      "localId": "057",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "あやしい時計",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-057"
+      },
+      "meta": {
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "M1S-058-ja",
+      "localId": "058",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "メガシグナル",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-058"
+      },
+      "meta": {
+        "illustrator": "Inose yukie"
+      }
+    },
+    {
+      "id": "M1S-059-ja",
+      "localId": "059",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "アセロラのいたずら",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-059"
+      },
+      "meta": {
+        "illustrator": "Yuu Nishida"
+      }
+    },
+    {
+      "id": "M1S-060-ja",
+      "localId": "060",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ミツルの思いやり",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-060"
+      },
+      "meta": {
+        "illustrator": "Iori Suzuki"
+      }
+    },
+    {
+      "id": "M1S-061-ja",
+      "localId": "061",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "活力の森",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-061"
+      },
+      "meta": {
+        "illustrator": "AYUMI ODASHIMA"
+      }
+    },
+    {
+      "id": "M1S-062-ja",
+      "localId": "062",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "なみのりビーチ",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-062"
+      },
+      "meta": {
+        "illustrator": "AYUMI ODASHIMA"
+      }
+    },
+    {
+      "id": "M1S-063-ja",
+      "localId": "063",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ミステリーガーデン",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-063"
+      },
+      "meta": {
+        "illustrator": "AYUMI ODASHIMA"
+      }
+    },
+    {
+      "id": "M1S-064-ja",
+      "localId": "064",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ツボツボ",
+      "rarity": "Illustration rare",
+      "dexId": 213,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-064"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "OKUBO"
+      }
+    },
+    {
+      "id": "M1S-065-ja",
+      "localId": "065",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "テッカニン",
+      "rarity": "Illustration rare",
+      "dexId": 291,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-065"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Teeziro"
+      }
+    },
+    {
+      "id": "M1S-066-ja",
+      "localId": "066",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "シシコ",
+      "rarity": "Illustration rare",
+      "dexId": 667,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-066"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Teeziro"
+      }
+    },
+    {
+      "id": "M1S-067-ja",
+      "localId": "067",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ユキカブリ",
+      "rarity": "Illustration rare",
+      "dexId": 459,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-067"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Nurikabe"
+      }
+    },
+    {
+      "id": "M1S-068-ja",
+      "localId": "068",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ブロスター",
+      "rarity": "Illustration rare",
+      "dexId": 693,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-068"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Mori Yuu"
+      }
+    },
+    {
+      "id": "M1S-069-ja",
+      "localId": "069",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "インテレオン",
+      "rarity": "Illustration rare",
+      "dexId": 818,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-069"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Ligton"
+      }
+    },
+    {
+      "id": "M1S-070-ja",
+      "localId": "070",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "エリキテル",
+      "rarity": "Illustration rare",
+      "dexId": 694,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-070"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Akira Komayama"
+      }
+    },
+    {
+      "id": "M1S-071-ja",
+      "localId": "071",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "フーディン",
+      "rarity": "Illustration rare",
+      "dexId": 65,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-071"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Aya Kusube"
+      }
+    },
+    {
+      "id": "M1S-072-ja",
+      "localId": "072",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ヌケニン",
+      "rarity": "Illustration rare",
+      "dexId": 292,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-072"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Tetsu Kayama"
+      }
+    },
+    {
+      "id": "M1S-073-ja",
+      "localId": "073",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ハカドッグ",
+      "rarity": "Illustration rare",
+      "dexId": 972,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-073"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Arai Kiriko"
+      }
+    },
+    {
+      "id": "M1S-074-ja",
+      "localId": "074",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "デリバード",
+      "rarity": "Illustration rare",
+      "dexId": 225,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-074"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Takeshi Nakamura"
+      }
+    },
+    {
+      "id": "M1S-075-ja",
+      "localId": "075",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ヌイコグマ",
+      "rarity": "Illustration rare",
+      "dexId": 759,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-075"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "OKACHEKE"
+      }
+    },
+    {
+      "id": "M1S-076-ja",
+      "localId": "076",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "メガユキノオーex",
+      "rarity": "Secret Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-076"
+      },
+      "meta": {
+        "hp": 350,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "M1S-077-ja",
+      "localId": "077",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "メガライボルトex",
+      "rarity": "Secret Rare",
+      "dexId": 310,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-077"
+      },
+      "meta": {
+        "hp": 330,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "M1S-078-ja",
+      "localId": "078",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "メガサーナイトex",
+      "rarity": "Secret Rare",
+      "dexId": 282,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-078"
+      },
+      "meta": {
+        "hp": 360,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "takuyoa"
+      }
+    },
+    {
+      "id": "M1S-079-ja",
+      "localId": "079",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "メガラティアスex",
+      "rarity": "Secret Rare",
+      "dexId": 380,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-079"
+      },
+      "meta": {
+        "hp": 280,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "M1S-080-ja",
+      "localId": "080",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "メガガルーラex",
+      "rarity": "Secret Rare",
+      "dexId": 115,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-080"
+      },
+      "meta": {
+        "hp": 300,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "M1S-081-ja",
+      "localId": "081",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "なかよしポフィン",
+      "rarity": "Secret Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-081"
+      },
+      "meta": {
+        "illustrator": "AYUMI ODASHIMA"
+      }
+    },
+    {
+      "id": "M1S-082-ja",
+      "localId": "082",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ふしぎなアメ",
+      "rarity": "Secret Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-082"
+      },
+      "meta": {
+        "illustrator": "Studio Bora Inc."
+      }
+    },
+    {
+      "id": "M1S-083-ja",
+      "localId": "083",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "メガシグナル",
+      "rarity": "Secret Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-083"
+      },
+      "meta": {
+        "illustrator": "Inose yukie"
+      }
+    },
+    {
+      "id": "M1S-084-ja",
+      "localId": "084",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "アセロラのいたずら",
+      "rarity": "Secret Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-084"
+      },
+      "meta": {
+        "illustrator": "Yuu Nishida"
+      }
+    },
+    {
+      "id": "M1S-085-ja",
+      "localId": "085",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ミツルの思いやり",
+      "rarity": "Secret Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-085"
+      },
+      "meta": {
+        "illustrator": "Iori Suzuki"
+      }
+    },
+    {
+      "id": "M1S-086-ja",
+      "localId": "086",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ミステリーガーデン",
+      "rarity": "Secret Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-086"
+      },
+      "meta": {
+        "illustrator": "AYUMI ODASHIMA"
+      }
+    },
+    {
+      "id": "M1S-087-ja",
+      "localId": "087",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "メガサーナイトex",
+      "rarity": "Special illustration rare",
+      "dexId": 282,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-087"
+      },
+      "meta": {
+        "hp": 360,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Raita Kazama"
+      }
+    },
+    {
+      "id": "M1S-088-ja",
+      "localId": "088",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "メガラティアスex",
+      "rarity": "Special illustration rare",
+      "dexId": 380,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-088"
+      },
+      "meta": {
+        "hp": 280,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "AKIRA EGAWA"
+      }
+    },
+    {
+      "id": "M1S-089-ja",
+      "localId": "089",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "メガガルーラex",
+      "rarity": "Special illustration rare",
+      "dexId": 115,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-089"
+      },
+      "meta": {
+        "hp": 300,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "GOTO minori"
+      }
+    },
+    {
+      "id": "M1S-090-ja",
+      "localId": "090",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "アセロラのいたずら",
+      "rarity": "Special illustration rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-090"
+      },
+      "meta": {
+        "illustrator": "sui"
+      }
+    },
+    {
+      "id": "M1S-091-ja",
+      "localId": "091",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "ミツルの思いやり",
+      "rarity": "Special illustration rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-091"
+      },
+      "meta": {
+        "illustrator": "Jiro Sasumo"
+      }
+    },
+    {
+      "id": "M1S-092-ja",
+      "localId": "092",
+      "setId": "M1S",
+      "language": "ja",
+      "name": "メガサーナイトex",
+      "rarity": "Mega Hyper Rare",
+      "dexId": 282,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "M1S-092"
+      },
+      "meta": {
+        "hp": 360,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    }
+  ]
+}

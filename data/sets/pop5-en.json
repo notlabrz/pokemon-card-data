@@ -1,0 +1,462 @@
+{
+  "set": {
+    "id": "pop5",
+    "language": "en",
+    "name": "POP Series 5",
+    "code": "pop",
+    "releaseDate": "2007-03-01",
+    "totalCards": 17,
+    "logoUrl": "https://assets.tcgdex.net/en/pop/pop5/logo.png",
+    "symbolUrl": "https://assets.tcgdex.net/univ/pop/pop5/symbol.png",
+    "cardIds": [
+      "pop5-1-en",
+      "pop5-2-en",
+      "pop5-3-en",
+      "pop5-4-en",
+      "pop5-5-en",
+      "pop5-6-en",
+      "pop5-7-en",
+      "pop5-8-en",
+      "pop5-9-en",
+      "pop5-10-en",
+      "pop5-11-en",
+      "pop5-12-en",
+      "pop5-13-en",
+      "pop5-14-en",
+      "pop5-15-en",
+      "pop5-16-en",
+      "pop5-17-en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "pop5-1-en",
+      "localId": "1",
+      "setId": "pop5",
+      "language": "en",
+      "name": "Ho-Oh",
+      "rarity": "Rare",
+      "dexId": 250,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop5/1/high.png",
+      "externalIds": {
+        "tcgdex": "pop5-1"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "pop5-2-en",
+      "localId": "2",
+      "setId": "pop5",
+      "language": "en",
+      "name": "Lugia",
+      "rarity": "Rare",
+      "dexId": 249,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop5/2/high.png",
+      "externalIds": {
+        "tcgdex": "pop5-2"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "pop5-3-en",
+      "localId": "3",
+      "setId": "pop5",
+      "language": "en",
+      "name": "Mew δ",
+      "rarity": "Rare",
+      "dexId": 151,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop5/3/high.png",
+      "externalIds": {
+        "tcgdex": "pop5-3"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "pop5-4-en",
+      "localId": "4",
+      "setId": "pop5",
+      "language": "en",
+      "name": "Double Rainbow Energy",
+      "rarity": "Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop5/4/high.png",
+      "externalIds": {
+        "tcgdex": "pop5-4"
+      },
+      "meta": {
+        "illustrator": "Takumi Akabane"
+      }
+    },
+    {
+      "id": "pop5-5-en",
+      "localId": "5",
+      "setId": "pop5",
+      "language": "en",
+      "name": "Charmeleon δ",
+      "rarity": "Uncommon",
+      "dexId": 5,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop5/5/high.png",
+      "externalIds": {
+        "tcgdex": "pop5-5"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "pop5-6-en",
+      "localId": "6",
+      "setId": "pop5",
+      "language": "en",
+      "name": "Bill’s Maintenance",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop5/6/high.png",
+      "externalIds": {
+        "tcgdex": "pop5-6"
+      },
+      "meta": {
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "pop5-7-en",
+      "localId": "7",
+      "setId": "pop5",
+      "language": "en",
+      "name": "Rare Candy",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop5/7/high.png",
+      "externalIds": {
+        "tcgdex": "pop5-7"
+      },
+      "meta": {
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "pop5-8-en",
+      "localId": "8",
+      "setId": "pop5",
+      "language": "en",
+      "name": "Boost Energy",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop5/8/high.png",
+      "externalIds": {
+        "tcgdex": "pop5-8"
+      },
+      "meta": {
+        "illustrator": "Shin-ichi Yoshikawa"
+      }
+    },
+    {
+      "id": "pop5-9-en",
+      "localId": "9",
+      "setId": "pop5",
+      "language": "en",
+      "name": "δ Rainbow Energy",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop5/9/high.png",
+      "externalIds": {
+        "tcgdex": "pop5-9"
+      },
+      "meta": {
+        "illustrator": "Takumi Akabane"
+      }
+    },
+    {
+      "id": "pop5-10-en",
+      "localId": "10",
+      "setId": "pop5",
+      "language": "en",
+      "name": "Charmander δ",
+      "rarity": "Common",
+      "dexId": 4,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop5/10/high.png",
+      "externalIds": {
+        "tcgdex": "pop5-10"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "pop5-11-en",
+      "localId": "11",
+      "setId": "pop5",
+      "language": "en",
+      "name": "Meowth δ",
+      "rarity": "Common",
+      "dexId": 52,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop5/11/high.png",
+      "externalIds": {
+        "tcgdex": "pop5-11"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "pop5-12-en",
+      "localId": "12",
+      "setId": "pop5",
+      "language": "en",
+      "name": "Pikachu",
+      "rarity": "Common",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop5/12/high.png",
+      "externalIds": {
+        "tcgdex": "pop5-12"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    },
+    {
+      "id": "pop5-13-en",
+      "localId": "13",
+      "setId": "pop5",
+      "language": "en",
+      "name": "Pikachu δ",
+      "rarity": "Common",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop5/13/high.png",
+      "externalIds": {
+        "tcgdex": "pop5-13"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "pop5-14-en",
+      "localId": "14",
+      "setId": "pop5",
+      "language": "en",
+      "name": "Pelipper δ",
+      "rarity": "Common",
+      "dexId": 279,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop5/14/high.png",
+      "externalIds": {
+        "tcgdex": "pop5-14"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "pop5-15-en",
+      "localId": "15",
+      "setId": "pop5",
+      "language": "en",
+      "name": "Zangoose δ",
+      "rarity": "Common",
+      "dexId": 335,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop5/15/high.png",
+      "externalIds": {
+        "tcgdex": "pop5-15"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "pop5-16-en",
+      "localId": "16",
+      "setId": "pop5",
+      "language": "en",
+      "name": "Espeon ★",
+      "rarity": "Ultra Rare",
+      "dexId": 196,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop5/16/high.png",
+      "externalIds": {
+        "tcgdex": "pop5-16"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "pop5-17-en",
+      "localId": "17",
+      "setId": "pop5",
+      "language": "en",
+      "name": "Umbreon ★",
+      "rarity": "Ultra Rare",
+      "dexId": 197,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop5/17/high.png",
+      "externalIds": {
+        "tcgdex": "pop5-17"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    }
+  ]
+}

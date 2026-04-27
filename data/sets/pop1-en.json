@@ -1,0 +1,492 @@
+{
+  "set": {
+    "id": "pop1",
+    "language": "en",
+    "name": "POP Series 1",
+    "code": "pop",
+    "releaseDate": "2004-09-01",
+    "totalCards": 17,
+    "logoUrl": "https://assets.tcgdex.net/en/pop/pop1/logo.png",
+    "symbolUrl": "https://assets.tcgdex.net/univ/pop/pop1/symbol.png",
+    "cardIds": [
+      "pop1-1-en",
+      "pop1-2-en",
+      "pop1-3-en",
+      "pop1-4-en",
+      "pop1-5-en",
+      "pop1-6-en",
+      "pop1-7-en",
+      "pop1-8-en",
+      "pop1-9-en",
+      "pop1-10-en",
+      "pop1-11-en",
+      "pop1-12-en",
+      "pop1-13-en",
+      "pop1-14-en",
+      "pop1-15-en",
+      "pop1-16-en",
+      "pop1-17-en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "pop1-1-en",
+      "localId": "1",
+      "setId": "pop1",
+      "language": "en",
+      "name": "Blaziken",
+      "rarity": "Rare",
+      "dexId": 257,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop1/1/high.png",
+      "externalIds": {
+        "tcgdex": "pop1-1"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Katsura Tabata"
+      }
+    },
+    {
+      "id": "pop1-2-en",
+      "localId": "2",
+      "setId": "pop1",
+      "language": "en",
+      "name": "Metagross",
+      "rarity": "Rare",
+      "dexId": 376,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop1/2/high.png",
+      "externalIds": {
+        "tcgdex": "pop1-2"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "pop1-3-en",
+      "localId": "3",
+      "setId": "pop1",
+      "language": "en",
+      "name": "Rayquaza",
+      "rarity": "Rare",
+      "dexId": 384,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop1/3/high.png",
+      "externalIds": {
+        "tcgdex": "pop1-3"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Katsura Tabata"
+      }
+    },
+    {
+      "id": "pop1-4-en",
+      "localId": "4",
+      "setId": "pop1",
+      "language": "en",
+      "name": "Sceptile",
+      "rarity": "Rare",
+      "dexId": 254,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop1/4/high.png",
+      "externalIds": {
+        "tcgdex": "pop1-4"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Hiromichi Sugiyama"
+      }
+    },
+    {
+      "id": "pop1-5-en",
+      "localId": "5",
+      "setId": "pop1",
+      "language": "en",
+      "name": "Swampert",
+      "rarity": "Rare",
+      "dexId": 260,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop1/5/high.png",
+      "externalIds": {
+        "tcgdex": "pop1-5"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Hiromichi Sugiyama"
+      }
+    },
+    {
+      "id": "pop1-6-en",
+      "localId": "6",
+      "setId": "pop1",
+      "language": "en",
+      "name": "Beautifly",
+      "rarity": "Rare",
+      "dexId": 267,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop1/6/high.png",
+      "externalIds": {
+        "tcgdex": "pop1-6"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "pop1-7-en",
+      "localId": "7",
+      "setId": "pop1",
+      "language": "en",
+      "name": "Masquerain",
+      "rarity": "Uncommon",
+      "dexId": 284,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop1/7/high.png",
+      "externalIds": {
+        "tcgdex": "pop1-7"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "pop1-8-en",
+      "localId": "8",
+      "setId": "pop1",
+      "language": "en",
+      "name": "Murkrow",
+      "rarity": "Uncommon",
+      "dexId": 198,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop1/8/high.png",
+      "externalIds": {
+        "tcgdex": "pop1-8"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "pop1-9-en",
+      "localId": "9",
+      "setId": "pop1",
+      "language": "en",
+      "name": "Pupitar",
+      "rarity": "Uncommon",
+      "dexId": 247,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop1/9/high.png",
+      "externalIds": {
+        "tcgdex": "pop1-9"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Hisao Nakamura"
+      }
+    },
+    {
+      "id": "pop1-10-en",
+      "localId": "10",
+      "setId": "pop1",
+      "language": "en",
+      "name": "Torkoal",
+      "rarity": "Uncommon",
+      "dexId": 324,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop1/10/high.png",
+      "externalIds": {
+        "tcgdex": "pop1-10"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "pop1-11-en",
+      "localId": "11",
+      "setId": "pop1",
+      "language": "en",
+      "name": "Larvitar",
+      "rarity": "Common",
+      "dexId": 246,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop1/11/high.png",
+      "externalIds": {
+        "tcgdex": "pop1-11"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Hisao Nakamura"
+      }
+    },
+    {
+      "id": "pop1-12-en",
+      "localId": "12",
+      "setId": "pop1",
+      "language": "en",
+      "name": "Minun",
+      "rarity": "Common",
+      "dexId": 312,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop1/12/high.png",
+      "externalIds": {
+        "tcgdex": "pop1-12"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "pop1-13-en",
+      "localId": "13",
+      "setId": "pop1",
+      "language": "en",
+      "name": "Plusle",
+      "rarity": "Common",
+      "dexId": 311,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop1/13/high.png",
+      "externalIds": {
+        "tcgdex": "pop1-13"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "pop1-14-en",
+      "localId": "14",
+      "setId": "pop1",
+      "language": "en",
+      "name": "Surskit",
+      "rarity": "Common",
+      "dexId": 283,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop1/14/high.png",
+      "externalIds": {
+        "tcgdex": "pop1-14"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "pop1-15-en",
+      "localId": "15",
+      "setId": "pop1",
+      "language": "en",
+      "name": "Swellow",
+      "rarity": "Common",
+      "dexId": 277,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop1/15/high.png",
+      "externalIds": {
+        "tcgdex": "pop1-15"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "pop1-16-en",
+      "localId": "16",
+      "setId": "pop1",
+      "language": "en",
+      "name": "Armaldo ex",
+      "rarity": "Rare",
+      "dexId": 348,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop1/16/high.png",
+      "externalIds": {
+        "tcgdex": "pop1-16"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Hikaru Koike"
+      }
+    },
+    {
+      "id": "pop1-17-en",
+      "localId": "17",
+      "setId": "pop1",
+      "language": "en",
+      "name": "Tyranitar ex",
+      "rarity": "Rare",
+      "dexId": 248,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop1/17/high.png",
+      "externalIds": {
+        "tcgdex": "pop1-17"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Hisao Nakamura"
+      }
+    }
+  ]
+}

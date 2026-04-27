@@ -1,0 +1,920 @@
+{
+  "set": {
+    "id": "dc1",
+    "language": "en",
+    "name": "Double Crisis",
+    "code": "xy",
+    "releaseDate": "2015-03-25",
+    "totalCards": 34,
+    "logoUrl": "https://assets.tcgdex.net/en/xy/dc1/logo.png",
+    "symbolUrl": "https://assets.tcgdex.net/univ/xy/dc1/symbol.png",
+    "cardIds": [
+      "dc1-1-en",
+      "dc1-2-en",
+      "dc1-3-en",
+      "dc1-4-en",
+      "dc1-5-en",
+      "dc1-6-en",
+      "dc1-7-en",
+      "dc1-8-en",
+      "dc1-9-en",
+      "dc1-10-en",
+      "dc1-11-en",
+      "dc1-12-en",
+      "dc1-13-en",
+      "dc1-14-en",
+      "dc1-15-en",
+      "dc1-16-en",
+      "dc1-17-en",
+      "dc1-18-en",
+      "dc1-19-en",
+      "dc1-20-en",
+      "dc1-21-en",
+      "dc1-22-en",
+      "dc1-23-en",
+      "dc1-24-en",
+      "dc1-25-en",
+      "dc1-26-en",
+      "dc1-27-en",
+      "dc1-28-en",
+      "dc1-29-en",
+      "dc1-30-en",
+      "dc1-31-en",
+      "dc1-32-en",
+      "dc1-33-en",
+      "dc1-34-en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "dc1-1-en",
+      "localId": "1",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Magma's Numel",
+      "rarity": "Common",
+      "dexId": 322,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/1/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-1"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Akira Komayama"
+      }
+    },
+    {
+      "id": "dc1-2-en",
+      "localId": "2",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Magma's Camerupt",
+      "rarity": "Rare",
+      "dexId": 323,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/2/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-2"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "dc1-3-en",
+      "localId": "3",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Aqua's Spheal",
+      "rarity": "Common",
+      "dexId": 363,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/3/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-3"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Sanosuke Sakuma"
+      }
+    },
+    {
+      "id": "dc1-4-en",
+      "localId": "4",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Aqua's Sealeo",
+      "rarity": "Common",
+      "dexId": 364,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/4/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-4"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Naoki Saito"
+      }
+    },
+    {
+      "id": "dc1-5-en",
+      "localId": "5",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Aqua's Walrein",
+      "rarity": "Rare",
+      "dexId": 365,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/5/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-5"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Hitoshi Ariga"
+      }
+    },
+    {
+      "id": "dc1-6-en",
+      "localId": "6",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Aqua's Kyogre EX",
+      "rarity": "Ultra Rare",
+      "dexId": 382,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/6/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-6"
+      },
+      "meta": {
+        "hp": 190,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "nagimiso"
+      }
+    },
+    {
+      "id": "dc1-7-en",
+      "localId": "7",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Aqua's Grimer",
+      "rarity": "Common",
+      "dexId": 88,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/7/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-7"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "kawayoo"
+      }
+    },
+    {
+      "id": "dc1-8-en",
+      "localId": "8",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Aqua's Muk",
+      "rarity": "Rare",
+      "dexId": 89,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/8/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-8"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "dc1-9-en",
+      "localId": "9",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Aqua's Seviper",
+      "rarity": "Common",
+      "dexId": 336,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/9/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-9"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Naoki Saito"
+      }
+    },
+    {
+      "id": "dc1-10-en",
+      "localId": "10",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Magma's Baltoy",
+      "rarity": "Common",
+      "dexId": 343,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/10/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-10"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "dc1-11-en",
+      "localId": "11",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Magma's Claydol",
+      "rarity": "Rare",
+      "dexId": 344,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/11/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-11"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "dc1-12-en",
+      "localId": "12",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Magma's Aron",
+      "rarity": "Common",
+      "dexId": 304,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/12/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-12"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Akira Komayama"
+      }
+    },
+    {
+      "id": "dc1-13-en",
+      "localId": "13",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Magma's Lairon",
+      "rarity": "Common",
+      "dexId": 305,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/13/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-13"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "dc1-14-en",
+      "localId": "14",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Magma's Aggron",
+      "rarity": "Rare",
+      "dexId": 306,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/14/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-14"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "TOKIYA"
+      }
+    },
+    {
+      "id": "dc1-15-en",
+      "localId": "15",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Magma's Groudon EX",
+      "rarity": "Ultra Rare",
+      "dexId": 383,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/15/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-15"
+      },
+      "meta": {
+        "hp": 190,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "nagimiso"
+      }
+    },
+    {
+      "id": "dc1-16-en",
+      "localId": "16",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Aqua's Poochyena",
+      "rarity": "Common",
+      "dexId": 261,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/16/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-16"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "dc1-17-en",
+      "localId": "17",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Magma's Poochyena",
+      "rarity": "Common",
+      "dexId": 261,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/17/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-17"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "TOKIYA"
+      }
+    },
+    {
+      "id": "dc1-18-en",
+      "localId": "18",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Aqua's Mightyena",
+      "rarity": "Common",
+      "dexId": 262,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/18/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-18"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "dc1-19-en",
+      "localId": "19",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Magma's Mightyena",
+      "rarity": "Common",
+      "dexId": 262,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/19/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-19"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Hitoshi Ariga"
+      }
+    },
+    {
+      "id": "dc1-20-en",
+      "localId": "20",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Aqua's Carvanha",
+      "rarity": "Common",
+      "dexId": 318,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/20/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-20"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Sanosuke Sakuma"
+      }
+    },
+    {
+      "id": "dc1-21-en",
+      "localId": "21",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Aqua's Sharpedo",
+      "rarity": "Rare",
+      "dexId": 319,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/21/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-21"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "kawayoo"
+      }
+    },
+    {
+      "id": "dc1-22-en",
+      "localId": "22",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Magma's Zangoose",
+      "rarity": "Common",
+      "dexId": 335,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/22/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-22"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "dc1-23-en",
+      "localId": "23",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Aqua Diffuser",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/23/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-23"
+      },
+      "meta": {
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "dc1-24-en",
+      "localId": "24",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Magma Pointer",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/24/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-24"
+      },
+      "meta": {
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "dc1-25-en",
+      "localId": "25",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Aqua Admin",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/25/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-25"
+      },
+      "meta": {
+        "illustrator": "GAME FREAK inc."
+      }
+    },
+    {
+      "id": "dc1-26-en",
+      "localId": "26",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Aqua Grunt",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/26/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-26"
+      },
+      "meta": {
+        "illustrator": "GAME FREAK inc."
+      }
+    },
+    {
+      "id": "dc1-27-en",
+      "localId": "27",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Aqua's Great Ball",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/27/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-27"
+      },
+      "meta": {
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "dc1-28-en",
+      "localId": "28",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Aqua's Secret Base",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/28/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-28"
+      },
+      "meta": {
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "dc1-29-en",
+      "localId": "29",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Magma Admin",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/29/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-29"
+      },
+      "meta": {
+        "illustrator": "GAME FREAK inc."
+      }
+    },
+    {
+      "id": "dc1-30-en",
+      "localId": "30",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Magma Grunt",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/30/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-30"
+      },
+      "meta": {
+        "illustrator": "GAME FREAK inc."
+      }
+    },
+    {
+      "id": "dc1-31-en",
+      "localId": "31",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Magma's Great Ball",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/31/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-31"
+      },
+      "meta": {
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "dc1-32-en",
+      "localId": "32",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Team Magma's Secret Base",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/32/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-32"
+      },
+      "meta": {
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "dc1-33-en",
+      "localId": "33",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Double Aqua Energy",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/33/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-33"
+      },
+      "meta": {
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "dc1-34-en",
+      "localId": "34",
+      "setId": "dc1",
+      "language": "en",
+      "name": "Double Magma Energy",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/xy/dc1/34/high.png",
+      "externalIds": {
+        "tcgdex": "dc1-34"
+      },
+      "meta": {
+        "illustrator": "5ban Graphics"
+      }
+    }
+  ]
+}

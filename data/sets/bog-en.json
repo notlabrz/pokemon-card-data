@@ -1,0 +1,240 @@
+{
+  "set": {
+    "id": "bog",
+    "language": "en",
+    "name": "Best of game",
+    "code": "ecard",
+    "releaseDate": "2002-12-01",
+    "totalCards": 9,
+    "logoUrl": null,
+    "symbolUrl": "https://assets.tcgdex.net/univ/ecard/bog/symbol.png",
+    "cardIds": [
+      "bog-1-en",
+      "bog-2-en",
+      "bog-3-en",
+      "bog-4-en",
+      "bog-5-en",
+      "bog-6-en",
+      "bog-7-en",
+      "bog-8-en",
+      "bog-9-en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "bog-1-en",
+      "localId": "1",
+      "setId": "bog",
+      "language": "en",
+      "name": "Electabuzz",
+      "rarity": "None",
+      "dexId": 125,
+      "variants": [
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "bog-1"
+      },
+      "meta": {
+        "hp": 70,
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "bog-2-en",
+      "localId": "2",
+      "setId": "bog",
+      "language": "en",
+      "name": "Hitmonchan",
+      "rarity": "None",
+      "dexId": 107,
+      "variants": [
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "bog-2"
+      },
+      "meta": {
+        "hp": 60,
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "bog-3-en",
+      "localId": "3",
+      "setId": "bog",
+      "language": "en",
+      "name": "Professor Elm",
+      "rarity": "None",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "bog-3"
+      },
+      "meta": {
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "bog-4-en",
+      "localId": "4",
+      "setId": "bog",
+      "language": "en",
+      "name": "Rocket’s Scizor",
+      "rarity": "None",
+      "dexId": 212,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "bog-4"
+      },
+      "meta": {
+        "hp": 60,
+        "illustrator": "K. Hoshiba"
+      }
+    },
+    {
+      "id": "bog-5-en",
+      "localId": "5",
+      "setId": "bog",
+      "language": "en",
+      "name": "Rocket’s Sneasel",
+      "rarity": "None",
+      "dexId": 215,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "bog-5"
+      },
+      "meta": {
+        "hp": 60,
+        "illustrator": "Katsura Tabata"
+      }
+    },
+    {
+      "id": "bog-6-en",
+      "localId": "6",
+      "setId": "bog",
+      "language": "en",
+      "name": "Dark Ivysaur",
+      "rarity": "None",
+      "dexId": 2,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "bog-6"
+      },
+      "meta": {
+        "hp": 50,
+        "illustrator": "Shin-ichi Yoshida"
+      }
+    },
+    {
+      "id": "bog-7-en",
+      "localId": "7",
+      "setId": "bog",
+      "language": "en",
+      "name": "Dark Venusaur",
+      "rarity": "None",
+      "dexId": 3,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "bog-7"
+      },
+      "meta": {
+        "hp": 70,
+        "illustrator": "Shin-ichi Yoshida"
+      }
+    },
+    {
+      "id": "bog-8-en",
+      "localId": "8",
+      "setId": "bog",
+      "language": "en",
+      "name": "Rocket’s Mewtwo",
+      "rarity": "None",
+      "dexId": 150,
+      "variants": [
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "bog-8"
+      },
+      "meta": {
+        "hp": 70,
+        "illustrator": "Shin-ichi Yoshida"
+      }
+    },
+    {
+      "id": "bog-9-en",
+      "localId": "9",
+      "setId": "bog",
+      "language": "en",
+      "name": "Rocket’s Hitmonchan",
+      "rarity": "None",
+      "dexId": 107,
+      "variants": [
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "bog-9"
+      },
+      "meta": {
+        "hp": 60,
+        "illustrator": "Ken Sugimori"
+      }
+    }
+  ]
+}

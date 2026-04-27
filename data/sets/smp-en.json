@@ -1,0 +1,6786 @@
+{
+  "set": {
+    "id": "smp",
+    "language": "en",
+    "name": "SM Black Star Promos",
+    "code": "sm",
+    "releaseDate": "2017-02-03",
+    "totalCards": 244,
+    "logoUrl": "https://assets.tcgdex.net/en/sm/smp/logo.png",
+    "symbolUrl": "https://assets.tcgdex.net/univ/sm/smp/symbol.png",
+    "cardIds": [
+      "smp-SM01-en",
+      "smp-SM02-en",
+      "smp-SM03-en",
+      "smp-SM04-en",
+      "smp-SM05-en",
+      "smp-SM06-en",
+      "smp-SM07-en",
+      "smp-SM08-en",
+      "smp-SM09-en",
+      "smp-SM10-en",
+      "smp-SM100-en",
+      "smp-SM101-en",
+      "smp-SM102-en",
+      "smp-SM103-en",
+      "smp-SM104-en",
+      "smp-SM105-en",
+      "smp-SM106-en",
+      "smp-SM107-en",
+      "smp-SM108-en",
+      "smp-SM109-en",
+      "smp-SM11-en",
+      "smp-SM110-en",
+      "smp-SM111-en",
+      "smp-SM112-en",
+      "smp-SM113-en",
+      "smp-SM114-en",
+      "smp-SM115-en",
+      "smp-SM116-en",
+      "smp-SM117-en",
+      "smp-SM118-en",
+      "smp-SM119-en",
+      "smp-SM12-en",
+      "smp-SM120-en",
+      "smp-SM121-en",
+      "smp-SM122-en",
+      "smp-SM123-en",
+      "smp-SM124-en",
+      "smp-SM125-en",
+      "smp-SM126-en",
+      "smp-SM127-en",
+      "smp-SM128-en",
+      "smp-SM129-en",
+      "smp-SM13-en",
+      "smp-SM130-en",
+      "smp-SM131-en",
+      "smp-SM132-en",
+      "smp-SM133-en",
+      "smp-SM134-en",
+      "smp-SM135-en",
+      "smp-SM136-en",
+      "smp-SM137-en",
+      "smp-SM138-en",
+      "smp-SM139-en",
+      "smp-SM14-en",
+      "smp-SM140-en",
+      "smp-SM141-en",
+      "smp-SM142-en",
+      "smp-SM143-en",
+      "smp-SM144-en",
+      "smp-SM145-en",
+      "smp-SM146-en",
+      "smp-SM147-en",
+      "smp-SM148-en",
+      "smp-SM149-en",
+      "smp-SM15-en",
+      "smp-SM150-en",
+      "smp-SM151-en",
+      "smp-SM152-en",
+      "smp-SM153-en",
+      "smp-SM154-en",
+      "smp-SM155-en",
+      "smp-SM156-en",
+      "smp-SM157-en",
+      "smp-SM158-en",
+      "smp-SM159-en",
+      "smp-SM16-en",
+      "smp-SM160-en",
+      "smp-SM161-en",
+      "smp-SM162-en",
+      "smp-SM163-en",
+      "smp-SM164-en",
+      "smp-SM165-en",
+      "smp-SM166-en",
+      "smp-SM167-en",
+      "smp-SM168-en",
+      "smp-SM169-en",
+      "smp-SM17-en",
+      "smp-SM170-en",
+      "smp-SM171-en",
+      "smp-SM172-en",
+      "smp-SM173-en",
+      "smp-SM174-en",
+      "smp-SM175-en",
+      "smp-SM176-en",
+      "smp-SM177-en",
+      "smp-SM178-en",
+      "smp-SM179-en",
+      "smp-SM18-en",
+      "smp-SM180-en",
+      "smp-SM181-en",
+      "smp-SM182-en",
+      "smp-SM183-en",
+      "smp-SM184-en",
+      "smp-SM185-en",
+      "smp-SM186-en",
+      "smp-SM187-en",
+      "smp-SM188-en",
+      "smp-SM189-en",
+      "smp-SM19-en",
+      "smp-SM190-en",
+      "smp-SM191-en",
+      "smp-SM192-en",
+      "smp-SM193-en",
+      "smp-SM194-en",
+      "smp-SM195-en",
+      "smp-SM196-en",
+      "smp-SM197-en",
+      "smp-SM198-en",
+      "smp-SM199-en",
+      "smp-SM20-en",
+      "smp-SM200-en",
+      "smp-SM201-en",
+      "smp-SM202-en",
+      "smp-SM203-en",
+      "smp-SM204-en",
+      "smp-SM205-en",
+      "smp-SM206-en",
+      "smp-SM207-en",
+      "smp-SM208-en",
+      "smp-SM209-en",
+      "smp-SM21-en",
+      "smp-SM210-en",
+      "smp-SM211-en",
+      "smp-SM212-en",
+      "smp-SM213-en",
+      "smp-SM214-en",
+      "smp-SM215-en",
+      "smp-SM216-en",
+      "smp-SM217-en",
+      "smp-SM218-en",
+      "smp-SM219-en",
+      "smp-SM22-en",
+      "smp-SM220-en",
+      "smp-SM221-en",
+      "smp-SM222-en",
+      "smp-SM223-en",
+      "smp-SM224-en",
+      "smp-SM225-en",
+      "smp-SM226-en",
+      "smp-SM227-en",
+      "smp-SM228-en",
+      "smp-SM229-en",
+      "smp-SM23-en",
+      "smp-SM230-en",
+      "smp-SM231-en",
+      "smp-SM232-en",
+      "smp-SM233-en",
+      "smp-SM234-en",
+      "smp-SM235-en",
+      "smp-SM236-en",
+      "smp-SM237-en",
+      "smp-SM238-en",
+      "smp-SM239-en",
+      "smp-SM24-en",
+      "smp-SM240-en",
+      "smp-SM241-en",
+      "smp-SM242-en",
+      "smp-SM243-en",
+      "smp-SM244-en",
+      "smp-SM25-en",
+      "smp-SM26-en",
+      "smp-SM27-en",
+      "smp-SM28-en",
+      "smp-SM29-en",
+      "smp-SM30-en",
+      "smp-SM31-en",
+      "smp-SM32-en",
+      "smp-SM33-en",
+      "smp-SM34-en",
+      "smp-SM35-en",
+      "smp-SM36-en",
+      "smp-SM37-en",
+      "smp-SM38-en",
+      "smp-SM39-en",
+      "smp-SM40-en",
+      "smp-SM41-en",
+      "smp-SM42-en",
+      "smp-SM43-en",
+      "smp-SM44-en",
+      "smp-SM45-en",
+      "smp-SM46-en",
+      "smp-SM47-en",
+      "smp-SM48-en",
+      "smp-SM49-en",
+      "smp-SM50-en",
+      "smp-SM51-en",
+      "smp-SM52-en",
+      "smp-SM53-en",
+      "smp-SM54-en",
+      "smp-SM55-en",
+      "smp-SM56-en",
+      "smp-SM57-en",
+      "smp-SM58-en",
+      "smp-SM59-en",
+      "smp-SM60-en",
+      "smp-SM61-en",
+      "smp-SM62-en",
+      "smp-SM63-en",
+      "smp-SM64-en",
+      "smp-SM65-en",
+      "smp-SM66-en",
+      "smp-SM67-en",
+      "smp-SM68-en",
+      "smp-SM69-en",
+      "smp-SM70-en",
+      "smp-SM71-en",
+      "smp-SM72-en",
+      "smp-SM73-en",
+      "smp-SM74-en",
+      "smp-SM75-en",
+      "smp-SM76-en",
+      "smp-SM77-en",
+      "smp-SM78-en",
+      "smp-SM79-en",
+      "smp-SM80-en",
+      "smp-SM81-en",
+      "smp-SM82-en",
+      "smp-SM83-en",
+      "smp-SM84-en",
+      "smp-SM85-en",
+      "smp-SM86-en",
+      "smp-SM87-en",
+      "smp-SM88-en",
+      "smp-SM89-en",
+      "smp-SM90-en",
+      "smp-SM91-en",
+      "smp-SM92-en",
+      "smp-SM93-en",
+      "smp-SM94-en",
+      "smp-SM95-en",
+      "smp-SM96-en",
+      "smp-SM97-en",
+      "smp-SM98-en",
+      "smp-SM99-en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "smp-SM01-en",
+      "localId": "SM01",
+      "setId": "smp",
+      "language": "en",
+      "name": "Rowlet",
+      "rarity": "Rare",
+      "dexId": 722,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM01/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM01"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "smp-SM02-en",
+      "localId": "SM02",
+      "setId": "smp",
+      "language": "en",
+      "name": "Litten",
+      "rarity": "Rare",
+      "dexId": 725,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM02/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM02"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Megumi Mizutani"
+      }
+    },
+    {
+      "id": "smp-SM03-en",
+      "localId": "SM03",
+      "setId": "smp",
+      "language": "en",
+      "name": "Popplio",
+      "rarity": "Rare",
+      "dexId": 728,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM03/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM03"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "match"
+      }
+    },
+    {
+      "id": "smp-SM04-en",
+      "localId": "SM04",
+      "setId": "smp",
+      "language": "en",
+      "name": "Pikachu",
+      "rarity": "None",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM04/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM04"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "kirisAki"
+      }
+    },
+    {
+      "id": "smp-SM05-en",
+      "localId": "SM05",
+      "setId": "smp",
+      "language": "en",
+      "name": "Snorlax GX",
+      "rarity": "Rare",
+      "dexId": 143,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM05/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM05"
+      },
+      "meta": {
+        "hp": 190,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM06-en",
+      "localId": "SM06",
+      "setId": "smp",
+      "language": "en",
+      "name": "Rockruff",
+      "rarity": "Rare",
+      "dexId": 744,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM06/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM06"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "match"
+      }
+    },
+    {
+      "id": "smp-SM07-en",
+      "localId": "SM07",
+      "setId": "smp",
+      "language": "en",
+      "name": "Pikipek",
+      "rarity": "Rare",
+      "dexId": 731,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM07/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM07"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "match"
+      }
+    },
+    {
+      "id": "smp-SM08-en",
+      "localId": "SM08",
+      "setId": "smp",
+      "language": "en",
+      "name": "Litten",
+      "rarity": "Rare",
+      "dexId": 725,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM08/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM08"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "smp-SM09-en",
+      "localId": "SM09",
+      "setId": "smp",
+      "language": "en",
+      "name": "Togedemaru",
+      "rarity": "Rare",
+      "dexId": 777,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM09/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM09"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "match"
+      }
+    },
+    {
+      "id": "smp-SM10-en",
+      "localId": "SM10",
+      "setId": "smp",
+      "language": "en",
+      "name": "Shiinotic",
+      "rarity": "Rare",
+      "dexId": 756,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM10/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM10"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Mizue"
+      }
+    },
+    {
+      "id": "smp-SM100-en",
+      "localId": "SM100",
+      "setId": "smp",
+      "language": "en",
+      "name": "Lucario GX",
+      "rarity": "Rare",
+      "dexId": 448,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM100/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM100"
+      },
+      "meta": {
+        "hp": 210,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM101-en",
+      "localId": "SM101",
+      "setId": "smp",
+      "language": "en",
+      "name": "Dawn Wings Necrozma GX",
+      "rarity": "Rare",
+      "dexId": 800,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM101/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM101"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM102-en",
+      "localId": "SM102",
+      "setId": "smp",
+      "language": "en",
+      "name": "Dusk Mane Necrozma GX",
+      "rarity": "Rare",
+      "dexId": 800,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM102/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM102"
+      },
+      "meta": {
+        "hp": 190,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM103-en",
+      "localId": "SM103",
+      "setId": "smp",
+      "language": "en",
+      "name": "Lunala GX",
+      "rarity": "Rare",
+      "dexId": 792,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM103/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM103"
+      },
+      "meta": {
+        "hp": 230,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "PLANETA"
+      }
+    },
+    {
+      "id": "smp-SM104-en",
+      "localId": "SM104",
+      "setId": "smp",
+      "language": "en",
+      "name": "Solgaleo GX",
+      "rarity": "Rare",
+      "dexId": 791,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM104/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM104"
+      },
+      "meta": {
+        "hp": 250,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "PLANETA"
+      }
+    },
+    {
+      "id": "smp-SM105-en",
+      "localId": "SM105",
+      "setId": "smp",
+      "language": "en",
+      "name": "Lycanroc",
+      "rarity": "Rare",
+      "dexId": 745,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM105/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM105"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "smp-SM106-en",
+      "localId": "SM106",
+      "setId": "smp",
+      "language": "en",
+      "name": "Dawn Wings Necrozma",
+      "rarity": "Rare",
+      "dexId": 800,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM106/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM106"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "smp-SM107-en",
+      "localId": "SM107",
+      "setId": "smp",
+      "language": "en",
+      "name": "Dusk Mane Necrozma",
+      "rarity": "Rare",
+      "dexId": 800,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM107/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM107"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "smp-SM108-en",
+      "localId": "SM108",
+      "setId": "smp",
+      "language": "en",
+      "name": "Ash's Pikachu",
+      "rarity": "Common",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM108/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM108"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "2017 Pikachu Project"
+      }
+    },
+    {
+      "id": "smp-SM109-en",
+      "localId": "SM109",
+      "setId": "smp",
+      "language": "en",
+      "name": "Ash's Pikachu",
+      "rarity": "Common",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM109/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM109"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "2017 Pikachu Project"
+      }
+    },
+    {
+      "id": "smp-SM11-en",
+      "localId": "SM11",
+      "setId": "smp",
+      "language": "en",
+      "name": "Bruxish",
+      "rarity": "Rare",
+      "dexId": 779,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM11/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM11"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Mizue"
+      }
+    },
+    {
+      "id": "smp-SM110-en",
+      "localId": "SM110",
+      "setId": "smp",
+      "language": "en",
+      "name": "Ash's Pikachu",
+      "rarity": "Common",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM110/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM110"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "2017 Pikachu Project"
+      }
+    },
+    {
+      "id": "smp-SM111-en",
+      "localId": "SM111",
+      "setId": "smp",
+      "language": "en",
+      "name": "Ash's Pikachu",
+      "rarity": "Common",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM111/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM111"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "2017 Pikachu Project"
+      }
+    },
+    {
+      "id": "smp-SM112-en",
+      "localId": "SM112",
+      "setId": "smp",
+      "language": "en",
+      "name": "Ash's Pikachu",
+      "rarity": "Common",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM112/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM112"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "2017 Pikachu Project"
+      }
+    },
+    {
+      "id": "smp-SM113-en",
+      "localId": "SM113",
+      "setId": "smp",
+      "language": "en",
+      "name": "Ash's Pikachu",
+      "rarity": "Common",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM113/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM113"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "2017 Pikachu Project"
+      }
+    },
+    {
+      "id": "smp-SM114-en",
+      "localId": "SM114",
+      "setId": "smp",
+      "language": "en",
+      "name": "Ash's Pikachu",
+      "rarity": "Common",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM114/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM114"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "2017 Pikachu Project"
+      }
+    },
+    {
+      "id": "smp-SM115-en",
+      "localId": "SM115",
+      "setId": "smp",
+      "language": "en",
+      "name": "Pheromosa",
+      "rarity": "Rare",
+      "dexId": 795,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM115/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM115"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "You Iribi"
+      }
+    },
+    {
+      "id": "smp-SM116-en",
+      "localId": "SM116",
+      "setId": "smp",
+      "language": "en",
+      "name": "Xurkitree",
+      "rarity": "Rare",
+      "dexId": 796,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM116/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM116"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "TOKIYA"
+      }
+    },
+    {
+      "id": "smp-SM117-en",
+      "localId": "SM117",
+      "setId": "smp",
+      "language": "en",
+      "name": "Malamar",
+      "rarity": "Rare",
+      "dexId": 687,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM117/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM117"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "smp-SM118-en",
+      "localId": "SM118",
+      "setId": "smp",
+      "language": "en",
+      "name": "Lycanroc",
+      "rarity": "Rare",
+      "dexId": 745,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM118/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM118"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "sui"
+      }
+    },
+    {
+      "id": "smp-SM119-en",
+      "localId": "SM119",
+      "setId": "smp",
+      "language": "en",
+      "name": "Exeggcute",
+      "rarity": "Rare",
+      "dexId": 102,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM119/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM119"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "OOYAMA"
+      }
+    },
+    {
+      "id": "smp-SM12-en",
+      "localId": "SM12",
+      "setId": "smp",
+      "language": "en",
+      "name": "Passimian",
+      "rarity": "Rare",
+      "dexId": 766,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM12/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM12"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Naoki Saito"
+      }
+    },
+    {
+      "id": "smp-SM120-en",
+      "localId": "SM120",
+      "setId": "smp",
+      "language": "en",
+      "name": "Rockruff",
+      "rarity": "Rare",
+      "dexId": 744,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM120/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM120"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Hideki Ishikawa"
+      }
+    },
+    {
+      "id": "smp-SM121-en",
+      "localId": "SM121",
+      "setId": "smp",
+      "language": "en",
+      "name": "Raikou GX",
+      "rarity": "Rare",
+      "dexId": 243,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM121/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM121"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM122-en",
+      "localId": "SM122",
+      "setId": "smp",
+      "language": "en",
+      "name": "Zygarde GX",
+      "rarity": "Rare",
+      "dexId": 718,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM122/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM122"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM123-en",
+      "localId": "SM123",
+      "setId": "smp",
+      "language": "en",
+      "name": "Dawn Wings Necrozma",
+      "rarity": "Rare",
+      "dexId": 800,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM123/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM123"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "nagimiso"
+      }
+    },
+    {
+      "id": "smp-SM124-en",
+      "localId": "SM124",
+      "setId": "smp",
+      "language": "en",
+      "name": "Dusk Mane Necrozma",
+      "rarity": "Rare",
+      "dexId": 800,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM124/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM124"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "nagimiso"
+      }
+    },
+    {
+      "id": "smp-SM125-en",
+      "localId": "SM125",
+      "setId": "smp",
+      "language": "en",
+      "name": "Naganadel GX",
+      "rarity": "Rare",
+      "dexId": 804,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM125"
+      },
+      "meta": {
+        "hp": 210,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM126-en",
+      "localId": "SM126",
+      "setId": "smp",
+      "language": "en",
+      "name": "Ultra Necrozma GX",
+      "rarity": "Rare",
+      "dexId": 800,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM126/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM126"
+      },
+      "meta": {
+        "hp": 190,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "PLANETA Otani"
+      }
+    },
+    {
+      "id": "smp-SM127-en",
+      "localId": "SM127",
+      "setId": "smp",
+      "language": "en",
+      "name": "Alolan Sandslash",
+      "rarity": "Rare",
+      "dexId": 28,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM127/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM127"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "kirisAki"
+      }
+    },
+    {
+      "id": "smp-SM128-en",
+      "localId": "SM128",
+      "setId": "smp",
+      "language": "en",
+      "name": "Alolan Ninetales",
+      "rarity": "Rare",
+      "dexId": 38,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM128/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM128"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Fairy"
+        ],
+        "illustrator": "kirisAki"
+      }
+    },
+    {
+      "id": "smp-SM129-en",
+      "localId": "SM129",
+      "setId": "smp",
+      "language": "en",
+      "name": "Kyogre",
+      "rarity": "Rare",
+      "dexId": 382,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM129/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM129"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Anesaki Dynamic"
+      }
+    },
+    {
+      "id": "smp-SM13-en",
+      "localId": "SM13",
+      "setId": "smp",
+      "language": "en",
+      "name": "Oranguru",
+      "rarity": "Rare",
+      "dexId": 765,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM13/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM13"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "smp-SM130-en",
+      "localId": "SM130",
+      "setId": "smp",
+      "language": "en",
+      "name": "Manectric",
+      "rarity": "Rare",
+      "dexId": 310,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM130/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM130"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Ryota Murayama"
+      }
+    },
+    {
+      "id": "smp-SM131-en",
+      "localId": "SM131",
+      "setId": "smp",
+      "language": "en",
+      "name": "Celesteela",
+      "rarity": "Rare",
+      "dexId": 797,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM131/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM131"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "smp-SM132-en",
+      "localId": "SM132",
+      "setId": "smp",
+      "language": "en",
+      "name": "Delcatty",
+      "rarity": "Rare",
+      "dexId": 301,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM132/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM132"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "0313"
+      }
+    },
+    {
+      "id": "smp-SM133-en",
+      "localId": "SM133",
+      "setId": "smp",
+      "language": "en",
+      "name": "Thundurus GX",
+      "rarity": "Rare",
+      "dexId": 642,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM133/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM133"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM134-en",
+      "localId": "SM134",
+      "setId": "smp",
+      "language": "en",
+      "name": "Tornadus GX",
+      "rarity": "Rare",
+      "dexId": 641,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM134/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM134"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM135-en",
+      "localId": "SM135",
+      "setId": "smp",
+      "language": "en",
+      "name": "Latias",
+      "rarity": "Rare",
+      "dexId": 380,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM135"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "smp-SM136-en",
+      "localId": "SM136",
+      "setId": "smp",
+      "language": "en",
+      "name": "Latios",
+      "rarity": "Rare",
+      "dexId": 381,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM136"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "smp-SM137-en",
+      "localId": "SM137",
+      "setId": "smp",
+      "language": "en",
+      "name": "Reshiram GX",
+      "rarity": "Rare",
+      "dexId": 643,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM137/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM137"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "PLANETA Otani"
+      }
+    },
+    {
+      "id": "smp-SM138-en",
+      "localId": "SM138",
+      "setId": "smp",
+      "language": "en",
+      "name": "Zekrom GX",
+      "rarity": "Rare",
+      "dexId": 644,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM138/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM138"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM139-en",
+      "localId": "SM139",
+      "setId": "smp",
+      "language": "en",
+      "name": "Salamence GX",
+      "rarity": "Rare",
+      "dexId": 373,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM139/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM139"
+      },
+      "meta": {
+        "hp": 250,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM14-en",
+      "localId": "SM14",
+      "setId": "smp",
+      "language": "en",
+      "name": "Lycanroc GX",
+      "rarity": "Rare",
+      "dexId": 745,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM14/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM14"
+      },
+      "meta": {
+        "hp": 200,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM140-en",
+      "localId": "SM140",
+      "setId": "smp",
+      "language": "en",
+      "name": "Salamence",
+      "rarity": "Rare",
+      "dexId": 373,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM140/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM140"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "smp-SM141-en",
+      "localId": "SM141",
+      "setId": "smp",
+      "language": "en",
+      "name": "White Kyurem GX",
+      "rarity": "Rare",
+      "dexId": 646,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM141/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM141"
+      },
+      "meta": {
+        "hp": 190,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM142-en",
+      "localId": "SM142",
+      "setId": "smp",
+      "language": "en",
+      "name": "Kyurem",
+      "rarity": "Rare",
+      "dexId": 646,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM142/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM142"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "TOKIYA"
+      }
+    },
+    {
+      "id": "smp-SM143-en",
+      "localId": "SM143",
+      "setId": "smp",
+      "language": "en",
+      "name": "Moltres",
+      "rarity": "Rare",
+      "dexId": 146,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM143/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM143"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Hitoshi Ariga"
+      }
+    },
+    {
+      "id": "smp-SM144-en",
+      "localId": "SM144",
+      "setId": "smp",
+      "language": "en",
+      "name": "Articuno",
+      "rarity": "Rare",
+      "dexId": 144,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM144"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Hitoshi Ariga"
+      }
+    },
+    {
+      "id": "smp-SM145-en",
+      "localId": "SM145",
+      "setId": "smp",
+      "language": "en",
+      "name": "Zapdos",
+      "rarity": "Rare",
+      "dexId": 145,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM145/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM145"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Hitoshi Ariga"
+      }
+    },
+    {
+      "id": "smp-SM146-en",
+      "localId": "SM146",
+      "setId": "smp",
+      "language": "en",
+      "name": "Leafeon GX",
+      "rarity": "Rare",
+      "dexId": 470,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM146"
+      },
+      "meta": {
+        "hp": 200,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM147-en",
+      "localId": "SM147",
+      "setId": "smp",
+      "language": "en",
+      "name": "Glaceon GX",
+      "rarity": "Rare",
+      "dexId": 471,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM147"
+      },
+      "meta": {
+        "hp": 200,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM148-en",
+      "localId": "SM148",
+      "setId": "smp",
+      "language": "en",
+      "name": "Champions Festival",
+      "rarity": "Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM148/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM148"
+      },
+      "meta": {
+        "illustrator": "Naoki Saito"
+      }
+    },
+    {
+      "id": "smp-SM149-en",
+      "localId": "SM149",
+      "setId": "smp",
+      "language": "en",
+      "name": "Suicune",
+      "rarity": "Rare",
+      "dexId": 245,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM149/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM149"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Anesaki Dynamic"
+      }
+    },
+    {
+      "id": "smp-SM15-en",
+      "localId": "SM15",
+      "setId": "smp",
+      "language": "en",
+      "name": "Zygarde",
+      "rarity": "Rare",
+      "dexId": 718,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM15/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM15"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "kawayoo"
+      }
+    },
+    {
+      "id": "smp-SM150-en",
+      "localId": "SM150",
+      "setId": "smp",
+      "language": "en",
+      "name": "Raikou",
+      "rarity": "Rare",
+      "dexId": 243,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM150/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM150"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "smp-SM151-en",
+      "localId": "SM151",
+      "setId": "smp",
+      "language": "en",
+      "name": "Giratina",
+      "rarity": "Rare",
+      "dexId": 487,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM151/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM151"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Hasuno"
+      }
+    },
+    {
+      "id": "smp-SM152-en",
+      "localId": "SM152",
+      "setId": "smp",
+      "language": "en",
+      "name": "Tapu Lele",
+      "rarity": "Rare",
+      "dexId": 786,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM152/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM152"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Fairy"
+        ],
+        "illustrator": "Mizue"
+      }
+    },
+    {
+      "id": "smp-SM153-en",
+      "localId": "SM153",
+      "setId": "smp",
+      "language": "en",
+      "name": "Rowlet",
+      "rarity": "Rare",
+      "dexId": 722,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM153/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM153"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "smp-SM154-en",
+      "localId": "SM154",
+      "setId": "smp",
+      "language": "en",
+      "name": "Salandit",
+      "rarity": "Rare",
+      "dexId": 757,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM154/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM154"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Naoki Saito"
+      }
+    },
+    {
+      "id": "smp-SM155-en",
+      "localId": "SM155",
+      "setId": "smp",
+      "language": "en",
+      "name": "Kingdra GX",
+      "rarity": "Rare",
+      "dexId": 230,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM155"
+      },
+      "meta": {
+        "hp": 230,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM156-en",
+      "localId": "SM156",
+      "setId": "smp",
+      "language": "en",
+      "name": "Dragonite GX",
+      "rarity": "Rare",
+      "dexId": 149,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM156"
+      },
+      "meta": {
+        "hp": 250,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM157-en",
+      "localId": "SM157",
+      "setId": "smp",
+      "language": "en",
+      "name": "Pikachu",
+      "rarity": "Rare",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM157/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM157"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Megumi Mizutani"
+      }
+    },
+    {
+      "id": "smp-SM158-en",
+      "localId": "SM158",
+      "setId": "smp",
+      "language": "en",
+      "name": "Charizard",
+      "rarity": "Rare",
+      "dexId": 6,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM158/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM158"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Anesaki Dynamic"
+      }
+    },
+    {
+      "id": "smp-SM159-en",
+      "localId": "SM159",
+      "setId": "smp",
+      "language": "en",
+      "name": "Zapdos",
+      "rarity": "Rare",
+      "dexId": 145,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM159/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM159"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Misa Tsutsui"
+      }
+    },
+    {
+      "id": "smp-SM16-en",
+      "localId": "SM16",
+      "setId": "smp",
+      "language": "en",
+      "name": "Solgaleo GX",
+      "rarity": "Rare",
+      "dexId": 791,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM16/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM16"
+      },
+      "meta": {
+        "hp": 250,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "PLANETA"
+      }
+    },
+    {
+      "id": "smp-SM160-en",
+      "localId": "SM160",
+      "setId": "smp",
+      "language": "en",
+      "name": "Nidoqueen",
+      "rarity": "Rare",
+      "dexId": 31,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM160/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM160"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "smp-SM161-en",
+      "localId": "SM161",
+      "setId": "smp",
+      "language": "en",
+      "name": "Jirachi",
+      "rarity": "Rare",
+      "dexId": 385,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM161/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM161"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Mizue"
+      }
+    },
+    {
+      "id": "smp-SM162-en",
+      "localId": "SM162",
+      "setId": "smp",
+      "language": "en",
+      "name": "Pikachu",
+      "rarity": "Rare",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM162/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM162"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Saya Tsuruta"
+      }
+    },
+    {
+      "id": "smp-SM163-en",
+      "localId": "SM163",
+      "setId": "smp",
+      "language": "en",
+      "name": "Mimikyu",
+      "rarity": "Rare",
+      "dexId": 778,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM163/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM163"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fairy"
+        ],
+        "illustrator": "Saya Tsuruta"
+      }
+    },
+    {
+      "id": "smp-SM164-en",
+      "localId": "SM164",
+      "setId": "smp",
+      "language": "en",
+      "name": "Deoxys",
+      "rarity": "Rare",
+      "dexId": 386,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM164/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM164"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "You Iribi"
+      }
+    },
+    {
+      "id": "smp-SM165-en",
+      "localId": "SM165",
+      "setId": "smp",
+      "language": "en",
+      "name": "Ultra Necrozma",
+      "rarity": "Rare",
+      "dexId": 800,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM165/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM165"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "smp-SM166-en",
+      "localId": "SM166",
+      "setId": "smp",
+      "language": "en",
+      "name": "Magikarp & Wailord GX",
+      "rarity": "Rare",
+      "dexId": 129,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM166/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM166"
+      },
+      "meta": {
+        "hp": 300,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "smp-SM167-en",
+      "localId": "SM167",
+      "setId": "smp",
+      "language": "en",
+      "name": "Celebi & Venusaur GX",
+      "rarity": "Ultra Rare",
+      "dexId": 3,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM167"
+      },
+      "meta": {
+        "hp": 270,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "smp-SM168-en",
+      "localId": "SM168",
+      "setId": "smp",
+      "language": "en",
+      "name": "Pikachu & Zekrom GX",
+      "rarity": "Ultra Rare",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM168"
+      },
+      "meta": {
+        "hp": 240,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "kawayoo"
+      }
+    },
+    {
+      "id": "smp-SM169-en",
+      "localId": "SM169",
+      "setId": "smp",
+      "language": "en",
+      "name": "Eevee & Snorlax GX",
+      "rarity": "Ultra Rare",
+      "dexId": 133,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM169"
+      },
+      "meta": {
+        "hp": 270,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Tomokazu Komiya"
+      }
+    },
+    {
+      "id": "smp-SM17-en",
+      "localId": "SM17",
+      "setId": "smp",
+      "language": "en",
+      "name": "Lunala GX",
+      "rarity": "Rare",
+      "dexId": 792,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM17/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM17"
+      },
+      "meta": {
+        "hp": 250,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "PLANETA"
+      }
+    },
+    {
+      "id": "smp-SM170-en",
+      "localId": "SM170",
+      "setId": "smp",
+      "language": "en",
+      "name": "Detective Pikachu",
+      "rarity": "Rare",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM170"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM171-en",
+      "localId": "SM171",
+      "setId": "smp",
+      "language": "en",
+      "name": "Flareon GX",
+      "rarity": "Rare",
+      "dexId": 136,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM171/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM171"
+      },
+      "meta": {
+        "hp": 210,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "PLANETA Otani"
+      }
+    },
+    {
+      "id": "smp-SM172-en",
+      "localId": "SM172",
+      "setId": "smp",
+      "language": "en",
+      "name": "Vaporeon GX",
+      "rarity": "Rare",
+      "dexId": 134,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM172/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM172"
+      },
+      "meta": {
+        "hp": 210,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "PLANETA Otani"
+      }
+    },
+    {
+      "id": "smp-SM173-en",
+      "localId": "SM173",
+      "setId": "smp",
+      "language": "en",
+      "name": "Jolteon GX",
+      "rarity": "Rare",
+      "dexId": 135,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM173/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM173"
+      },
+      "meta": {
+        "hp": 200,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "PLANETA Otani"
+      }
+    },
+    {
+      "id": "smp-SM174-en",
+      "localId": "SM174",
+      "setId": "smp",
+      "language": "en",
+      "name": "Eevee GX",
+      "rarity": "Rare",
+      "dexId": 133,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM174/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM174"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "PLANETA Otani"
+      }
+    },
+    {
+      "id": "smp-SM175-en",
+      "localId": "SM175",
+      "setId": "smp",
+      "language": "en",
+      "name": "Eevee GX",
+      "rarity": "Rare",
+      "dexId": 133,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM175/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM175"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "PLANETA Otani"
+      }
+    },
+    {
+      "id": "smp-SM176-en",
+      "localId": "SM176",
+      "setId": "smp",
+      "language": "en",
+      "name": "Eevee GX",
+      "rarity": "Rare",
+      "dexId": 133,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM176/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM176"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "PLANETA Otani"
+      }
+    },
+    {
+      "id": "smp-SM177-en",
+      "localId": "SM177",
+      "setId": "smp",
+      "language": "en",
+      "name": "Meltan",
+      "rarity": "Rare",
+      "dexId": 808,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM177/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM177"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "smp-SM178-en",
+      "localId": "SM178",
+      "setId": "smp",
+      "language": "en",
+      "name": "Melmetal GX",
+      "rarity": "Rare",
+      "dexId": 809,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM178/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM178"
+      },
+      "meta": {
+        "hp": 220,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "PLANETA Otani"
+      }
+    },
+    {
+      "id": "smp-SM179-en",
+      "localId": "SM179",
+      "setId": "smp",
+      "language": "en",
+      "name": "Volcanion",
+      "rarity": "Rare",
+      "dexId": 721,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM179"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM18-en",
+      "localId": "SM18",
+      "setId": "smp",
+      "language": "en",
+      "name": "Alolan Sandslash",
+      "rarity": "Rare",
+      "dexId": 28,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM18/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM18"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "TOKIYA"
+      }
+    },
+    {
+      "id": "smp-SM180-en",
+      "localId": "SM180",
+      "setId": "smp",
+      "language": "en",
+      "name": "Stakataka",
+      "rarity": "Rare",
+      "dexId": 805,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM180"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM181-en",
+      "localId": "SM181",
+      "setId": "smp",
+      "language": "en",
+      "name": "Melmetal",
+      "rarity": "Rare",
+      "dexId": 809,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM181"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Metal"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM182-en",
+      "localId": "SM182",
+      "setId": "smp",
+      "language": "en",
+      "name": "Persian",
+      "rarity": "Rare",
+      "dexId": 53,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM182"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM183-en",
+      "localId": "SM183",
+      "setId": "smp",
+      "language": "en",
+      "name": "Pikachu",
+      "rarity": "Rare",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM183"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM184-en",
+      "localId": "SM184",
+      "setId": "smp",
+      "language": "en",
+      "name": "Eevee",
+      "rarity": "Rare",
+      "dexId": 133,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM184"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM185-en",
+      "localId": "SM185",
+      "setId": "smp",
+      "language": "en",
+      "name": "Typhlosion",
+      "rarity": "Rare",
+      "dexId": 157,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM185"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Hideki Ishikawa"
+      }
+    },
+    {
+      "id": "smp-SM186-en",
+      "localId": "SM186",
+      "setId": "smp",
+      "language": "en",
+      "name": "Flareon",
+      "rarity": "Rare",
+      "dexId": 136,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM186"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "smp-SM187-en",
+      "localId": "SM187",
+      "setId": "smp",
+      "language": "en",
+      "name": "Alolan Marowak GX",
+      "rarity": "Rare",
+      "dexId": 105,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM187/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM187"
+      },
+      "meta": {
+        "hp": 200,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM188-en",
+      "localId": "SM188",
+      "setId": "smp",
+      "language": "en",
+      "name": "Kangaskhan GX",
+      "rarity": "Rare",
+      "dexId": 115,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM188"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "aky CG Works"
+      }
+    },
+    {
+      "id": "smp-SM189-en",
+      "localId": "SM189",
+      "setId": "smp",
+      "language": "en",
+      "name": "Blastoise GX",
+      "rarity": "Rare",
+      "dexId": 9,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM189"
+      },
+      "meta": {
+        "hp": 240,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "sadaji"
+      }
+    },
+    {
+      "id": "smp-SM19-en",
+      "localId": "SM19",
+      "setId": "smp",
+      "language": "en",
+      "name": "Oricorio",
+      "rarity": "Rare",
+      "dexId": 741,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM19/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM19"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "TOKIYA"
+      }
+    },
+    {
+      "id": "smp-SM190-en",
+      "localId": "SM190",
+      "setId": "smp",
+      "language": "en",
+      "name": "Detective Pikachu",
+      "rarity": "Rare",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM190"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM191-en",
+      "localId": "SM191",
+      "setId": "smp",
+      "language": "en",
+      "name": "Mewtwo & Mew GX",
+      "rarity": "None",
+      "dexId": 150,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM191"
+      },
+      "meta": {
+        "hp": 270,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "sui"
+      }
+    },
+    {
+      "id": "smp-SM192-en",
+      "localId": "SM192",
+      "setId": "smp",
+      "language": "en",
+      "name": "Lucario & Melmetal GX",
+      "rarity": "Rare",
+      "dexId": 448,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM192"
+      },
+      "meta": {
+        "hp": 260,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "nagimiso"
+      }
+    },
+    {
+      "id": "smp-SM193-en",
+      "localId": "SM193",
+      "setId": "smp",
+      "language": "en",
+      "name": "Garchomp & Giratina GX",
+      "rarity": "Rare",
+      "dexId": 445,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM193"
+      },
+      "meta": {
+        "hp": 270,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Anesaki Dynamic"
+      }
+    },
+    {
+      "id": "smp-SM194-en",
+      "localId": "SM194",
+      "setId": "smp",
+      "language": "en",
+      "name": "Detective Pikachu",
+      "rarity": "Rare",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM194"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "MPC Film"
+      }
+    },
+    {
+      "id": "smp-SM195-en",
+      "localId": "SM195",
+      "setId": "smp",
+      "language": "en",
+      "name": "Charizard GX",
+      "rarity": "None",
+      "dexId": 6,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM195"
+      },
+      "meta": {
+        "hp": 250,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Framestore"
+      }
+    },
+    {
+      "id": "smp-SM196-en",
+      "localId": "SM196",
+      "setId": "smp",
+      "language": "en",
+      "name": "Mewtwo GX",
+      "rarity": "Rare",
+      "dexId": 150,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM196"
+      },
+      "meta": {
+        "hp": 190,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "MPC Film"
+      }
+    },
+    {
+      "id": "smp-SM197-en",
+      "localId": "SM197",
+      "setId": "smp",
+      "language": "en",
+      "name": "Greninja GX",
+      "rarity": "None",
+      "dexId": 658,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM197"
+      },
+      "meta": {
+        "hp": 230,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "MPC Film"
+      }
+    },
+    {
+      "id": "smp-SM198-en",
+      "localId": "SM198",
+      "setId": "smp",
+      "language": "en",
+      "name": "Bulbasaur",
+      "rarity": "Rare",
+      "dexId": 1,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM198"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM199-en",
+      "localId": "SM199",
+      "setId": "smp",
+      "language": "en",
+      "name": "Psyduck",
+      "rarity": "Rare",
+      "dexId": 54,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM199"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM20-en",
+      "localId": "SM20",
+      "setId": "smp",
+      "language": "en",
+      "name": "Mudsdale",
+      "rarity": "Rare",
+      "dexId": 750,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM20/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM20"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "smp-SM200-en",
+      "localId": "SM200",
+      "setId": "smp",
+      "language": "en",
+      "name": "Snubbull",
+      "rarity": "Rare",
+      "dexId": 209,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM200"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fairy"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM201-en",
+      "localId": "SM201",
+      "setId": "smp",
+      "language": "en",
+      "name": "Reshiram & Charizard GX",
+      "rarity": "Ultra Rare",
+      "dexId": 6,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM201/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM201"
+      },
+      "meta": {
+        "hp": 270,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Ryota Murayama"
+      }
+    },
+    {
+      "id": "smp-SM202-en",
+      "localId": "SM202",
+      "setId": "smp",
+      "language": "en",
+      "name": "Amoonguss",
+      "rarity": "None",
+      "dexId": 591,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM202/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM202"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM203-en",
+      "localId": "SM203",
+      "setId": "smp",
+      "language": "en",
+      "name": "Tapu Fini",
+      "rarity": "Rare",
+      "dexId": 788,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM203/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM203"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM204-en",
+      "localId": "SM204",
+      "setId": "smp",
+      "language": "en",
+      "name": "Necrozma",
+      "rarity": "Rare",
+      "dexId": 800,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM204/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM204"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM205-en",
+      "localId": "SM205",
+      "setId": "smp",
+      "language": "en",
+      "name": "Terrakion",
+      "rarity": "Rare",
+      "dexId": 639,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM205/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM205"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM206-en",
+      "localId": "SM206",
+      "setId": "smp",
+      "language": "en",
+      "name": "Pikachu",
+      "rarity": "Rare",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM206/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM206"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM207-en",
+      "localId": "SM207",
+      "setId": "smp",
+      "language": "en",
+      "name": "Sudowoodo",
+      "rarity": "Rare",
+      "dexId": 185,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM207/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM207"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM208-en",
+      "localId": "SM208",
+      "setId": "smp",
+      "language": "en",
+      "name": "Vikavolt",
+      "rarity": "Rare",
+      "dexId": 738,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM208/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM208"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Misa Tsutsui"
+      }
+    },
+    {
+      "id": "smp-SM209-en",
+      "localId": "SM209",
+      "setId": "smp",
+      "language": "en",
+      "name": "Stakataka",
+      "rarity": "Rare",
+      "dexId": 805,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM209/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM209"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "smp-SM21-en",
+      "localId": "SM21",
+      "setId": "smp",
+      "language": "en",
+      "name": "Drampa",
+      "rarity": "Rare",
+      "dexId": 780,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM21/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM21"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "match"
+      }
+    },
+    {
+      "id": "smp-SM210-en",
+      "localId": "SM210",
+      "setId": "smp",
+      "language": "en",
+      "name": "Moltres & Zapdos & Articuno GX",
+      "rarity": "None",
+      "dexId": 146,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM210/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM210"
+      },
+      "meta": {
+        "hp": 300,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "HYOGONOSUKE"
+      }
+    },
+    {
+      "id": "smp-SM211-en",
+      "localId": "SM211",
+      "setId": "smp",
+      "language": "en",
+      "name": "Charizard GX",
+      "rarity": "None",
+      "dexId": 6,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM211/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM211"
+      },
+      "meta": {
+        "hp": 250,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM212-en",
+      "localId": "SM212",
+      "setId": "smp",
+      "language": "en",
+      "name": "Gyarados GX",
+      "rarity": "None",
+      "dexId": 130,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM212/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM212"
+      },
+      "meta": {
+        "hp": 230,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM213-en",
+      "localId": "SM213",
+      "setId": "smp",
+      "language": "en",
+      "name": "Raichu GX",
+      "rarity": "None",
+      "dexId": 26,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM213/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM213"
+      },
+      "meta": {
+        "hp": 210,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM214-en",
+      "localId": "SM214",
+      "setId": "smp",
+      "language": "en",
+      "name": "Mewtwo",
+      "rarity": "Rare",
+      "dexId": 150,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM214/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM214"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM215-en",
+      "localId": "SM215",
+      "setId": "smp",
+      "language": "en",
+      "name": "Mew",
+      "rarity": "Rare",
+      "dexId": 151,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM215/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM215"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM216-en",
+      "localId": "SM216",
+      "setId": "smp",
+      "language": "en",
+      "name": "Porygon-Z GX",
+      "rarity": "None",
+      "dexId": 474,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM216/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM216"
+      },
+      "meta": {
+        "hp": 240,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM217-en",
+      "localId": "SM217",
+      "setId": "smp",
+      "language": "en",
+      "name": "Trevenant & Dusknoir GX",
+      "rarity": "Rare",
+      "dexId": 709,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM217/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM217"
+      },
+      "meta": {
+        "hp": 270,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM218-en",
+      "localId": "SM218",
+      "setId": "smp",
+      "language": "en",
+      "name": "Buzzwole",
+      "rarity": "Rare",
+      "dexId": 794,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM218"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM219-en",
+      "localId": "SM219",
+      "setId": "smp",
+      "language": "en",
+      "name": "Entei",
+      "rarity": "Rare",
+      "dexId": 244,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM219"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM22-en",
+      "localId": "SM22",
+      "setId": "smp",
+      "language": "en",
+      "name": "Rowlet",
+      "rarity": "Rare",
+      "dexId": 722,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM22/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM22"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM220-en",
+      "localId": "SM220",
+      "setId": "smp",
+      "language": "en",
+      "name": "Phione",
+      "rarity": "Rare",
+      "dexId": 489,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM220"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM221-en",
+      "localId": "SM221",
+      "setId": "smp",
+      "language": "en",
+      "name": "Blacephalon",
+      "rarity": "Rare",
+      "dexId": 806,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM221"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "smp-SM222-en",
+      "localId": "SM222",
+      "setId": "smp",
+      "language": "en",
+      "name": "Mismagius",
+      "rarity": "Rare",
+      "dexId": 429,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM222"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM223-en",
+      "localId": "SM223",
+      "setId": "smp",
+      "language": "en",
+      "name": "Terrakion",
+      "rarity": "Rare",
+      "dexId": 639,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM223"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM224-en",
+      "localId": "SM224",
+      "setId": "smp",
+      "language": "en",
+      "name": "Celebi",
+      "rarity": "Rare",
+      "dexId": 251,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM224"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM225-en",
+      "localId": "SM225",
+      "setId": "smp",
+      "language": "en",
+      "name": "Victini",
+      "rarity": "Rare",
+      "dexId": 494,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM225"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Nagimiso"
+      }
+    },
+    {
+      "id": "smp-SM226-en",
+      "localId": "SM226",
+      "setId": "smp",
+      "language": "en",
+      "name": "Charizard",
+      "rarity": "Rare",
+      "dexId": 6,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM226"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM227-en",
+      "localId": "SM227",
+      "setId": "smp",
+      "language": "en",
+      "name": "Pikachu",
+      "rarity": "Rare",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM227"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM228-en",
+      "localId": "SM228",
+      "setId": "smp",
+      "language": "en",
+      "name": "Armored Mewtwo",
+      "rarity": "Rare",
+      "dexId": 150,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM228"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM229-en",
+      "localId": "SM229",
+      "setId": "smp",
+      "language": "en",
+      "name": "Venusaur & Snivy GX",
+      "rarity": "Rare",
+      "dexId": 3,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM229"
+      },
+      "meta": {
+        "hp": 270,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM23-en",
+      "localId": "SM23",
+      "setId": "smp",
+      "language": "en",
+      "name": "Litten",
+      "rarity": "Rare",
+      "dexId": 725,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM23/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM23"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM230-en",
+      "localId": "SM230",
+      "setId": "smp",
+      "language": "en",
+      "name": "Charizard & Braixen GX",
+      "rarity": "Rare",
+      "dexId": 6,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM230"
+      },
+      "meta": {
+        "hp": 270,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM231-en",
+      "localId": "SM231",
+      "setId": "smp",
+      "language": "en",
+      "name": "Champions Festival",
+      "rarity": "Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM231"
+      },
+      "meta": {}
+    },
+    {
+      "id": "smp-SM232-en",
+      "localId": "SM232",
+      "setId": "smp",
+      "language": "en",
+      "name": "Pikachu GX",
+      "rarity": "Rare",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM232"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM233-en",
+      "localId": "SM233",
+      "setId": "smp",
+      "language": "en",
+      "name": "Eevee GX",
+      "rarity": "Rare",
+      "dexId": 133,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM233"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM234-en",
+      "localId": "SM234",
+      "setId": "smp",
+      "language": "en",
+      "name": "Pikachu",
+      "rarity": "Rare",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM234"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM235-en",
+      "localId": "SM235",
+      "setId": "smp",
+      "language": "en",
+      "name": "Eevee",
+      "rarity": "Rare",
+      "dexId": 133,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM235"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM236-en",
+      "localId": "SM236",
+      "setId": "smp",
+      "language": "en",
+      "name": "Alolan Sandslash GX",
+      "rarity": "Rare",
+      "dexId": 28,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM236"
+      },
+      "meta": {
+        "hp": 200,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM237-en",
+      "localId": "SM237",
+      "setId": "smp",
+      "language": "en",
+      "name": "Leafeon",
+      "rarity": "Rare",
+      "dexId": 470,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM237"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM238-en",
+      "localId": "SM238",
+      "setId": "smp",
+      "language": "en",
+      "name": "Glaceon",
+      "rarity": "Rare",
+      "dexId": 471,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM238"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM239-en",
+      "localId": "SM239",
+      "setId": "smp",
+      "language": "en",
+      "name": "Carracosta GX",
+      "rarity": "Rare",
+      "dexId": 565,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM239"
+      },
+      "meta": {
+        "hp": 250,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM24-en",
+      "localId": "SM24",
+      "setId": "smp",
+      "language": "en",
+      "name": "Popplio",
+      "rarity": "Rare",
+      "dexId": 728,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM24/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM24"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM240-en",
+      "localId": "SM240",
+      "setId": "smp",
+      "language": "en",
+      "name": "Espeon & Deoxys GX",
+      "rarity": "Rare",
+      "dexId": 196,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM240"
+      },
+      "meta": {
+        "hp": 260,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM241-en",
+      "localId": "SM241",
+      "setId": "smp",
+      "language": "en",
+      "name": "Umbreon & Darkrai GX",
+      "rarity": "Rare",
+      "dexId": 197,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM241"
+      },
+      "meta": {
+        "hp": 270,
+        "types": [
+          "Darkness"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM242-en",
+      "localId": "SM242",
+      "setId": "smp",
+      "language": "en",
+      "name": "Eevee GX",
+      "rarity": "Rare",
+      "dexId": 133,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM242"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM243-en",
+      "localId": "SM243",
+      "setId": "smp",
+      "language": "en",
+      "name": "Regigigas",
+      "rarity": "Rare",
+      "dexId": 486,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM243"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM244-en",
+      "localId": "SM244",
+      "setId": "smp",
+      "language": "en",
+      "name": "Aipom",
+      "rarity": "Rare",
+      "dexId": 190,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM244"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "smp-SM25-en",
+      "localId": "SM25",
+      "setId": "smp",
+      "language": "en",
+      "name": "Lurantis",
+      "rarity": "Rare",
+      "dexId": 754,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM25/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM25"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "smp-SM26-en",
+      "localId": "SM26",
+      "setId": "smp",
+      "language": "en",
+      "name": "Tsareena",
+      "rarity": "Rare",
+      "dexId": 763,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM26/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM26"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Naoki Saito"
+      }
+    },
+    {
+      "id": "smp-SM27-en",
+      "localId": "SM27",
+      "setId": "smp",
+      "language": "en",
+      "name": "Turtonator",
+      "rarity": "Rare",
+      "dexId": 776,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM27/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM27"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "TOKIYA"
+      }
+    },
+    {
+      "id": "smp-SM28-en",
+      "localId": "SM28",
+      "setId": "smp",
+      "language": "en",
+      "name": "Vikavolt",
+      "rarity": "Rare",
+      "dexId": 738,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM28/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM28"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "smp-SM29-en",
+      "localId": "SM29",
+      "setId": "smp",
+      "language": "en",
+      "name": "Mimikyu",
+      "rarity": "Rare",
+      "dexId": 778,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM29/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM29"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "smp-SM30-en",
+      "localId": "SM30",
+      "setId": "smp",
+      "language": "en",
+      "name": "Tapu Koko",
+      "rarity": "Rare",
+      "dexId": 785,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM30/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM30"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "kirisAki"
+      }
+    },
+    {
+      "id": "smp-SM31-en",
+      "localId": "SM31",
+      "setId": "smp",
+      "language": "en",
+      "name": "Tapu Koko",
+      "rarity": "Rare",
+      "dexId": 785,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM31/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM31"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "kirisAki"
+      }
+    },
+    {
+      "id": "smp-SM32-en",
+      "localId": "SM32",
+      "setId": "smp",
+      "language": "en",
+      "name": "Tapu Bulu GX",
+      "rarity": "Rare",
+      "dexId": 787,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM32/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM32"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "PLANETA"
+      }
+    },
+    {
+      "id": "smp-SM33-en",
+      "localId": "SM33",
+      "setId": "smp",
+      "language": "en",
+      "name": "Tapu Koko GX",
+      "rarity": "Rare",
+      "dexId": 785,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM33/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM33"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM34-en",
+      "localId": "SM34",
+      "setId": "smp",
+      "language": "en",
+      "name": "Bewear GX",
+      "rarity": "Rare",
+      "dexId": 760,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM34/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM34"
+      },
+      "meta": {
+        "hp": 210,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM35-en",
+      "localId": "SM35",
+      "setId": "smp",
+      "language": "en",
+      "name": "Espeon GX",
+      "rarity": "Rare",
+      "dexId": 196,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM35/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM35"
+      },
+      "meta": {
+        "hp": 200,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM36-en",
+      "localId": "SM36",
+      "setId": "smp",
+      "language": "en",
+      "name": "Umbreon GX",
+      "rarity": "Rare",
+      "dexId": 197,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM36/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM36"
+      },
+      "meta": {
+        "hp": 200,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM37-en",
+      "localId": "SM37",
+      "setId": "smp",
+      "language": "en",
+      "name": "Decidueye GX",
+      "rarity": "Rare",
+      "dexId": 724,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM37/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM37"
+      },
+      "meta": {
+        "hp": 240,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM38-en",
+      "localId": "SM38",
+      "setId": "smp",
+      "language": "en",
+      "name": "Incineroar GX",
+      "rarity": "Rare",
+      "dexId": 727,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM38/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM38"
+      },
+      "meta": {
+        "hp": 250,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM39-en",
+      "localId": "SM39",
+      "setId": "smp",
+      "language": "en",
+      "name": "Primarina GX",
+      "rarity": "Rare",
+      "dexId": 730,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM39/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM39"
+      },
+      "meta": {
+        "hp": 250,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM40-en",
+      "localId": "SM40",
+      "setId": "smp",
+      "language": "en",
+      "name": "Jangmo-o",
+      "rarity": "Rare",
+      "dexId": 782,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM40/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM40"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Naoki Saito"
+      }
+    },
+    {
+      "id": "smp-SM41-en",
+      "localId": "SM41",
+      "setId": "smp",
+      "language": "en",
+      "name": "Komala",
+      "rarity": "Rare",
+      "dexId": 775,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM41/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM41"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "nagimiso"
+      }
+    },
+    {
+      "id": "smp-SM42-en",
+      "localId": "SM42",
+      "setId": "smp",
+      "language": "en",
+      "name": "Cosmog",
+      "rarity": "Rare",
+      "dexId": 789,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM42/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM42"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Megumi Mizutani"
+      }
+    },
+    {
+      "id": "smp-SM43-en",
+      "localId": "SM43",
+      "setId": "smp",
+      "language": "en",
+      "name": "Alolan Meowth",
+      "rarity": "Rare",
+      "dexId": 52,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM43/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM43"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Megumi Mizutani"
+      }
+    },
+    {
+      "id": "smp-SM44-en",
+      "localId": "SM44",
+      "setId": "smp",
+      "language": "en",
+      "name": "Togedemaru",
+      "rarity": "Rare",
+      "dexId": 777,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM44/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM44"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Sanosuke Sakuma"
+      }
+    },
+    {
+      "id": "smp-SM45-en",
+      "localId": "SM45",
+      "setId": "smp",
+      "language": "en",
+      "name": "Tapu Lele",
+      "rarity": "Rare",
+      "dexId": 785,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM45/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM45"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "You Iribi"
+      }
+    },
+    {
+      "id": "smp-SM46-en",
+      "localId": "SM46",
+      "setId": "smp",
+      "language": "en",
+      "name": "Seviper",
+      "rarity": "Rare",
+      "dexId": 336,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM46/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM46"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Eri Yamaki"
+      }
+    },
+    {
+      "id": "smp-SM47-en",
+      "localId": "SM47",
+      "setId": "smp",
+      "language": "en",
+      "name": "Crabominable",
+      "rarity": "Rare",
+      "dexId": 740,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM47/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM47"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "smp-SM48-en",
+      "localId": "SM48",
+      "setId": "smp",
+      "language": "en",
+      "name": "Zygarde",
+      "rarity": "Rare",
+      "dexId": 718,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM48/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM48"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "smp-SM49-en",
+      "localId": "SM49",
+      "setId": "smp",
+      "language": "en",
+      "name": "Bewear",
+      "rarity": "Rare",
+      "dexId": 760,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM49/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM49"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "smp-SM50-en",
+      "localId": "SM50",
+      "setId": "smp",
+      "language": "en",
+      "name": "Tapu Koko GX",
+      "rarity": "Rare",
+      "dexId": 785,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM50/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM50"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM51-en",
+      "localId": "SM51",
+      "setId": "smp",
+      "language": "en",
+      "name": "Alolan Meowth",
+      "rarity": "Rare",
+      "dexId": 52,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM51/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM51"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "sui"
+      }
+    },
+    {
+      "id": "smp-SM52-en",
+      "localId": "SM52",
+      "setId": "smp",
+      "language": "en",
+      "name": "Golisopod",
+      "rarity": "Rare",
+      "dexId": 768,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM52/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM52"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Naoki Saito"
+      }
+    },
+    {
+      "id": "smp-SM53-en",
+      "localId": "SM53",
+      "setId": "smp",
+      "language": "en",
+      "name": "Dhelmise",
+      "rarity": "Rare",
+      "dexId": 781,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM53/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM53"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "smp-SM54-en",
+      "localId": "SM54",
+      "setId": "smp",
+      "language": "en",
+      "name": "Lucario",
+      "rarity": "Rare",
+      "dexId": 448,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM54/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM54"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Anesaki Dynamic"
+      }
+    },
+    {
+      "id": "smp-SM55-en",
+      "localId": "SM55",
+      "setId": "smp",
+      "language": "en",
+      "name": "Decidueye",
+      "rarity": "Rare",
+      "dexId": 724,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM55/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM55"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "smp-SM56-en",
+      "localId": "SM56",
+      "setId": "smp",
+      "language": "en",
+      "name": "Tsareena GX",
+      "rarity": "Rare",
+      "dexId": 763,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM56/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM56"
+      },
+      "meta": {
+        "hp": 230,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM57-en",
+      "localId": "SM57",
+      "setId": "smp",
+      "language": "en",
+      "name": "Ho-Oh GX",
+      "rarity": "Rare",
+      "dexId": 250,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM57/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM57"
+      },
+      "meta": {
+        "hp": 190,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM58-en",
+      "localId": "SM58",
+      "setId": "smp",
+      "language": "en",
+      "name": "Necrozma GX",
+      "rarity": "Rare",
+      "dexId": 800,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM58/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM58"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM59-en",
+      "localId": "SM59",
+      "setId": "smp",
+      "language": "en",
+      "name": "Marshadow GX",
+      "rarity": "Rare",
+      "dexId": 802,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM59/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM59"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM60-en",
+      "localId": "SM60",
+      "setId": "smp",
+      "language": "en",
+      "name": "Charizard GX",
+      "rarity": "Rare",
+      "dexId": 6,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM60/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM60"
+      },
+      "meta": {
+        "hp": 250,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM61-en",
+      "localId": "SM61",
+      "setId": "smp",
+      "language": "en",
+      "name": "Tapu Bulu",
+      "rarity": "Rare",
+      "dexId": 786,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM61/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM61"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Megumi Mizutani"
+      }
+    },
+    {
+      "id": "smp-SM62-en",
+      "localId": "SM62",
+      "setId": "smp",
+      "language": "en",
+      "name": "Golisopod GX",
+      "rarity": "None",
+      "dexId": 768,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM62/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM62"
+      },
+      "meta": {
+        "hp": 210,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM63-en",
+      "localId": "SM63",
+      "setId": "smp",
+      "language": "en",
+      "name": "Salazzle GX",
+      "rarity": "None",
+      "dexId": 758,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM63/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM63"
+      },
+      "meta": {
+        "hp": 200,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM64-en",
+      "localId": "SM64",
+      "setId": "smp",
+      "language": "en",
+      "name": "Silvally",
+      "rarity": "Rare",
+      "dexId": 773,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM64/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM64"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "smp-SM65-en",
+      "localId": "SM65",
+      "setId": "smp",
+      "language": "en",
+      "name": "Alolan Raichu",
+      "rarity": "Rare",
+      "dexId": 26,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM65/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM65"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM66-en",
+      "localId": "SM66",
+      "setId": "smp",
+      "language": "en",
+      "name": "Pheromosa GX",
+      "rarity": "Rare",
+      "dexId": 795,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM66/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM66"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM67-en",
+      "localId": "SM67",
+      "setId": "smp",
+      "language": "en",
+      "name": "Celesteela GX",
+      "rarity": "Rare",
+      "dexId": 797,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM67/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM67"
+      },
+      "meta": {
+        "hp": 200,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM68-en",
+      "localId": "SM68",
+      "setId": "smp",
+      "language": "en",
+      "name": "Xurkitree GX",
+      "rarity": "Rare",
+      "dexId": 796,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM68/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM68"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM69-en",
+      "localId": "SM69",
+      "setId": "smp",
+      "language": "en",
+      "name": "Buzzwole GX",
+      "rarity": "Rare",
+      "dexId": 794,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM69/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM69"
+      },
+      "meta": {
+        "hp": 190,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM70-en",
+      "localId": "SM70",
+      "setId": "smp",
+      "language": "en",
+      "name": "Shining Ho-Oh",
+      "rarity": "Rare",
+      "dexId": 250,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM70/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM70"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Hitoshi Ariga"
+      }
+    },
+    {
+      "id": "smp-SM71-en",
+      "localId": "SM71",
+      "setId": "smp",
+      "language": "en",
+      "name": "Kommo-o GX",
+      "rarity": "Rare",
+      "dexId": 784,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM71/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM71"
+      },
+      "meta": {
+        "hp": 240,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM72-en",
+      "localId": "SM72",
+      "setId": "smp",
+      "language": "en",
+      "name": "Alolan Raichu",
+      "rarity": "Rare",
+      "dexId": 26,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM72/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM72"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Akira Komayama"
+      }
+    },
+    {
+      "id": "smp-SM73-en",
+      "localId": "SM73",
+      "setId": "smp",
+      "language": "en",
+      "name": "Salazzle",
+      "rarity": "Rare",
+      "dexId": 758,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM73/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM73"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "smp-SM74-en",
+      "localId": "SM74",
+      "setId": "smp",
+      "language": "en",
+      "name": "Regirock",
+      "rarity": "Rare",
+      "dexId": 377,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM74/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM74"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "kawayoo"
+      }
+    },
+    {
+      "id": "smp-SM75-en",
+      "localId": "SM75",
+      "setId": "smp",
+      "language": "en",
+      "name": "Registeel",
+      "rarity": "Rare",
+      "dexId": 379,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM75/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM75"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "smp-SM76-en",
+      "localId": "SM76",
+      "setId": "smp",
+      "language": "en",
+      "name": "Pikachu",
+      "rarity": "Rare",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM76/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM76"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "match"
+      }
+    },
+    {
+      "id": "smp-SM77-en",
+      "localId": "SM77",
+      "setId": "smp",
+      "language": "en",
+      "name": "Mewtwo",
+      "rarity": "Rare",
+      "dexId": 150,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM77/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM77"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "smp-SM78-en",
+      "localId": "SM78",
+      "setId": "smp",
+      "language": "en",
+      "name": "Champions Festival",
+      "rarity": "Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM78/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM78"
+      },
+      "meta": {
+        "illustrator": "Naoki Saito"
+      }
+    },
+    {
+      "id": "smp-SM79-en",
+      "localId": "SM79",
+      "setId": "smp",
+      "language": "en",
+      "name": "Shining Celebi",
+      "rarity": "Rare",
+      "dexId": 251,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM79/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM79"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Sanosuke Sakuma"
+      }
+    },
+    {
+      "id": "smp-SM80-en",
+      "localId": "SM80",
+      "setId": "smp",
+      "language": "en",
+      "name": "Ho-Oh GX",
+      "rarity": "Rare",
+      "dexId": 250,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM80/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM80"
+      },
+      "meta": {
+        "hp": 190,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM81-en",
+      "localId": "SM81",
+      "setId": "smp",
+      "language": "en",
+      "name": "Pikachu",
+      "rarity": "Rare",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM81/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM81"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Sanosuke Sakuma"
+      }
+    },
+    {
+      "id": "smp-SM82-en",
+      "localId": "SM82",
+      "setId": "smp",
+      "language": "en",
+      "name": "Shining Lugia",
+      "rarity": "Rare",
+      "dexId": 249,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM82/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM82"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Hitoshi Ariga"
+      }
+    },
+    {
+      "id": "smp-SM83-en",
+      "localId": "SM83",
+      "setId": "smp",
+      "language": "en",
+      "name": "Zorua",
+      "rarity": "Rare",
+      "dexId": 570,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM83/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM83"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "kodama"
+      }
+    },
+    {
+      "id": "smp-SM84-en",
+      "localId": "SM84",
+      "setId": "smp",
+      "language": "en",
+      "name": "Zoroark GX",
+      "rarity": "Rare",
+      "dexId": 571,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM84/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM84"
+      },
+      "meta": {
+        "hp": 210,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM85-en",
+      "localId": "SM85",
+      "setId": "smp",
+      "language": "en",
+      "name": "Marshadow",
+      "rarity": "Rare",
+      "dexId": 802,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM85/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM85"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Emi Ando"
+      }
+    },
+    {
+      "id": "smp-SM86-en",
+      "localId": "SM86",
+      "setId": "smp",
+      "language": "en",
+      "name": "Pikachu",
+      "rarity": "Rare",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM86/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM86"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "kodama"
+      }
+    },
+    {
+      "id": "smp-SM87-en",
+      "localId": "SM87",
+      "setId": "smp",
+      "language": "en",
+      "name": "Latias",
+      "rarity": "Rare",
+      "dexId": 380,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM87/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM87"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "smp-SM88-en",
+      "localId": "SM88",
+      "setId": "smp",
+      "language": "en",
+      "name": "Latios",
+      "rarity": "Rare",
+      "dexId": 381,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM88/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM88"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "smp-SM89-en",
+      "localId": "SM89",
+      "setId": "smp",
+      "language": "en",
+      "name": "Zoroark",
+      "rarity": "Rare",
+      "dexId": 571,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM89"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Misa Tsutsui"
+      }
+    },
+    {
+      "id": "smp-SM90-en",
+      "localId": "SM90",
+      "setId": "smp",
+      "language": "en",
+      "name": "Raichu GX",
+      "rarity": "Rare",
+      "dexId": 26,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM90"
+      },
+      "meta": {
+        "hp": 210,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM91-en",
+      "localId": "SM91",
+      "setId": "smp",
+      "language": "en",
+      "name": "Silvally GX",
+      "rarity": "Rare",
+      "dexId": 773,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM91/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM91"
+      },
+      "meta": {
+        "hp": 210,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "smp-SM92-en",
+      "localId": "SM92",
+      "setId": "smp",
+      "language": "en",
+      "name": "Tapu Fini",
+      "rarity": "Rare",
+      "dexId": 787,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM92/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM92"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Sanosuke Sakuma"
+      }
+    },
+    {
+      "id": "smp-SM93-en",
+      "localId": "SM93",
+      "setId": "smp",
+      "language": "en",
+      "name": "Marshadow",
+      "rarity": "Rare",
+      "dexId": 802,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "smp-SM93"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "kirisAki"
+      }
+    },
+    {
+      "id": "smp-SM94-en",
+      "localId": "SM94",
+      "setId": "smp",
+      "language": "en",
+      "name": "Wash Rotom",
+      "rarity": "Rare",
+      "dexId": 479,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM94/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM94"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Shigenori Negishi"
+      }
+    },
+    {
+      "id": "smp-SM95-en",
+      "localId": "SM95",
+      "setId": "smp",
+      "language": "en",
+      "name": "Lucario",
+      "rarity": "Rare",
+      "dexId": 448,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM95/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM95"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "smp-SM96-en",
+      "localId": "SM96",
+      "setId": "smp",
+      "language": "en",
+      "name": "Heatran",
+      "rarity": "Rare",
+      "dexId": 485,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM96/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM96"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "tetsuya koizumi"
+      }
+    },
+    {
+      "id": "smp-SM97-en",
+      "localId": "SM97",
+      "setId": "smp",
+      "language": "en",
+      "name": "Gumshoos",
+      "rarity": "Rare",
+      "dexId": 735,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM97/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM97"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "nagimiso"
+      }
+    },
+    {
+      "id": "smp-SM98-en",
+      "localId": "SM98",
+      "setId": "smp",
+      "language": "en",
+      "name": "Pikachu",
+      "rarity": "Rare",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM98/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM98"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Saya Tsuruta"
+      }
+    },
+    {
+      "id": "smp-SM99-en",
+      "localId": "SM99",
+      "setId": "smp",
+      "language": "en",
+      "name": "Mimikyu",
+      "rarity": "Rare",
+      "dexId": 778,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/sm/smp/SM99/high.png",
+      "externalIds": {
+        "tcgdex": "smp-SM99"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Megumi Mizutani"
+      }
+    }
+  ]
+}

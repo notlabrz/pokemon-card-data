@@ -1,0 +1,2124 @@
+{
+  "set": {
+    "id": "base2",
+    "language": "en",
+    "name": "Jungle",
+    "code": "base",
+    "releaseDate": "1999-06-16",
+    "totalCards": 64,
+    "logoUrl": "https://assets.tcgdex.net/en/base/base2/logo.png",
+    "symbolUrl": "https://assets.tcgdex.net/univ/base/base2/symbol.png",
+    "cardIds": [
+      "base2-1-en",
+      "base2-2-en",
+      "base2-3-en",
+      "base2-4-en",
+      "base2-5-en",
+      "base2-6-en",
+      "base2-7-en",
+      "base2-8-en",
+      "base2-9-en",
+      "base2-10-en",
+      "base2-11-en",
+      "base2-12-en",
+      "base2-13-en",
+      "base2-14-en",
+      "base2-15-en",
+      "base2-16-en",
+      "base2-17-en",
+      "base2-18-en",
+      "base2-19-en",
+      "base2-20-en",
+      "base2-21-en",
+      "base2-22-en",
+      "base2-23-en",
+      "base2-24-en",
+      "base2-25-en",
+      "base2-26-en",
+      "base2-27-en",
+      "base2-28-en",
+      "base2-29-en",
+      "base2-30-en",
+      "base2-31-en",
+      "base2-32-en",
+      "base2-33-en",
+      "base2-34-en",
+      "base2-35-en",
+      "base2-36-en",
+      "base2-37-en",
+      "base2-38-en",
+      "base2-39-en",
+      "base2-40-en",
+      "base2-41-en",
+      "base2-42-en",
+      "base2-43-en",
+      "base2-44-en",
+      "base2-45-en",
+      "base2-46-en",
+      "base2-47-en",
+      "base2-48-en",
+      "base2-49-en",
+      "base2-50-en",
+      "base2-51-en",
+      "base2-52-en",
+      "base2-53-en",
+      "base2-54-en",
+      "base2-55-en",
+      "base2-56-en",
+      "base2-57-en",
+      "base2-58-en",
+      "base2-59-en",
+      "base2-60-en",
+      "base2-61-en",
+      "base2-62-en",
+      "base2-63-en",
+      "base2-64-en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "base2-1-en",
+      "localId": "1",
+      "setId": "base2",
+      "language": "en",
+      "name": "Clefable",
+      "rarity": "Rare",
+      "dexId": 36,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/1/high.png",
+      "externalIds": {
+        "tcgdex": "base2-1"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base2-2-en",
+      "localId": "2",
+      "setId": "base2",
+      "language": "en",
+      "name": "Electrode",
+      "rarity": "Rare",
+      "dexId": 101,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/2/high.png",
+      "externalIds": {
+        "tcgdex": "base2-2"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base2-3-en",
+      "localId": "3",
+      "setId": "base2",
+      "language": "en",
+      "name": "Flareon",
+      "rarity": "Rare",
+      "dexId": 136,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/3/high.png",
+      "externalIds": {
+        "tcgdex": "base2-3"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base2-4-en",
+      "localId": "4",
+      "setId": "base2",
+      "language": "en",
+      "name": "Jolteon",
+      "rarity": "Rare",
+      "dexId": 135,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/4/high.png",
+      "externalIds": {
+        "tcgdex": "base2-4"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base2-5-en",
+      "localId": "5",
+      "setId": "base2",
+      "language": "en",
+      "name": "Kangaskhan",
+      "rarity": "Rare",
+      "dexId": 115,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/5/high.png",
+      "externalIds": {
+        "tcgdex": "base2-5"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base2-6-en",
+      "localId": "6",
+      "setId": "base2",
+      "language": "en",
+      "name": "Mr. Mime",
+      "rarity": "Rare",
+      "dexId": 122,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/6/high.png",
+      "externalIds": {
+        "tcgdex": "base2-6"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base2-7-en",
+      "localId": "7",
+      "setId": "base2",
+      "language": "en",
+      "name": "Nidoqueen",
+      "rarity": "Rare",
+      "dexId": 31,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/7/high.png",
+      "externalIds": {
+        "tcgdex": "base2-7"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base2-8-en",
+      "localId": "8",
+      "setId": "base2",
+      "language": "en",
+      "name": "Pidgeot",
+      "rarity": "Rare",
+      "dexId": 18,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/8/high.png",
+      "externalIds": {
+        "tcgdex": "base2-8"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base2-9-en",
+      "localId": "9",
+      "setId": "base2",
+      "language": "en",
+      "name": "Pinsir",
+      "rarity": "Rare",
+      "dexId": 127,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/9/high.png",
+      "externalIds": {
+        "tcgdex": "base2-9"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base2-10-en",
+      "localId": "10",
+      "setId": "base2",
+      "language": "en",
+      "name": "Scyther",
+      "rarity": "Rare",
+      "dexId": 123,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/10/high.png",
+      "externalIds": {
+        "tcgdex": "base2-10"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base2-11-en",
+      "localId": "11",
+      "setId": "base2",
+      "language": "en",
+      "name": "Snorlax",
+      "rarity": "Rare",
+      "dexId": 143,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/11/high.png",
+      "externalIds": {
+        "tcgdex": "base2-11"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base2-12-en",
+      "localId": "12",
+      "setId": "base2",
+      "language": "en",
+      "name": "Vaporeon",
+      "rarity": "Rare",
+      "dexId": 134,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/12/high.png",
+      "externalIds": {
+        "tcgdex": "base2-12"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base2-13-en",
+      "localId": "13",
+      "setId": "base2",
+      "language": "en",
+      "name": "Venomoth",
+      "rarity": "Rare",
+      "dexId": 49,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/13/high.png",
+      "externalIds": {
+        "tcgdex": "base2-13"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base2-14-en",
+      "localId": "14",
+      "setId": "base2",
+      "language": "en",
+      "name": "Victreebel",
+      "rarity": "Rare",
+      "dexId": 71,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/14/high.png",
+      "externalIds": {
+        "tcgdex": "base2-14"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base2-15-en",
+      "localId": "15",
+      "setId": "base2",
+      "language": "en",
+      "name": "Vileplume",
+      "rarity": "Rare",
+      "dexId": 45,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/15/high.png",
+      "externalIds": {
+        "tcgdex": "base2-15"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Keiji Kinebuchi"
+      }
+    },
+    {
+      "id": "base2-16-en",
+      "localId": "16",
+      "setId": "base2",
+      "language": "en",
+      "name": "Wigglytuff",
+      "rarity": "Rare",
+      "dexId": 40,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/16/high.png",
+      "externalIds": {
+        "tcgdex": "base2-16"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base2-17-en",
+      "localId": "17",
+      "setId": "base2",
+      "language": "en",
+      "name": "Clefable",
+      "rarity": "Rare",
+      "dexId": 36,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/17/high.png",
+      "externalIds": {
+        "tcgdex": "base2-17"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base2-18-en",
+      "localId": "18",
+      "setId": "base2",
+      "language": "en",
+      "name": "Electrode",
+      "rarity": "Rare",
+      "dexId": 101,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/18/high.png",
+      "externalIds": {
+        "tcgdex": "base2-18"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base2-19-en",
+      "localId": "19",
+      "setId": "base2",
+      "language": "en",
+      "name": "Flareon",
+      "rarity": "Rare",
+      "dexId": 136,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/19/high.png",
+      "externalIds": {
+        "tcgdex": "base2-19"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base2-20-en",
+      "localId": "20",
+      "setId": "base2",
+      "language": "en",
+      "name": "Jolteon",
+      "rarity": "Rare",
+      "dexId": 135,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/20/high.png",
+      "externalIds": {
+        "tcgdex": "base2-20"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base2-21-en",
+      "localId": "21",
+      "setId": "base2",
+      "language": "en",
+      "name": "Kangaskhan",
+      "rarity": "Rare",
+      "dexId": 115,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/21/high.png",
+      "externalIds": {
+        "tcgdex": "base2-21"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base2-22-en",
+      "localId": "22",
+      "setId": "base2",
+      "language": "en",
+      "name": "Mr. Mime",
+      "rarity": "Rare",
+      "dexId": 122,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/22/high.png",
+      "externalIds": {
+        "tcgdex": "base2-22"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base2-23-en",
+      "localId": "23",
+      "setId": "base2",
+      "language": "en",
+      "name": "Nidoqueen",
+      "rarity": "Rare",
+      "dexId": 31,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/23/high.png",
+      "externalIds": {
+        "tcgdex": "base2-23"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base2-24-en",
+      "localId": "24",
+      "setId": "base2",
+      "language": "en",
+      "name": "Pidgeot",
+      "rarity": "Rare",
+      "dexId": 18,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/24/high.png",
+      "externalIds": {
+        "tcgdex": "base2-24"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base2-25-en",
+      "localId": "25",
+      "setId": "base2",
+      "language": "en",
+      "name": "Pinsir",
+      "rarity": "Rare",
+      "dexId": 127,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/25/high.png",
+      "externalIds": {
+        "tcgdex": "base2-25"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base2-26-en",
+      "localId": "26",
+      "setId": "base2",
+      "language": "en",
+      "name": "Scyther",
+      "rarity": "Rare",
+      "dexId": 123,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/26/high.png",
+      "externalIds": {
+        "tcgdex": "base2-26"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base2-27-en",
+      "localId": "27",
+      "setId": "base2",
+      "language": "en",
+      "name": "Snorlax",
+      "rarity": "Rare",
+      "dexId": 143,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/27/high.png",
+      "externalIds": {
+        "tcgdex": "base2-27"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base2-28-en",
+      "localId": "28",
+      "setId": "base2",
+      "language": "en",
+      "name": "Vaporeon",
+      "rarity": "Rare",
+      "dexId": 134,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/28/high.png",
+      "externalIds": {
+        "tcgdex": "base2-28"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base2-29-en",
+      "localId": "29",
+      "setId": "base2",
+      "language": "en",
+      "name": "Venomoth",
+      "rarity": "Rare",
+      "dexId": 49,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/29/high.png",
+      "externalIds": {
+        "tcgdex": "base2-29"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base2-30-en",
+      "localId": "30",
+      "setId": "base2",
+      "language": "en",
+      "name": "Victreebel",
+      "rarity": "Rare",
+      "dexId": 71,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/30/high.png",
+      "externalIds": {
+        "tcgdex": "base2-30"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base2-31-en",
+      "localId": "31",
+      "setId": "base2",
+      "language": "en",
+      "name": "Vileplume",
+      "rarity": "Rare",
+      "dexId": 45,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/31/high.png",
+      "externalIds": {
+        "tcgdex": "base2-31"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Keiji Kinebuchi"
+      }
+    },
+    {
+      "id": "base2-32-en",
+      "localId": "32",
+      "setId": "base2",
+      "language": "en",
+      "name": "Wigglytuff",
+      "rarity": "Rare",
+      "dexId": 40,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/32/high.png",
+      "externalIds": {
+        "tcgdex": "base2-32"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base2-33-en",
+      "localId": "33",
+      "setId": "base2",
+      "language": "en",
+      "name": "Butterfree",
+      "rarity": "Uncommon",
+      "dexId": 12,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/33/high.png",
+      "externalIds": {
+        "tcgdex": "base2-33"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base2-34-en",
+      "localId": "34",
+      "setId": "base2",
+      "language": "en",
+      "name": "Dodrio",
+      "rarity": "Uncommon",
+      "dexId": 85,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/34/high.png",
+      "externalIds": {
+        "tcgdex": "base2-34"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base2-35-en",
+      "localId": "35",
+      "setId": "base2",
+      "language": "en",
+      "name": "Exeggutor",
+      "rarity": "Uncommon",
+      "dexId": 103,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/35/high.png",
+      "externalIds": {
+        "tcgdex": "base2-35"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base2-36-en",
+      "localId": "36",
+      "setId": "base2",
+      "language": "en",
+      "name": "Fearow",
+      "rarity": "Uncommon",
+      "dexId": 22,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/36/high.png",
+      "externalIds": {
+        "tcgdex": "base2-36"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base2-37-en",
+      "localId": "37",
+      "setId": "base2",
+      "language": "en",
+      "name": "Gloom",
+      "rarity": "Uncommon",
+      "dexId": 44,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/37/high.png",
+      "externalIds": {
+        "tcgdex": "base2-37"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Keiji Kinebuchi"
+      }
+    },
+    {
+      "id": "base2-38-en",
+      "localId": "38",
+      "setId": "base2",
+      "language": "en",
+      "name": "Lickitung",
+      "rarity": "Uncommon",
+      "dexId": 108,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/38/high.png",
+      "externalIds": {
+        "tcgdex": "base2-38"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base2-39-en",
+      "localId": "39",
+      "setId": "base2",
+      "language": "en",
+      "name": "Marowak",
+      "rarity": "Uncommon",
+      "dexId": 105,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/39/high.png",
+      "externalIds": {
+        "tcgdex": "base2-39"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base2-40-en",
+      "localId": "40",
+      "setId": "base2",
+      "language": "en",
+      "name": "Nidorina",
+      "rarity": "Uncommon",
+      "dexId": 30,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/40/high.png",
+      "externalIds": {
+        "tcgdex": "base2-40"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base2-41-en",
+      "localId": "41",
+      "setId": "base2",
+      "language": "en",
+      "name": "Parasect",
+      "rarity": "Uncommon",
+      "dexId": 47,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/41/high.png",
+      "externalIds": {
+        "tcgdex": "base2-41"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base2-42-en",
+      "localId": "42",
+      "setId": "base2",
+      "language": "en",
+      "name": "Persian",
+      "rarity": "Uncommon",
+      "dexId": 53,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/42/high.png",
+      "externalIds": {
+        "tcgdex": "base2-42"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base2-43-en",
+      "localId": "43",
+      "setId": "base2",
+      "language": "en",
+      "name": "Primeape",
+      "rarity": "Uncommon",
+      "dexId": 57,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/43/high.png",
+      "externalIds": {
+        "tcgdex": "base2-43"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base2-44-en",
+      "localId": "44",
+      "setId": "base2",
+      "language": "en",
+      "name": "Rapidash",
+      "rarity": "Uncommon",
+      "dexId": 78,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/44/high.png",
+      "externalIds": {
+        "tcgdex": "base2-44"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base2-45-en",
+      "localId": "45",
+      "setId": "base2",
+      "language": "en",
+      "name": "Rhydon",
+      "rarity": "Uncommon",
+      "dexId": 112,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/45/high.png",
+      "externalIds": {
+        "tcgdex": "base2-45"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base2-46-en",
+      "localId": "46",
+      "setId": "base2",
+      "language": "en",
+      "name": "Seaking",
+      "rarity": "Uncommon",
+      "dexId": 119,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/46/high.png",
+      "externalIds": {
+        "tcgdex": "base2-46"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base2-47-en",
+      "localId": "47",
+      "setId": "base2",
+      "language": "en",
+      "name": "Tauros",
+      "rarity": "Uncommon",
+      "dexId": 128,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/47/high.png",
+      "externalIds": {
+        "tcgdex": "base2-47"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base2-48-en",
+      "localId": "48",
+      "setId": "base2",
+      "language": "en",
+      "name": "Weepinbell",
+      "rarity": "Uncommon",
+      "dexId": 70,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/48/high.png",
+      "externalIds": {
+        "tcgdex": "base2-48"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base2-49-en",
+      "localId": "49",
+      "setId": "base2",
+      "language": "en",
+      "name": "Bellsprout",
+      "rarity": "Common",
+      "dexId": 69,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/49/high.png",
+      "externalIds": {
+        "tcgdex": "base2-49"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base2-50-en",
+      "localId": "50",
+      "setId": "base2",
+      "language": "en",
+      "name": "Cubone",
+      "rarity": "Common",
+      "dexId": 104,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/50/high.png",
+      "externalIds": {
+        "tcgdex": "base2-50"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base2-51-en",
+      "localId": "51",
+      "setId": "base2",
+      "language": "en",
+      "name": "Eevee",
+      "rarity": "Common",
+      "dexId": 133,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/51/high.png",
+      "externalIds": {
+        "tcgdex": "base2-51"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base2-52-en",
+      "localId": "52",
+      "setId": "base2",
+      "language": "en",
+      "name": "Exeggcute",
+      "rarity": "Common",
+      "dexId": 102,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/52/high.png",
+      "externalIds": {
+        "tcgdex": "base2-52"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base2-53-en",
+      "localId": "53",
+      "setId": "base2",
+      "language": "en",
+      "name": "Goldeen",
+      "rarity": "Common",
+      "dexId": 118,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/53/high.png",
+      "externalIds": {
+        "tcgdex": "base2-53"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base2-54-en",
+      "localId": "54",
+      "setId": "base2",
+      "language": "en",
+      "name": "Jigglypuff",
+      "rarity": "Common",
+      "dexId": 39,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/54/high.png",
+      "externalIds": {
+        "tcgdex": "base2-54"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base2-55-en",
+      "localId": "55",
+      "setId": "base2",
+      "language": "en",
+      "name": "Mankey",
+      "rarity": "Common",
+      "dexId": 56,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/55/high.png",
+      "externalIds": {
+        "tcgdex": "base2-55"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base2-56-en",
+      "localId": "56",
+      "setId": "base2",
+      "language": "en",
+      "name": "Meowth",
+      "rarity": "Common",
+      "dexId": 52,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/56/high.png",
+      "externalIds": {
+        "tcgdex": "base2-56"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base2-57-en",
+      "localId": "57",
+      "setId": "base2",
+      "language": "en",
+      "name": "Nidoran♀",
+      "rarity": "Common",
+      "dexId": 29,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/57/high.png",
+      "externalIds": {
+        "tcgdex": "base2-57"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base2-58-en",
+      "localId": "58",
+      "setId": "base2",
+      "language": "en",
+      "name": "Oddish",
+      "rarity": "Common",
+      "dexId": 43,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/58/high.png",
+      "externalIds": {
+        "tcgdex": "base2-58"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Keiji Kinebuchi"
+      }
+    },
+    {
+      "id": "base2-59-en",
+      "localId": "59",
+      "setId": "base2",
+      "language": "en",
+      "name": "Paras",
+      "rarity": "Common",
+      "dexId": 46,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/59/high.png",
+      "externalIds": {
+        "tcgdex": "base2-59"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base2-60-en",
+      "localId": "60",
+      "setId": "base2",
+      "language": "en",
+      "name": "Pikachu",
+      "rarity": "Common",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/60/high.png",
+      "externalIds": {
+        "tcgdex": "base2-60"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base2-61-en",
+      "localId": "61",
+      "setId": "base2",
+      "language": "en",
+      "name": "Rhyhorn",
+      "rarity": "Common",
+      "dexId": 111,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/61/high.png",
+      "externalIds": {
+        "tcgdex": "base2-61"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base2-62-en",
+      "localId": "62",
+      "setId": "base2",
+      "language": "en",
+      "name": "Spearow",
+      "rarity": "Common",
+      "dexId": 21,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/62/high.png",
+      "externalIds": {
+        "tcgdex": "base2-62"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base2-63-en",
+      "localId": "63",
+      "setId": "base2",
+      "language": "en",
+      "name": "Venonat",
+      "rarity": "Common",
+      "dexId": 48,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/63/high.png",
+      "externalIds": {
+        "tcgdex": "base2-63"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base2-64-en",
+      "localId": "64",
+      "setId": "base2",
+      "language": "en",
+      "name": "Poké Ball",
+      "rarity": "Common",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/base/base2/64/high.png",
+      "externalIds": {
+        "tcgdex": "base2-64"
+      },
+      "meta": {
+        "illustrator": "Keiji Kinebuchi"
+      }
+    }
+  ]
+}

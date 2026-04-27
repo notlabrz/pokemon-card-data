@@ -1,0 +1,1182 @@
+{
+  "set": {
+    "id": "dpp",
+    "language": "fr",
+    "name": "Promo DP",
+    "code": "dp",
+    "releaseDate": "2007-05-01",
+    "totalCards": 56,
+    "logoUrl": null,
+    "symbolUrl": "https://assets.tcgdex.net/univ/dp/dpp/symbol.png",
+    "cardIds": [
+      "dpp-DP01-fr",
+      "dpp-DP02-fr",
+      "dpp-DP03-fr",
+      "dpp-DP05-fr",
+      "dpp-DP07-fr",
+      "dpp-DP08-fr",
+      "dpp-DP09-fr",
+      "dpp-DP10-fr",
+      "dpp-DP11-fr",
+      "dpp-DP12-fr",
+      "dpp-DP16-fr",
+      "dpp-DP17-fr",
+      "dpp-DP18-fr",
+      "dpp-DP19-fr",
+      "dpp-DP20-fr",
+      "dpp-DP21-fr",
+      "dpp-DP22-fr",
+      "dpp-DP23-fr",
+      "dpp-DP24-fr",
+      "dpp-DP25-fr",
+      "dpp-DP26-fr",
+      "dpp-DP27-fr",
+      "dpp-DP28-fr",
+      "dpp-DP29-fr",
+      "dpp-DP30-fr",
+      "dpp-DP31-fr",
+      "dpp-DP32-fr",
+      "dpp-DP33-fr",
+      "dpp-DP34-fr",
+      "dpp-DP35-fr",
+      "dpp-DP36-fr",
+      "dpp-DP37-fr",
+      "dpp-DP38-fr",
+      "dpp-DP39-fr",
+      "dpp-DP40-fr",
+      "dpp-DP42-fr",
+      "dpp-DP43-fr",
+      "dpp-DP48-fr",
+      "dpp-DP50-fr",
+      "dpp-DP53-fr",
+      "dpp-DP54-fr",
+      "dpp-DP55-fr"
+    ]
+  },
+  "cards": [
+    {
+      "id": "dpp-DP01-fr",
+      "localId": "DP01",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Tortipouss",
+      "rarity": "Commune",
+      "dexId": 387,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP01"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "dpp-DP02-fr",
+      "localId": "DP02",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Ouisticram",
+      "rarity": "Commune",
+      "dexId": 390,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP02"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "dpp-DP03-fr",
+      "localId": "DP03",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Tiplouf",
+      "rarity": "Commune",
+      "dexId": 393,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP03"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "dpp-DP05-fr",
+      "localId": "DP05",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Vent tropical",
+      "rarity": "Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP05"
+      },
+      "meta": {
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "dpp-DP07-fr",
+      "localId": "DP07",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Kranidos",
+      "rarity": "Commune",
+      "dexId": 408,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP07"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "dpp-DP08-fr",
+      "localId": "DP08",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Dinoclier",
+      "rarity": "Commune",
+      "dexId": 410,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP08"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "dpp-DP09-fr",
+      "localId": "DP09",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Torterra",
+      "rarity": "Commune",
+      "dexId": 389,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP09"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Shizurow"
+      }
+    },
+    {
+      "id": "dpp-DP10-fr",
+      "localId": "DP10",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Simiabraz",
+      "rarity": "Commune",
+      "dexId": 392,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP10"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Shizurow"
+      }
+    },
+    {
+      "id": "dpp-DP11-fr",
+      "localId": "DP11",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Pingoléon",
+      "rarity": "Commune",
+      "dexId": 395,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP11"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Shizurow"
+      }
+    },
+    {
+      "id": "dpp-DP12-fr",
+      "localId": "DP12",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Lucario",
+      "rarity": "Commune",
+      "dexId": 448,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP12"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "dpp-DP16-fr",
+      "localId": "DP16",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Pikachu",
+      "rarity": "Commune",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP16"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "dpp-DP17-fr",
+      "localId": "DP17",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Dialga",
+      "rarity": "Commune",
+      "dexId": 483,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP17"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "dpp-DP18-fr",
+      "localId": "DP18",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Palkia",
+      "rarity": "Commune",
+      "dexId": 484,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP18"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "dpp-DP19-fr",
+      "localId": "DP19",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Darkrai",
+      "rarity": "Commune",
+      "dexId": 491,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP19"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Shizurow"
+      }
+    },
+    {
+      "id": "dpp-DP20-fr",
+      "localId": "DP20",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Maganon",
+      "rarity": "Commune",
+      "dexId": 467,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP20"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Hiroaki Ito"
+      }
+    },
+    {
+      "id": "dpp-DP21-fr",
+      "localId": "DP21",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Raichu",
+      "rarity": "Commune",
+      "dexId": 26,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP21"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Daisuke Ito"
+      }
+    },
+    {
+      "id": "dpp-DP22-fr",
+      "localId": "DP22",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Mime Jr.",
+      "rarity": "Commune",
+      "dexId": 439,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP22"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "dpp-DP23-fr",
+      "localId": "DP23",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Chaglam",
+      "rarity": "Commune",
+      "dexId": 431,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP23"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "dpp-DP24-fr",
+      "localId": "DP24",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Darkrai",
+      "rarity": "Commune",
+      "dexId": 491,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP24"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "dpp-DP25-fr",
+      "localId": "DP25",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Vent tropical",
+      "rarity": "Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP25"
+      },
+      "meta": {
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "dpp-DP26-fr",
+      "localId": "DP26",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Dialga",
+      "rarity": "Commune",
+      "dexId": 483,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP26"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "Kazuyuki Kano"
+      }
+    },
+    {
+      "id": "dpp-DP27-fr",
+      "localId": "DP27",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Palkia",
+      "rarity": "Commune",
+      "dexId": 484,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP27"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Daisuke Ito"
+      }
+    },
+    {
+      "id": "dpp-DP28-fr",
+      "localId": "DP28",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Mewtwo",
+      "rarity": "Commune",
+      "dexId": 150,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP28"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Shizurow"
+      }
+    },
+    {
+      "id": "dpp-DP29-fr",
+      "localId": "DP29",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Rhinastoc",
+      "rarity": "Commune",
+      "dexId": 464,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP29"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "dpp-DP30-fr",
+      "localId": "DP30",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Regigigas",
+      "rarity": "Commune",
+      "dexId": 486,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP30"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Shizurow"
+      }
+    },
+    {
+      "id": "dpp-DP31-fr",
+      "localId": "DP31",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Heatran",
+      "rarity": "Commune",
+      "dexId": 485,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP31"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Shizurow"
+      }
+    },
+    {
+      "id": "dpp-DP32-fr",
+      "localId": "DP32",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Magnézone",
+      "rarity": "Commune",
+      "dexId": 462,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP32"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "Kent Kanetsuna"
+      }
+    },
+    {
+      "id": "dpp-DP33-fr",
+      "localId": "DP33",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Noctunoir",
+      "rarity": "Commune",
+      "dexId": 477,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP33"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Kent Kanetsuna"
+      }
+    },
+    {
+      "id": "dpp-DP34-fr",
+      "localId": "DP34",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Grodrive",
+      "rarity": "Commune",
+      "dexId": 426,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP34"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "dpp-DP35-fr",
+      "localId": "DP35",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Porygon-Z",
+      "rarity": "Commune",
+      "dexId": 474,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP35"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "dpp-DP36-fr",
+      "localId": "DP36",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Scorvol",
+      "rarity": "Commune",
+      "dexId": 472,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP36"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "dpp-DP37-fr",
+      "localId": "DP37",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Dialga",
+      "rarity": "Commune",
+      "dexId": 483,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP37"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "dpp-DP38-fr",
+      "localId": "DP38",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Giratina",
+      "rarity": "Commune",
+      "dexId": 487,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP38"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Shizurow"
+      }
+    },
+    {
+      "id": "dpp-DP39-fr",
+      "localId": "DP39",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Shaymin",
+      "rarity": "Commune",
+      "dexId": 492,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP39"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Shizurow"
+      }
+    },
+    {
+      "id": "dpp-DP40-fr",
+      "localId": "DP40",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Regigigas",
+      "rarity": "Commune",
+      "dexId": 486,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP40"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "dpp-DP42-fr",
+      "localId": "DP42",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Vortente",
+      "rarity": "Commune",
+      "dexId": 455,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP42"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Makoto Imai"
+      }
+    },
+    {
+      "id": "dpp-DP43-fr",
+      "localId": "DP43",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Tarinorme",
+      "rarity": "Commune",
+      "dexId": 476,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP43"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Ryota Saito"
+      }
+    },
+    {
+      "id": "dpp-DP48-fr",
+      "localId": "DP48",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Vent tropical",
+      "rarity": "Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP48"
+      },
+      "meta": {
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "dpp-DP50-fr",
+      "localId": "DP50",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Dialga",
+      "rarity": "Commune",
+      "dexId": 493,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP50"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Kunihiko Yuyama"
+      }
+    },
+    {
+      "id": "dpp-DP53-fr",
+      "localId": "DP53",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Arceus",
+      "rarity": "Commune",
+      "dexId": 493,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP53"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Shizurow"
+      }
+    },
+    {
+      "id": "dpp-DP54-fr",
+      "localId": "DP54",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Porte de départ",
+      "rarity": "Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP54"
+      },
+      "meta": {
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "dpp-DP55-fr",
+      "localId": "DP55",
+      "setId": "dpp",
+      "language": "fr",
+      "name": "Zone ultime",
+      "rarity": "Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "dpp-DP55"
+      },
+      "meta": {
+        "illustrator": "Yusuke Ishikawa"
+      }
+    }
+  ]
+}

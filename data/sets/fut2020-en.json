@@ -1,0 +1,141 @@
+{
+  "set": {
+    "id": "fut2020",
+    "language": "en",
+    "name": "Pokémon Futsal 2020",
+    "code": "swsh",
+    "releaseDate": "2020-09-11",
+    "totalCards": 5,
+    "logoUrl": "https://assets.tcgdex.net/en/swsh/fut2020/logo.png",
+    "symbolUrl": "https://assets.tcgdex.net/univ/swsh/fut2020/symbol.png",
+    "cardIds": [
+      "fut2020-1-en",
+      "fut2020-2-en",
+      "fut2020-3-en",
+      "fut2020-4-en",
+      "fut2020-5-en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "fut2020-1-en",
+      "localId": "1",
+      "setId": "fut2020",
+      "language": "en",
+      "name": "Pikachu on the Ball",
+      "rarity": "None",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/swsh/fut2020/1/high.png",
+      "externalIds": {
+        "tcgdex": "fut2020-1"
+      },
+      "meta": {
+        "hp": 60,
+        "illustrator": "The Pokémon Company Art Team"
+      }
+    },
+    {
+      "id": "fut2020-2-en",
+      "localId": "2",
+      "setId": "fut2020",
+      "language": "en",
+      "name": "Eevee on the Ball",
+      "rarity": "None",
+      "dexId": 133,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/swsh/fut2020/2/high.png",
+      "externalIds": {
+        "tcgdex": "fut2020-2"
+      },
+      "meta": {
+        "hp": 60,
+        "illustrator": "The Pokémon Company Art Team"
+      }
+    },
+    {
+      "id": "fut2020-3-en",
+      "localId": "3",
+      "setId": "fut2020",
+      "language": "en",
+      "name": "Grookey on the Ball",
+      "rarity": "None",
+      "dexId": 810,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/swsh/fut2020/3/high.png",
+      "externalIds": {
+        "tcgdex": "fut2020-3"
+      },
+      "meta": {
+        "hp": 60,
+        "illustrator": "The Pokémon Company Art Team"
+      }
+    },
+    {
+      "id": "fut2020-4-en",
+      "localId": "4",
+      "setId": "fut2020",
+      "language": "en",
+      "name": "Scorbunny on the Ball",
+      "rarity": "None",
+      "dexId": 813,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/swsh/fut2020/4/high.png",
+      "externalIds": {
+        "tcgdex": "fut2020-4"
+      },
+      "meta": {
+        "hp": 60,
+        "illustrator": "The Pokémon Company Art Team"
+      }
+    },
+    {
+      "id": "fut2020-5-en",
+      "localId": "5",
+      "setId": "fut2020",
+      "language": "en",
+      "name": "Sobble on the Ball",
+      "rarity": "None",
+      "dexId": 816,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/swsh/fut2020/5/high.png",
+      "externalIds": {
+        "tcgdex": "fut2020-5"
+      },
+      "meta": {
+        "hp": 60,
+        "illustrator": "The Pokémon Company Art Team"
+      }
+    }
+  ]
+}

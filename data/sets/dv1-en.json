@@ -1,0 +1,592 @@
+{
+  "set": {
+    "id": "dv1",
+    "language": "en",
+    "name": "Dragon Vault",
+    "code": "bw",
+    "releaseDate": "2012-10-05",
+    "totalCards": 21,
+    "logoUrl": "https://assets.tcgdex.net/en/bw/dv1/logo.png",
+    "symbolUrl": "https://assets.tcgdex.net/univ/bw/dv1/symbol.png",
+    "cardIds": [
+      "dv1-1-en",
+      "dv1-2-en",
+      "dv1-3-en",
+      "dv1-4-en",
+      "dv1-5-en",
+      "dv1-6-en",
+      "dv1-7-en",
+      "dv1-8-en",
+      "dv1-9-en",
+      "dv1-10-en",
+      "dv1-11-en",
+      "dv1-12-en",
+      "dv1-13-en",
+      "dv1-14-en",
+      "dv1-15-en",
+      "dv1-16-en",
+      "dv1-17-en",
+      "dv1-18-en",
+      "dv1-19-en",
+      "dv1-20-en",
+      "dv1-21-en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "dv1-1-en",
+      "localId": "1",
+      "setId": "dv1",
+      "language": "en",
+      "name": "Dratini",
+      "rarity": "Rare",
+      "dexId": 147,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/dv1/1/high.png",
+      "externalIds": {
+        "tcgdex": "dv1-1"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "dv1-2-en",
+      "localId": "2",
+      "setId": "dv1",
+      "language": "en",
+      "name": "Dratini",
+      "rarity": "Rare",
+      "dexId": 147,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/dv1/2/high.png",
+      "externalIds": {
+        "tcgdex": "dv1-2"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Naoki Saito"
+      }
+    },
+    {
+      "id": "dv1-3-en",
+      "localId": "3",
+      "setId": "dv1",
+      "language": "en",
+      "name": "Dragonair",
+      "rarity": "Rare",
+      "dexId": 148,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/dv1/3/high.png",
+      "externalIds": {
+        "tcgdex": "dv1-3"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Hajime Kusajima"
+      }
+    },
+    {
+      "id": "dv1-4-en",
+      "localId": "4",
+      "setId": "dv1",
+      "language": "en",
+      "name": "Dragonair",
+      "rarity": "Rare",
+      "dexId": 148,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/dv1/4/high.png",
+      "externalIds": {
+        "tcgdex": "dv1-4"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "dv1-5-en",
+      "localId": "5",
+      "setId": "dv1",
+      "language": "en",
+      "name": "Dragonite",
+      "rarity": "Rare",
+      "dexId": 149,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/dv1/5/high.png",
+      "externalIds": {
+        "tcgdex": "dv1-5"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "dv1-6-en",
+      "localId": "6",
+      "setId": "dv1",
+      "language": "en",
+      "name": "Bagon",
+      "rarity": "Rare",
+      "dexId": 371,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/dv1/6/high.png",
+      "externalIds": {
+        "tcgdex": "dv1-6"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "dv1-7-en",
+      "localId": "7",
+      "setId": "dv1",
+      "language": "en",
+      "name": "Shelgon",
+      "rarity": "Rare",
+      "dexId": 372,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/dv1/7/high.png",
+      "externalIds": {
+        "tcgdex": "dv1-7"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Akira Komayama"
+      }
+    },
+    {
+      "id": "dv1-8-en",
+      "localId": "8",
+      "setId": "dv1",
+      "language": "en",
+      "name": "Salamence",
+      "rarity": "Rare",
+      "dexId": 373,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/dv1/8/high.png",
+      "externalIds": {
+        "tcgdex": "dv1-8"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "BERUBURI"
+      }
+    },
+    {
+      "id": "dv1-9-en",
+      "localId": "9",
+      "setId": "dv1",
+      "language": "en",
+      "name": "Latias",
+      "rarity": "Rare",
+      "dexId": 380,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/dv1/9/high.png",
+      "externalIds": {
+        "tcgdex": "dv1-9"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Hideaki Hakozaki"
+      }
+    },
+    {
+      "id": "dv1-10-en",
+      "localId": "10",
+      "setId": "dv1",
+      "language": "en",
+      "name": "Latios",
+      "rarity": "Rare",
+      "dexId": 381,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/dv1/10/high.png",
+      "externalIds": {
+        "tcgdex": "dv1-10"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "dv1-11-en",
+      "localId": "11",
+      "setId": "dv1",
+      "language": "en",
+      "name": "Rayquaza",
+      "rarity": "Rare",
+      "dexId": 384,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/dv1/11/high.png",
+      "externalIds": {
+        "tcgdex": "dv1-11"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "dv1-12-en",
+      "localId": "12",
+      "setId": "dv1",
+      "language": "en",
+      "name": "Axew",
+      "rarity": "Rare",
+      "dexId": 610,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/dv1/12/high.png",
+      "externalIds": {
+        "tcgdex": "dv1-12"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Mizue"
+      }
+    },
+    {
+      "id": "dv1-13-en",
+      "localId": "13",
+      "setId": "dv1",
+      "language": "en",
+      "name": "Axew",
+      "rarity": "Rare",
+      "dexId": 610,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/dv1/13/high.png",
+      "externalIds": {
+        "tcgdex": "dv1-13"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "TOKIYA"
+      }
+    },
+    {
+      "id": "dv1-14-en",
+      "localId": "14",
+      "setId": "dv1",
+      "language": "en",
+      "name": "Fraxure",
+      "rarity": "Rare",
+      "dexId": 611,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/dv1/14/high.png",
+      "externalIds": {
+        "tcgdex": "dv1-14"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "dv1-15-en",
+      "localId": "15",
+      "setId": "dv1",
+      "language": "en",
+      "name": "Fraxure",
+      "rarity": "Rare",
+      "dexId": 611,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/dv1/15/high.png",
+      "externalIds": {
+        "tcgdex": "dv1-15"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "match"
+      }
+    },
+    {
+      "id": "dv1-16-en",
+      "localId": "16",
+      "setId": "dv1",
+      "language": "en",
+      "name": "Haxorus",
+      "rarity": "Rare",
+      "dexId": 612,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/dv1/16/high.png",
+      "externalIds": {
+        "tcgdex": "dv1-16"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Eske Yoshinob"
+      }
+    },
+    {
+      "id": "dv1-17-en",
+      "localId": "17",
+      "setId": "dv1",
+      "language": "en",
+      "name": "Druddigon",
+      "rarity": "Rare",
+      "dexId": 621,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/dv1/17/high.png",
+      "externalIds": {
+        "tcgdex": "dv1-17"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "kawayoo"
+      }
+    },
+    {
+      "id": "dv1-18-en",
+      "localId": "18",
+      "setId": "dv1",
+      "language": "en",
+      "name": "Exp. Share",
+      "rarity": "Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/dv1/18/high.png",
+      "externalIds": {
+        "tcgdex": "dv1-18"
+      },
+      "meta": {
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "dv1-19-en",
+      "localId": "19",
+      "setId": "dv1",
+      "language": "en",
+      "name": "First Ticket",
+      "rarity": "Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/dv1/19/high.png",
+      "externalIds": {
+        "tcgdex": "dv1-19"
+      },
+      "meta": {
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "dv1-20-en",
+      "localId": "20",
+      "setId": "dv1",
+      "language": "en",
+      "name": "Super Rod",
+      "rarity": "Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/dv1/20/high.png",
+      "externalIds": {
+        "tcgdex": "dv1-20"
+      },
+      "meta": {
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "dv1-21-en",
+      "localId": "21",
+      "setId": "dv1",
+      "language": "en",
+      "name": "Kyurem",
+      "rarity": "Common",
+      "dexId": 646,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/dv1/21/high.png",
+      "externalIds": {
+        "tcgdex": "dv1-21"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Ryo Ueda"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1395 @@
+{
+  "set": {
+    "id": "PCG7",
+    "language": "ja",
+    "name": "ホロンの幻影",
+    "code": "PCG",
+    "releaseDate": "2006-01-27",
+    "totalCards": 52,
+    "logoUrl": null,
+    "symbolUrl": null,
+    "cardIds": [
+      "PCG7-001-ja",
+      "PCG7-002-ja",
+      "PCG7-003-ja",
+      "PCG7-004-ja",
+      "PCG7-005-ja",
+      "PCG7-006-ja",
+      "PCG7-007-ja",
+      "PCG7-008-ja",
+      "PCG7-009-ja",
+      "PCG7-010-ja",
+      "PCG7-011-ja",
+      "PCG7-012-ja",
+      "PCG7-013-ja",
+      "PCG7-014-ja",
+      "PCG7-015-ja",
+      "PCG7-016-ja",
+      "PCG7-017-ja",
+      "PCG7-018-ja",
+      "PCG7-019-ja",
+      "PCG7-020-ja",
+      "PCG7-021-ja",
+      "PCG7-022-ja",
+      "PCG7-023-ja",
+      "PCG7-024-ja",
+      "PCG7-025-ja",
+      "PCG7-026-ja",
+      "PCG7-027-ja",
+      "PCG7-028-ja",
+      "PCG7-029-ja",
+      "PCG7-030-ja",
+      "PCG7-031-ja",
+      "PCG7-032-ja",
+      "PCG7-033-ja",
+      "PCG7-034-ja",
+      "PCG7-035-ja",
+      "PCG7-036-ja",
+      "PCG7-037-ja",
+      "PCG7-038-ja",
+      "PCG7-039-ja",
+      "PCG7-040-ja",
+      "PCG7-041-ja",
+      "PCG7-042-ja",
+      "PCG7-043-ja",
+      "PCG7-044-ja",
+      "PCG7-045-ja",
+      "PCG7-046-ja",
+      "PCG7-047-ja",
+      "PCG7-048-ja",
+      "PCG7-049-ja",
+      "PCG7-050-ja",
+      "PCG7-051-ja",
+      "PCG7-052-ja"
+    ]
+  },
+  "cards": [
+    {
+      "id": "PCG7-001-ja",
+      "localId": "001",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "トラピンチ（デルタ種）",
+      "rarity": "Common",
+      "dexId": 328,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-001"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-002-ja",
+      "localId": "002",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "ビブラバ（デルタ種）",
+      "rarity": "Uncommon",
+      "dexId": 329,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-002"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-003-ja",
+      "localId": "003",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "フライゴン（デルタ種）",
+      "rarity": "Holo Rare",
+      "dexId": 330,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-003"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-004-ja",
+      "localId": "004",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "マンキー（デルタ種）",
+      "rarity": "Common",
+      "dexId": 56,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-004"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-005-ja",
+      "localId": "005",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "プライム（デルタ種）",
+      "rarity": "Uncommon",
+      "dexId": 57,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-005"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-006-ja",
+      "localId": "006",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "ホース（デルタ種）",
+      "rarity": "Common",
+      "dexId": 116,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-006"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-007-ja",
+      "localId": "007",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "シードラ（デルタ種）",
+      "rarity": "Uncommon",
+      "dexId": 117,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-007"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-008-ja",
+      "localId": "008",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "ギャラドススター（デルタ種）",
+      "rarity": "Shiny rare",
+      "dexId": 130,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-008"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-009-ja",
+      "localId": "009",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "アエロダクチル（デルタ種）",
+      "rarity": "Uncommon",
+      "dexId": 142,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-009"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-010-ja",
+      "localId": "010",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "ラティアス（デルタ種）",
+      "rarity": "Holo Rare",
+      "dexId": 380,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-010"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-011-ja",
+      "localId": "011",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "キングドラ（デルタ種）",
+      "rarity": "Holo Rare",
+      "dexId": 230,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-011"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-012-ja",
+      "localId": "012",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "オッディッシュ（デルタ種）",
+      "rarity": "Common",
+      "dexId": 43,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-012"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-013-ja",
+      "localId": "013",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "Bellossom（デルタ種）",
+      "rarity": "Uncommon",
+      "dexId": 182,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-013"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-014-ja",
+      "localId": "014",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "ラティオス（デルタ種）",
+      "rarity": "Holo Rare",
+      "dexId": 381,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-014"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-015-ja",
+      "localId": "015",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "レイカザ（デルタ種）",
+      "rarity": "Holo Rare",
+      "dexId": 384.1,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-015"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-016-ja",
+      "localId": "016",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "ピッジー（デルタ種）",
+      "rarity": "Common",
+      "dexId": 16,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-016"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-017-ja",
+      "localId": "017",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "ピッジット（デルタ種）",
+      "rarity": "Uncommon",
+      "dexId": 17,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-017"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-018-ja",
+      "localId": "018",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "Psyduck（デルタ種）",
+      "rarity": "Common",
+      "dexId": 54,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-018"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-019-ja",
+      "localId": "019",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "ゴルダック（デルタ種）",
+      "rarity": "Uncommon",
+      "dexId": 55,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-019"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-020-ja",
+      "localId": "020",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "カブト（デルタ種）",
+      "rarity": "Common",
+      "dexId": 140,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-020"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-021-ja",
+      "localId": "021",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "カブトップス（デルタ種）",
+      "rarity": "Holo Rare",
+      "dexId": 141,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-021"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-022-ja",
+      "localId": "022",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "deoxys（デルタ種）",
+      "rarity": "Holo Rare",
+      "dexId": 386,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-022"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-023-ja",
+      "localId": "023",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "pidgeot（デルタ種）",
+      "rarity": "Holo Rare",
+      "dexId": 18,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-023"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-024-ja",
+      "localId": "024",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "ギャラドス（デルタ種）",
+      "rarity": "Holo Rare",
+      "dexId": 130,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-024"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-025-ja",
+      "localId": "025",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "暗がり（デルタ種）",
+      "rarity": "Uncommon",
+      "dexId": 44,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-025"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-026-ja",
+      "localId": "026",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "オマニテ（デルタ種）",
+      "rarity": "Common",
+      "dexId": 138,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-026"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-027-ja",
+      "localId": "027",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "OMASTAR（デルタ種）",
+      "rarity": "Holo Rare",
+      "dexId": 139,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-027"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-028-ja",
+      "localId": "028",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "vileplume（デルタ種）",
+      "rarity": "Holo Rare",
+      "dexId": 45,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-028"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-029-ja",
+      "localId": "029",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "exeggcute（デルタ種）",
+      "rarity": "Common",
+      "dexId": 102,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-029"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-030-ja",
+      "localId": "030",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "exeggutor（デルタ種）",
+      "rarity": "Uncommon",
+      "dexId": 103,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-030"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-031-ja",
+      "localId": "031",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "カルバンハ（デルタ種）",
+      "rarity": "Common",
+      "dexId": 318,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-031"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-032-ja",
+      "localId": "032",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "シャルデド（デルタ種）",
+      "rarity": "Uncommon",
+      "dexId": 319,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-032"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-033-ja",
+      "localId": "033",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "アルマルド（デルタ種）",
+      "rarity": "Holo Rare",
+      "dexId": 348,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-033"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-034-ja",
+      "localId": "034",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "ホロンのキャストフォーム",
+      "rarity": "Uncommon",
+      "dexId": 351,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-034"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-035-ja",
+      "localId": "035",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "deoxys（デルタ種）",
+      "rarity": "Holo Rare",
+      "dexId": 386,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-035"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-036-ja",
+      "localId": "036",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "lileep（デルタ種）",
+      "rarity": "Common",
+      "dexId": 345,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-036"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Darkness"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-037-ja",
+      "localId": "037",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "deoxys（デルタ種）",
+      "rarity": "Holo Rare",
+      "dexId": 386,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-037"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Darkness"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-038-ja",
+      "localId": "038",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "Meowth（デルタ種）",
+      "rarity": "Common",
+      "dexId": 52,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-038"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Darkness"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-039-ja",
+      "localId": "039",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "ペルシャ（デルタ種）",
+      "rarity": "Uncommon",
+      "dexId": 53,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-039"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Darkness"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-040-ja",
+      "localId": "040",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "ゆっくり（デルタ種）",
+      "rarity": "Holo Rare",
+      "dexId": 346,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-040"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Darkness"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-041-ja",
+      "localId": "041",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "ピカチュウ（デルタ種）",
+      "rarity": "Common",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-041"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Metal"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-042-ja",
+      "localId": "042",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "ライチュ（デルタ種）",
+      "rarity": "Holo Rare",
+      "dexId": 26,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-042"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Metal"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-043-ja",
+      "localId": "043",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "Magikarp（デルタ種）",
+      "rarity": "Common",
+      "dexId": 129,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-043"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Metal"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-044-ja",
+      "localId": "044",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "ピチュ（デルタ種）",
+      "rarity": "Common",
+      "dexId": 172,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-044"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Metal"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-045-ja",
+      "localId": "045",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "アノリス（デルタ種）",
+      "rarity": "Common",
+      "dexId": 347,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-045"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Metal"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-046-ja",
+      "localId": "046",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "キメコ（デルタ種）",
+      "rarity": "Uncommon",
+      "dexId": 358,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-046"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Metal"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-047-ja",
+      "localId": "047",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "deoxys（デルタ種）",
+      "rarity": "Holo Rare",
+      "dexId": 386,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-047"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Metal"
+        ]
+      }
+    },
+    {
+      "id": "PCG7-048-ja",
+      "localId": "048",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "珍しいキャンディー",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-048"
+      },
+      "meta": {}
+    },
+    {
+      "id": "PCG7-049-ja",
+      "localId": "049",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "ホロン化石",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-049"
+      },
+      "meta": {}
+    },
+    {
+      "id": "PCG7-050-ja",
+      "localId": "050",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "ホロンアドベンチャー",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-050"
+      },
+      "meta": {}
+    },
+    {
+      "id": "PCG7-051-ja",
+      "localId": "051",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "ホロン湖",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-051"
+      },
+      "meta": {}
+    },
+    {
+      "id": "PCG7-052-ja",
+      "localId": "052",
+      "setId": "PCG7",
+      "language": "ja",
+      "name": "デルタレインボーエネルギー",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG7-052"
+      },
+      "meta": {}
+    }
+  ]
+}

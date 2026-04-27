@@ -1,0 +1,156 @@
+{
+  "set": {
+    "id": "ex5.5",
+    "language": "en",
+    "name": "Poké Card Creator Pack",
+    "code": "ex",
+    "releaseDate": "2004-07-01",
+    "totalCards": 5,
+    "logoUrl": null,
+    "symbolUrl": null,
+    "cardIds": [
+      "ex5.5-1-en",
+      "ex5.5-2-en",
+      "ex5.5-3-en",
+      "ex5.5-4-en",
+      "ex5.5-5-en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "ex5.5-1-en",
+      "localId": "1",
+      "setId": "ex5.5",
+      "language": "en",
+      "name": "Treecko",
+      "rarity": "None",
+      "dexId": 252,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "ex5.5-1"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Mark Kraus"
+      }
+    },
+    {
+      "id": "ex5.5-2-en",
+      "localId": "2",
+      "setId": "ex5.5",
+      "language": "en",
+      "name": "Wurmple",
+      "rarity": "None",
+      "dexId": 265,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "ex5.5-2"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Katie Gross"
+      }
+    },
+    {
+      "id": "ex5.5-3-en",
+      "localId": "3",
+      "setId": "ex5.5",
+      "language": "en",
+      "name": "Torchic",
+      "rarity": "None",
+      "dexId": 255,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "ex5.5-3"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "May Do"
+      }
+    },
+    {
+      "id": "ex5.5-4-en",
+      "localId": "4",
+      "setId": "ex5.5",
+      "language": "en",
+      "name": "Mudkip",
+      "rarity": "None",
+      "dexId": 258,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "ex5.5-4"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Rowan Laidlaw"
+      }
+    },
+    {
+      "id": "ex5.5-5-en",
+      "localId": "5",
+      "setId": "ex5.5",
+      "language": "en",
+      "name": "Pikachu",
+      "rarity": "None",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "ex5.5-5"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Sylvia Forrest"
+      }
+    }
+  ]
+}

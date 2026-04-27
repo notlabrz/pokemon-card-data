@@ -1,0 +1,5242 @@
+{
+  "set": {
+    "id": "SV11B",
+    "language": "ja",
+    "name": "ブラックボルト",
+    "code": "SV",
+    "releaseDate": "2025-06-06",
+    "totalCards": 174,
+    "logoUrl": null,
+    "symbolUrl": null,
+    "cardIds": [
+      "SV11B-001-ja",
+      "SV11B-002-ja",
+      "SV11B-003-ja",
+      "SV11B-004-ja",
+      "SV11B-005-ja",
+      "SV11B-006-ja",
+      "SV11B-007-ja",
+      "SV11B-008-ja",
+      "SV11B-009-ja",
+      "SV11B-010-ja",
+      "SV11B-011-ja",
+      "SV11B-012-ja",
+      "SV11B-013-ja",
+      "SV11B-014-ja",
+      "SV11B-015-ja",
+      "SV11B-016-ja",
+      "SV11B-017-ja",
+      "SV11B-018-ja",
+      "SV11B-019-ja",
+      "SV11B-020-ja",
+      "SV11B-021-ja",
+      "SV11B-022-ja",
+      "SV11B-023-ja",
+      "SV11B-024-ja",
+      "SV11B-025-ja",
+      "SV11B-026-ja",
+      "SV11B-027-ja",
+      "SV11B-028-ja",
+      "SV11B-029-ja",
+      "SV11B-030-ja",
+      "SV11B-031-ja",
+      "SV11B-032-ja",
+      "SV11B-033-ja",
+      "SV11B-034-ja",
+      "SV11B-035-ja",
+      "SV11B-036-ja",
+      "SV11B-037-ja",
+      "SV11B-038-ja",
+      "SV11B-039-ja",
+      "SV11B-040-ja",
+      "SV11B-041-ja",
+      "SV11B-042-ja",
+      "SV11B-043-ja",
+      "SV11B-044-ja",
+      "SV11B-045-ja",
+      "SV11B-046-ja",
+      "SV11B-047-ja",
+      "SV11B-048-ja",
+      "SV11B-049-ja",
+      "SV11B-050-ja",
+      "SV11B-051-ja",
+      "SV11B-052-ja",
+      "SV11B-053-ja",
+      "SV11B-054-ja",
+      "SV11B-055-ja",
+      "SV11B-056-ja",
+      "SV11B-057-ja",
+      "SV11B-058-ja",
+      "SV11B-059-ja",
+      "SV11B-060-ja",
+      "SV11B-061-ja",
+      "SV11B-062-ja",
+      "SV11B-063-ja",
+      "SV11B-064-ja",
+      "SV11B-065-ja",
+      "SV11B-066-ja",
+      "SV11B-067-ja",
+      "SV11B-068-ja",
+      "SV11B-069-ja",
+      "SV11B-070-ja",
+      "SV11B-071-ja",
+      "SV11B-072-ja",
+      "SV11B-073-ja",
+      "SV11B-074-ja",
+      "SV11B-075-ja",
+      "SV11B-076-ja",
+      "SV11B-077-ja",
+      "SV11B-078-ja",
+      "SV11B-079-ja",
+      "SV11B-080-ja",
+      "SV11B-081-ja",
+      "SV11B-082-ja",
+      "SV11B-083-ja",
+      "SV11B-084-ja",
+      "SV11B-085-ja",
+      "SV11B-086-ja",
+      "SV11B-087-ja",
+      "SV11B-088-ja",
+      "SV11B-089-ja",
+      "SV11B-090-ja",
+      "SV11B-091-ja",
+      "SV11B-092-ja",
+      "SV11B-093-ja",
+      "SV11B-094-ja",
+      "SV11B-095-ja",
+      "SV11B-096-ja",
+      "SV11B-097-ja",
+      "SV11B-098-ja",
+      "SV11B-099-ja",
+      "SV11B-100-ja",
+      "SV11B-101-ja",
+      "SV11B-102-ja",
+      "SV11B-103-ja",
+      "SV11B-104-ja",
+      "SV11B-105-ja",
+      "SV11B-106-ja",
+      "SV11B-107-ja",
+      "SV11B-108-ja",
+      "SV11B-109-ja",
+      "SV11B-110-ja",
+      "SV11B-111-ja",
+      "SV11B-112-ja",
+      "SV11B-113-ja",
+      "SV11B-114-ja",
+      "SV11B-115-ja",
+      "SV11B-116-ja",
+      "SV11B-117-ja",
+      "SV11B-118-ja",
+      "SV11B-119-ja",
+      "SV11B-120-ja",
+      "SV11B-121-ja",
+      "SV11B-122-ja",
+      "SV11B-123-ja",
+      "SV11B-124-ja",
+      "SV11B-125-ja",
+      "SV11B-126-ja",
+      "SV11B-127-ja",
+      "SV11B-128-ja",
+      "SV11B-129-ja",
+      "SV11B-130-ja",
+      "SV11B-131-ja",
+      "SV11B-132-ja",
+      "SV11B-133-ja",
+      "SV11B-134-ja",
+      "SV11B-135-ja",
+      "SV11B-136-ja",
+      "SV11B-137-ja",
+      "SV11B-138-ja",
+      "SV11B-139-ja",
+      "SV11B-140-ja",
+      "SV11B-141-ja",
+      "SV11B-142-ja",
+      "SV11B-143-ja",
+      "SV11B-144-ja",
+      "SV11B-145-ja",
+      "SV11B-146-ja",
+      "SV11B-147-ja",
+      "SV11B-148-ja",
+      "SV11B-149-ja",
+      "SV11B-150-ja",
+      "SV11B-151-ja",
+      "SV11B-152-ja",
+      "SV11B-153-ja",
+      "SV11B-154-ja",
+      "SV11B-155-ja",
+      "SV11B-156-ja",
+      "SV11B-157-ja",
+      "SV11B-158-ja",
+      "SV11B-159-ja",
+      "SV11B-160-ja",
+      "SV11B-161-ja",
+      "SV11B-162-ja",
+      "SV11B-163-ja",
+      "SV11B-164-ja",
+      "SV11B-165-ja",
+      "SV11B-166-ja",
+      "SV11B-167-ja",
+      "SV11B-168-ja",
+      "SV11B-169-ja",
+      "SV11B-170-ja",
+      "SV11B-171-ja",
+      "SV11B-172-ja",
+      "SV11B-173-ja",
+      "SV11B-174-ja"
+    ]
+  },
+  "cards": [
+    {
+      "id": "SV11B-001-ja",
+      "localId": "001",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ツタージャ",
+      "rarity": "Common",
+      "dexId": 495,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-001"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Susumu Maeya"
+      }
+    },
+    {
+      "id": "SV11B-002-ja",
+      "localId": "002",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ジャノビー",
+      "rarity": "Common",
+      "dexId": 496,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-002"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Susumu Maeya"
+      }
+    },
+    {
+      "id": "SV11B-003-ja",
+      "localId": "003",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ジャローダex",
+      "rarity": "Double rare",
+      "dexId": 497,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-003"
+      },
+      "meta": {
+        "hp": 320,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "PLANETA Igarashi"
+      }
+    },
+    {
+      "id": "SV11B-004-ja",
+      "localId": "004",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ヤナップ",
+      "rarity": "Common",
+      "dexId": 511,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-004"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "kurumitsu"
+      }
+    },
+    {
+      "id": "SV11B-005-ja",
+      "localId": "005",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ヤナッキー",
+      "rarity": "Uncommon",
+      "dexId": 512,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-005"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "kurumitsu"
+      }
+    },
+    {
+      "id": "SV11B-006-ja",
+      "localId": "006",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "チュリネ",
+      "rarity": "Common",
+      "dexId": 548,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-006"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "mele"
+      }
+    },
+    {
+      "id": "SV11B-007-ja",
+      "localId": "007",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ドレディア",
+      "rarity": "Uncommon",
+      "dexId": 549,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-007"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "mele"
+      }
+    },
+    {
+      "id": "SV11B-008-ja",
+      "localId": "008",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "マラカッチ",
+      "rarity": "Common",
+      "dexId": 556,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-008"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "mingo"
+      }
+    },
+    {
+      "id": "SV11B-009-ja",
+      "localId": "009",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "カブルモ",
+      "rarity": "Common",
+      "dexId": 588,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-009"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "DOM"
+      }
+    },
+    {
+      "id": "SV11B-010-ja",
+      "localId": "010",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "タマゲタケ",
+      "rarity": "Common",
+      "dexId": 590,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-010"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Kurata So"
+      }
+    },
+    {
+      "id": "SV11B-011-ja",
+      "localId": "011",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "モロバレル",
+      "rarity": "Uncommon",
+      "dexId": 591,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-011"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Kurata So"
+      }
+    },
+    {
+      "id": "SV11B-012-ja",
+      "localId": "012",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ビクティニ",
+      "rarity": "Rare",
+      "dexId": 494,
+      "variants": [
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-012"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Natsumi Yoshida"
+      }
+    },
+    {
+      "id": "SV11B-013-ja",
+      "localId": "013",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ダルマッカ",
+      "rarity": "Common",
+      "dexId": 554,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-013"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "svlt"
+      }
+    },
+    {
+      "id": "SV11B-014-ja",
+      "localId": "014",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ヒヒダルマ",
+      "rarity": "Uncommon",
+      "dexId": 555,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-014"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "svlt"
+      }
+    },
+    {
+      "id": "SV11B-015-ja",
+      "localId": "015",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ヒトモシ",
+      "rarity": "Common",
+      "dexId": 607,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-015"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "satoma"
+      }
+    },
+    {
+      "id": "SV11B-016-ja",
+      "localId": "016",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ランプラー",
+      "rarity": "Common",
+      "dexId": 608,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-016"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "satoma"
+      }
+    },
+    {
+      "id": "SV11B-017-ja",
+      "localId": "017",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "シャンデラ",
+      "rarity": "Rare",
+      "dexId": 609,
+      "variants": [
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-017"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "satoma"
+      }
+    },
+    {
+      "id": "SV11B-018-ja",
+      "localId": "018",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "メラルバ",
+      "rarity": "Common",
+      "dexId": 636,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-018"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "mashu"
+      }
+    },
+    {
+      "id": "SV11B-019-ja",
+      "localId": "019",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ウルガモス",
+      "rarity": "Rare",
+      "dexId": 637,
+      "variants": [
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-019"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "mashu"
+      }
+    },
+    {
+      "id": "SV11B-020-ja",
+      "localId": "020",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ヒヤップ",
+      "rarity": "Common",
+      "dexId": 515,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-020"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Makura Tami"
+      }
+    },
+    {
+      "id": "SV11B-021-ja",
+      "localId": "021",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ヒヤッキー",
+      "rarity": "Uncommon",
+      "dexId": 516,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-021"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Makura Tami"
+      }
+    },
+    {
+      "id": "SV11B-022-ja",
+      "localId": "022",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "オタマロ",
+      "rarity": "Common",
+      "dexId": 535,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-022"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Yukihiro Tada"
+      }
+    },
+    {
+      "id": "SV11B-023-ja",
+      "localId": "023",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ガマガル",
+      "rarity": "Common",
+      "dexId": 536,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-023"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Yukihiro Tada"
+      }
+    },
+    {
+      "id": "SV11B-024-ja",
+      "localId": "024",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ガマゲロゲ",
+      "rarity": "Uncommon",
+      "dexId": 537,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-024"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Yukihiro Tada"
+      }
+    },
+    {
+      "id": "SV11B-025-ja",
+      "localId": "025",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "プロトーガ",
+      "rarity": "Uncommon",
+      "dexId": 564,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-025"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Gemi"
+      }
+    },
+    {
+      "id": "SV11B-026-ja",
+      "localId": "026",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "アバゴーラ",
+      "rarity": "Rare",
+      "dexId": 565,
+      "variants": [
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-026"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Gemi"
+      }
+    },
+    {
+      "id": "SV11B-027-ja",
+      "localId": "027",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ママンボウ",
+      "rarity": "Uncommon",
+      "dexId": 594,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-027"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Tika Matsuno"
+      }
+    },
+    {
+      "id": "SV11B-028-ja",
+      "localId": "028",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "クマシュン",
+      "rarity": "Common",
+      "dexId": 613,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-028"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "OOYAMA"
+      }
+    },
+    {
+      "id": "SV11B-029-ja",
+      "localId": "029",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ツンベアー",
+      "rarity": "Rare",
+      "dexId": 614,
+      "variants": [
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-029"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "OOYAMA"
+      }
+    },
+    {
+      "id": "SV11B-030-ja",
+      "localId": "030",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "フリージオ",
+      "rarity": "Uncommon",
+      "dexId": 615,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-030"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Kyoko Umemoto"
+      }
+    },
+    {
+      "id": "SV11B-031-ja",
+      "localId": "031",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "キュレムex",
+      "rarity": "Double rare",
+      "dexId": 646,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-031"
+      },
+      "meta": {
+        "hp": 230,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "N-DESIGN Inc."
+      }
+    },
+    {
+      "id": "SV11B-032-ja",
+      "localId": "032",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "エモンガ",
+      "rarity": "Common",
+      "dexId": 587,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-032"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Tomowaka"
+      }
+    },
+    {
+      "id": "SV11B-033-ja",
+      "localId": "033",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "シビシラス",
+      "rarity": "Common",
+      "dexId": 602,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-033"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Jerky"
+      }
+    },
+    {
+      "id": "SV11B-034-ja",
+      "localId": "034",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "シビビール",
+      "rarity": "Uncommon",
+      "dexId": 603,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-034"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Jerky"
+      }
+    },
+    {
+      "id": "SV11B-035-ja",
+      "localId": "035",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "シビルドン",
+      "rarity": "Uncommon",
+      "dexId": 604,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-035"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Jerky"
+      }
+    },
+    {
+      "id": "SV11B-036-ja",
+      "localId": "036",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ボルトロス",
+      "rarity": "Rare",
+      "dexId": 642,
+      "variants": [
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-036"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "hncl"
+      }
+    },
+    {
+      "id": "SV11B-037-ja",
+      "localId": "037",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ゼクロムex",
+      "rarity": "Double rare",
+      "dexId": 644,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-037"
+      },
+      "meta": {
+        "hp": 230,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "takuyoa"
+      }
+    },
+    {
+      "id": "SV11B-038-ja",
+      "localId": "038",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ムンナ",
+      "rarity": "Common",
+      "dexId": 517,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-038"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Eri Kamei"
+      }
+    },
+    {
+      "id": "SV11B-039-ja",
+      "localId": "039",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ムシャーナ",
+      "rarity": "Uncommon",
+      "dexId": 518,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-039"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Eri Kamei"
+      }
+    },
+    {
+      "id": "SV11B-040-ja",
+      "localId": "040",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ユニラン",
+      "rarity": "Common",
+      "dexId": 577,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-040"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "LINNE"
+      }
+    },
+    {
+      "id": "SV11B-041-ja",
+      "localId": "041",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ダブラン",
+      "rarity": "Common",
+      "dexId": 578,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-041"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "LINNE"
+      }
+    },
+    {
+      "id": "SV11B-042-ja",
+      "localId": "042",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ランクルス",
+      "rarity": "Uncommon",
+      "dexId": 579,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-042"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "LINNE"
+      }
+    },
+    {
+      "id": "SV11B-043-ja",
+      "localId": "043",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "リグレー",
+      "rarity": "Common",
+      "dexId": 605,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-043"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Apios"
+      }
+    },
+    {
+      "id": "SV11B-044-ja",
+      "localId": "044",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "オーベム",
+      "rarity": "Uncommon",
+      "dexId": 606,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-044"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Apios"
+      }
+    },
+    {
+      "id": "SV11B-045-ja",
+      "localId": "045",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ゴビット",
+      "rarity": "Common",
+      "dexId": 622,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-045"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Uta"
+      }
+    },
+    {
+      "id": "SV11B-046-ja",
+      "localId": "046",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ゴルーグ",
+      "rarity": "Uncommon",
+      "dexId": 623,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-046"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Uta"
+      }
+    },
+    {
+      "id": "SV11B-047-ja",
+      "localId": "047",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "メロエッタex",
+      "rarity": "Double rare",
+      "dexId": 648,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-047"
+      },
+      "meta": {
+        "hp": 200,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "SV11B-048-ja",
+      "localId": "048",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "モグリュー",
+      "rarity": "Common",
+      "dexId": 529,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-048"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "OKACHEKE"
+      }
+    },
+    {
+      "id": "SV11B-049-ja",
+      "localId": "049",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ドリュウズex",
+      "rarity": "Double rare",
+      "dexId": 530,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-049"
+      },
+      "meta": {
+        "hp": 270,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "N-DESIGN Inc."
+      }
+    },
+    {
+      "id": "SV11B-050-ja",
+      "localId": "050",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ドッコラー",
+      "rarity": "Common",
+      "dexId": 532,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-050"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Shinya Mizuno"
+      }
+    },
+    {
+      "id": "SV11B-051-ja",
+      "localId": "051",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ドテッコツ",
+      "rarity": "Common",
+      "dexId": 533,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-051"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Shinya Mizuno"
+      }
+    },
+    {
+      "id": "SV11B-052-ja",
+      "localId": "052",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ローブシン",
+      "rarity": "Rare",
+      "dexId": 534,
+      "variants": [
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-052"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Shinya Mizuno"
+      }
+    },
+    {
+      "id": "SV11B-053-ja",
+      "localId": "053",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ナゲキ",
+      "rarity": "Uncommon",
+      "dexId": 538,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-053"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "SV11B-054-ja",
+      "localId": "054",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "イシズマイ",
+      "rarity": "Common",
+      "dexId": 557,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-054"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Tetsu Kayama"
+      }
+    },
+    {
+      "id": "SV11B-055-ja",
+      "localId": "055",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "イワパレス",
+      "rarity": "Uncommon",
+      "dexId": 558,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-055"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Tetsu Kayama"
+      }
+    },
+    {
+      "id": "SV11B-056-ja",
+      "localId": "056",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ランドロス",
+      "rarity": "Rare",
+      "dexId": 645,
+      "variants": [
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-056"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Kazumasa Yasukuni"
+      }
+    },
+    {
+      "id": "SV11B-057-ja",
+      "localId": "057",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "フシデ",
+      "rarity": "Common",
+      "dexId": 543,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-057"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "okayamatakatoshi"
+      }
+    },
+    {
+      "id": "SV11B-058-ja",
+      "localId": "058",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ホイーガ",
+      "rarity": "Common",
+      "dexId": 544,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-058"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "okayamatakatoshi"
+      }
+    },
+    {
+      "id": "SV11B-059-ja",
+      "localId": "059",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ペンドラー",
+      "rarity": "Uncommon",
+      "dexId": 545,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-059"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "okayamatakatoshi"
+      }
+    },
+    {
+      "id": "SV11B-060-ja",
+      "localId": "060",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "メグロコ",
+      "rarity": "Common",
+      "dexId": 551,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-060"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Gapao"
+      }
+    },
+    {
+      "id": "SV11B-061-ja",
+      "localId": "061",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ワルビル",
+      "rarity": "Common",
+      "dexId": 552,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-061"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Gapao"
+      }
+    },
+    {
+      "id": "SV11B-062-ja",
+      "localId": "062",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ワルビアル",
+      "rarity": "Uncommon",
+      "dexId": 553,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-062"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Gapao"
+      }
+    },
+    {
+      "id": "SV11B-063-ja",
+      "localId": "063",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "バルチャイ",
+      "rarity": "Common",
+      "dexId": 629,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-063"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Pani Kobayashi"
+      }
+    },
+    {
+      "id": "SV11B-064-ja",
+      "localId": "064",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "バルジーナ",
+      "rarity": "Uncommon",
+      "dexId": 630,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-064"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Pani Kobayashi"
+      }
+    },
+    {
+      "id": "SV11B-065-ja",
+      "localId": "065",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "シュバルゴ",
+      "rarity": "Uncommon",
+      "dexId": 589,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-065"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "DOM"
+      }
+    },
+    {
+      "id": "SV11B-066-ja",
+      "localId": "066",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "コマタナ",
+      "rarity": "Common",
+      "dexId": 624,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-066"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Oku"
+      }
+    },
+    {
+      "id": "SV11B-067-ja",
+      "localId": "067",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "キリキザン",
+      "rarity": "Uncommon",
+      "dexId": 625,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-067"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Oku"
+      }
+    },
+    {
+      "id": "SV11B-068-ja",
+      "localId": "068",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "コバルオン",
+      "rarity": "Rare",
+      "dexId": 638,
+      "variants": [
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-068"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "HICO KIM"
+      }
+    },
+    {
+      "id": "SV11B-069-ja",
+      "localId": "069",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ゲノセクトex",
+      "rarity": "Double rare",
+      "dexId": 649,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-069"
+      },
+      "meta": {
+        "hp": 220,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "SV11B-070-ja",
+      "localId": "070",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "キバゴ",
+      "rarity": "Common",
+      "dexId": 610,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-070"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Taiga Kasai"
+      }
+    },
+    {
+      "id": "SV11B-071-ja",
+      "localId": "071",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "オノンド",
+      "rarity": "Common",
+      "dexId": 611,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-071"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Taiga Kasai"
+      }
+    },
+    {
+      "id": "SV11B-072-ja",
+      "localId": "072",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "オノノクス",
+      "rarity": "Rare",
+      "dexId": 612,
+      "variants": [
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-072"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Taiga Kasai"
+      }
+    },
+    {
+      "id": "SV11B-073-ja",
+      "localId": "073",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "マメパト",
+      "rarity": "Common",
+      "dexId": 519,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-073"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Tomomi Ozaki"
+      }
+    },
+    {
+      "id": "SV11B-074-ja",
+      "localId": "074",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ハトーボー",
+      "rarity": "Common",
+      "dexId": 520,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-074"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Tomomi Ozaki"
+      }
+    },
+    {
+      "id": "SV11B-075-ja",
+      "localId": "075",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ケンホロウ",
+      "rarity": "Uncommon",
+      "dexId": 521,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-075"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Tomomi Ozaki"
+      }
+    },
+    {
+      "id": "SV11B-076-ja",
+      "localId": "076",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "タブンネ",
+      "rarity": "Common",
+      "dexId": 531,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-076"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Saya Tsuruta"
+      }
+    },
+    {
+      "id": "SV11B-077-ja",
+      "localId": "077",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "チラーミィ",
+      "rarity": "Common",
+      "dexId": 572,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-077"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Ayako Ozaki"
+      }
+    },
+    {
+      "id": "SV11B-078-ja",
+      "localId": "078",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "チラチーノ",
+      "rarity": "Uncommon",
+      "dexId": 573,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-078"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Ayako Ozaki"
+      }
+    },
+    {
+      "id": "SV11B-079-ja",
+      "localId": "079",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "エネルギーコイン",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-079"
+      },
+      "meta": {
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "SV11B-080-ja",
+      "localId": "080",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "古びたふたの化石",
+      "rarity": "Common",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-080"
+      },
+      "meta": {
+        "illustrator": "AYUMI ODASHIMA"
+      }
+    },
+    {
+      "id": "SV11B-081-ja",
+      "localId": "081",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ポケギア3.0",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-081"
+      },
+      "meta": {
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "SV11B-082-ja",
+      "localId": "082",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ふうせん",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-082"
+      },
+      "meta": {
+        "illustrator": "Studio Bora Inc."
+      }
+    },
+    {
+      "id": "SV11B-083-ja",
+      "localId": "083",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "Nの筋書き",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-083"
+      },
+      "meta": {
+        "illustrator": "hncl"
+      }
+    },
+    {
+      "id": "SV11B-084-ja",
+      "localId": "084",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "博士の研究",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-084"
+      },
+      "meta": {
+        "illustrator": "Taira Akitsu"
+      }
+    },
+    {
+      "id": "SV11B-085-ja",
+      "localId": "085",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "マコモ",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-085"
+      },
+      "meta": {
+        "illustrator": "Yuu Nishida"
+      }
+    },
+    {
+      "id": "SV11B-086-ja",
+      "localId": "086",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "プリズムエネルギー",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-086"
+      },
+      "meta": {}
+    },
+    {
+      "id": "SV11B-087-ja",
+      "localId": "087",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ツタージャ",
+      "rarity": "Illustration rare",
+      "dexId": 495,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-087"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Yoshimi Miyoshi"
+      }
+    },
+    {
+      "id": "SV11B-088-ja",
+      "localId": "088",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ジャノビー",
+      "rarity": "Illustration rare",
+      "dexId": 496,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-088"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Jiro Sasumo"
+      }
+    },
+    {
+      "id": "SV11B-089-ja",
+      "localId": "089",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ヤナップ",
+      "rarity": "Illustration rare",
+      "dexId": 511,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-089"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "saino misaki"
+      }
+    },
+    {
+      "id": "SV11B-090-ja",
+      "localId": "090",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ヤナッキー",
+      "rarity": "Illustration rare",
+      "dexId": 512,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-090"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Yuka Tanaka"
+      }
+    },
+    {
+      "id": "SV11B-091-ja",
+      "localId": "091",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "チュリネ",
+      "rarity": "Illustration rare",
+      "dexId": 548,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-091"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Tika Matsuno"
+      }
+    },
+    {
+      "id": "SV11B-092-ja",
+      "localId": "092",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ドレディア",
+      "rarity": "Illustration rare",
+      "dexId": 549,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-092"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "En Morikura"
+      }
+    },
+    {
+      "id": "SV11B-093-ja",
+      "localId": "093",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "マラカッチ",
+      "rarity": "Illustration rare",
+      "dexId": 556,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-093"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Heisuke Kitazawa"
+      }
+    },
+    {
+      "id": "SV11B-094-ja",
+      "localId": "094",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "カブルモ",
+      "rarity": "Illustration rare",
+      "dexId": 588,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-094"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Tomokazu Komiya"
+      }
+    },
+    {
+      "id": "SV11B-095-ja",
+      "localId": "095",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "タマゲタケ",
+      "rarity": "Illustration rare",
+      "dexId": 590,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-095"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "buchi"
+      }
+    },
+    {
+      "id": "SV11B-096-ja",
+      "localId": "096",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "モロバレル",
+      "rarity": "Illustration rare",
+      "dexId": 591,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-096"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "OKUBO"
+      }
+    },
+    {
+      "id": "SV11B-097-ja",
+      "localId": "097",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ビクティニ",
+      "rarity": "Illustration rare",
+      "dexId": 494,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-097"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Amelicart"
+      }
+    },
+    {
+      "id": "SV11B-098-ja",
+      "localId": "098",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ダルマッカ",
+      "rarity": "Illustration rare",
+      "dexId": 554,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-098"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Tomowaka"
+      }
+    },
+    {
+      "id": "SV11B-099-ja",
+      "localId": "099",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ヒヒダルマ",
+      "rarity": "Illustration rare",
+      "dexId": 555,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-099"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Nisota Niso"
+      }
+    },
+    {
+      "id": "SV11B-100-ja",
+      "localId": "100",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ヒトモシ",
+      "rarity": "Illustration rare",
+      "dexId": 607,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-100"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    },
+    {
+      "id": "SV11B-101-ja",
+      "localId": "101",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ランプラー",
+      "rarity": "Illustration rare",
+      "dexId": 608,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-101"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Ligton"
+      }
+    },
+    {
+      "id": "SV11B-102-ja",
+      "localId": "102",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "シャンデラ",
+      "rarity": "Illustration rare",
+      "dexId": 609,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-102"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Kuroimori"
+      }
+    },
+    {
+      "id": "SV11B-103-ja",
+      "localId": "103",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "メラルバ",
+      "rarity": "Illustration rare",
+      "dexId": 636,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-103"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Katsunori Sato"
+      }
+    },
+    {
+      "id": "SV11B-104-ja",
+      "localId": "104",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ウルガモス",
+      "rarity": "Illustration rare",
+      "dexId": 637,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-104"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "AKIRA EGAWA"
+      }
+    },
+    {
+      "id": "SV11B-105-ja",
+      "localId": "105",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ヒヤップ",
+      "rarity": "Illustration rare",
+      "dexId": 515,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-105"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Hoshino KURO"
+      }
+    },
+    {
+      "id": "SV11B-106-ja",
+      "localId": "106",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ヒヤッキー",
+      "rarity": "Illustration rare",
+      "dexId": 516,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-106"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Yoriyuki Ikegami"
+      }
+    },
+    {
+      "id": "SV11B-107-ja",
+      "localId": "107",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "オタマロ",
+      "rarity": "Illustration rare",
+      "dexId": 535,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-107"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "aspara"
+      }
+    },
+    {
+      "id": "SV11B-108-ja",
+      "localId": "108",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ガマガル",
+      "rarity": "Illustration rare",
+      "dexId": 536,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-108"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "KEIICHIRO ITO"
+      }
+    },
+    {
+      "id": "SV11B-109-ja",
+      "localId": "109",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ガマゲロゲ",
+      "rarity": "Illustration rare",
+      "dexId": 537,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-109"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Shinji Kanda"
+      }
+    },
+    {
+      "id": "SV11B-110-ja",
+      "localId": "110",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "プロトーガ",
+      "rarity": "Illustration rare",
+      "dexId": 564,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-110"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Akino Fukuji"
+      }
+    },
+    {
+      "id": "SV11B-111-ja",
+      "localId": "111",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "アバゴーラ",
+      "rarity": "Illustration rare",
+      "dexId": 565,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-111"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Takeshi Nakamura"
+      }
+    },
+    {
+      "id": "SV11B-112-ja",
+      "localId": "112",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ママンボウ",
+      "rarity": "Illustration rare",
+      "dexId": 594,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-112"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Rond"
+      }
+    },
+    {
+      "id": "SV11B-113-ja",
+      "localId": "113",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "クマシュン",
+      "rarity": "Illustration rare",
+      "dexId": 613,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-113"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "osare"
+      }
+    },
+    {
+      "id": "SV11B-114-ja",
+      "localId": "114",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ツンベアー",
+      "rarity": "Illustration rare",
+      "dexId": 614,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-114"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Whisker"
+      }
+    },
+    {
+      "id": "SV11B-115-ja",
+      "localId": "115",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "フリージオ",
+      "rarity": "Illustration rare",
+      "dexId": 615,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-115"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "rika"
+      }
+    },
+    {
+      "id": "SV11B-116-ja",
+      "localId": "116",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "エモンガ",
+      "rarity": "Illustration rare",
+      "dexId": 587,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-116"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Tomomi Ozaki"
+      }
+    },
+    {
+      "id": "SV11B-117-ja",
+      "localId": "117",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "シビシラス",
+      "rarity": "Illustration rare",
+      "dexId": 602,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-117"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "ryoma uratsuka"
+      }
+    },
+    {
+      "id": "SV11B-118-ja",
+      "localId": "118",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "シビビール",
+      "rarity": "Illustration rare",
+      "dexId": 603,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-118"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Kurata So"
+      }
+    },
+    {
+      "id": "SV11B-119-ja",
+      "localId": "119",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "シビルドン",
+      "rarity": "Illustration rare",
+      "dexId": 604,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-119"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Yukiko Baba"
+      }
+    },
+    {
+      "id": "SV11B-120-ja",
+      "localId": "120",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ボルトロス",
+      "rarity": "Illustration rare",
+      "dexId": 642,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-120"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Anesaki Dynamic"
+      }
+    },
+    {
+      "id": "SV11B-121-ja",
+      "localId": "121",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ムンナ",
+      "rarity": "Illustration rare",
+      "dexId": 517,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-121"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "miki kudo"
+      }
+    },
+    {
+      "id": "SV11B-122-ja",
+      "localId": "122",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ムシャーナ",
+      "rarity": "Illustration rare",
+      "dexId": 518,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-122"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Mizue"
+      }
+    },
+    {
+      "id": "SV11B-123-ja",
+      "localId": "123",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ユニラン",
+      "rarity": "Illustration rare",
+      "dexId": 577,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-123"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "USGMEN"
+      }
+    },
+    {
+      "id": "SV11B-124-ja",
+      "localId": "124",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ダブラン",
+      "rarity": "Illustration rare",
+      "dexId": 578,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-124"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Kedamahadaitai Yawarakai"
+      }
+    },
+    {
+      "id": "SV11B-125-ja",
+      "localId": "125",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ランクルス",
+      "rarity": "Illustration rare",
+      "dexId": 579,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-125"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "satoma"
+      }
+    },
+    {
+      "id": "SV11B-126-ja",
+      "localId": "126",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "リグレー",
+      "rarity": "Illustration rare",
+      "dexId": 605,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-126"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Masako Tomii"
+      }
+    },
+    {
+      "id": "SV11B-127-ja",
+      "localId": "127",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "オーベム",
+      "rarity": "Illustration rare",
+      "dexId": 606,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-127"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Aya Kusube"
+      }
+    },
+    {
+      "id": "SV11B-128-ja",
+      "localId": "128",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ゴビット",
+      "rarity": "Illustration rare",
+      "dexId": 622,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-128"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Nabatame Kazutaka"
+      }
+    },
+    {
+      "id": "SV11B-129-ja",
+      "localId": "129",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ゴルーグ",
+      "rarity": "Illustration rare",
+      "dexId": 623,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-129"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Shinya Mizuno"
+      }
+    },
+    {
+      "id": "SV11B-130-ja",
+      "localId": "130",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "モグリュー",
+      "rarity": "Illustration rare",
+      "dexId": 529,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-130"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Koji Nakata"
+      }
+    },
+    {
+      "id": "SV11B-131-ja",
+      "localId": "131",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ドッコラー",
+      "rarity": "Illustration rare",
+      "dexId": 532,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-131"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Shigenori Negishi"
+      }
+    },
+    {
+      "id": "SV11B-132-ja",
+      "localId": "132",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ドテッコツ",
+      "rarity": "Illustration rare",
+      "dexId": 533,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-132"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Souichirou Gunjima"
+      }
+    },
+    {
+      "id": "SV11B-133-ja",
+      "localId": "133",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ローブシン",
+      "rarity": "Illustration rare",
+      "dexId": 534,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-133"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Kazumasa Yasukuni"
+      }
+    },
+    {
+      "id": "SV11B-134-ja",
+      "localId": "134",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ナゲキ",
+      "rarity": "Illustration rare",
+      "dexId": 538,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-134"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "GOSSAN"
+      }
+    },
+    {
+      "id": "SV11B-135-ja",
+      "localId": "135",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "イシズマイ",
+      "rarity": "Illustration rare",
+      "dexId": 557,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-135"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Shimaris Yukichi"
+      }
+    },
+    {
+      "id": "SV11B-136-ja",
+      "localId": "136",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "イワパレス",
+      "rarity": "Illustration rare",
+      "dexId": 558,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-136"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "MINAMINAMI Take"
+      }
+    },
+    {
+      "id": "SV11B-137-ja",
+      "localId": "137",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ランドロス",
+      "rarity": "Illustration rare",
+      "dexId": 645,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-137"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "SIE NANAHARA"
+      }
+    },
+    {
+      "id": "SV11B-138-ja",
+      "localId": "138",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "フシデ",
+      "rarity": "Illustration rare",
+      "dexId": 543,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-138"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Apios"
+      }
+    },
+    {
+      "id": "SV11B-139-ja",
+      "localId": "139",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ホイーガ",
+      "rarity": "Illustration rare",
+      "dexId": 544,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-139"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "kurumitsu"
+      }
+    },
+    {
+      "id": "SV11B-140-ja",
+      "localId": "140",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ペンドラー",
+      "rarity": "Illustration rare",
+      "dexId": 545,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-140"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Oku"
+      }
+    },
+    {
+      "id": "SV11B-141-ja",
+      "localId": "141",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "メグロコ",
+      "rarity": "Illustration rare",
+      "dexId": 551,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-141"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Fujimoto Gold"
+      }
+    },
+    {
+      "id": "SV11B-142-ja",
+      "localId": "142",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ワルビル",
+      "rarity": "Illustration rare",
+      "dexId": 552,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-142"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Tonji Matsuno"
+      }
+    },
+    {
+      "id": "SV11B-143-ja",
+      "localId": "143",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ワルビアル",
+      "rarity": "Illustration rare",
+      "dexId": 553,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-143"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Uninori"
+      }
+    },
+    {
+      "id": "SV11B-144-ja",
+      "localId": "144",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "バルチャイ",
+      "rarity": "Illustration rare",
+      "dexId": 629,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-144"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Saya Tsuruta"
+      }
+    },
+    {
+      "id": "SV11B-145-ja",
+      "localId": "145",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "バルジーナ",
+      "rarity": "Illustration rare",
+      "dexId": 630,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-145"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Bun Toujo"
+      }
+    },
+    {
+      "id": "SV11B-146-ja",
+      "localId": "146",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "シュバルゴ",
+      "rarity": "Illustration rare",
+      "dexId": 589,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-146"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Uta"
+      }
+    },
+    {
+      "id": "SV11B-147-ja",
+      "localId": "147",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "コマタナ",
+      "rarity": "Illustration rare",
+      "dexId": 624,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-147"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Dsuke"
+      }
+    },
+    {
+      "id": "SV11B-148-ja",
+      "localId": "148",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "キリキザン",
+      "rarity": "Illustration rare",
+      "dexId": 625,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-148"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "toriyufu"
+      }
+    },
+    {
+      "id": "SV11B-149-ja",
+      "localId": "149",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "コバルオン",
+      "rarity": "Illustration rare",
+      "dexId": 638,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-149"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "hncl"
+      }
+    },
+    {
+      "id": "SV11B-150-ja",
+      "localId": "150",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "キバゴ",
+      "rarity": "Illustration rare",
+      "dexId": 610,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-150"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Ayako Ozaki"
+      }
+    },
+    {
+      "id": "SV11B-151-ja",
+      "localId": "151",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "オノンド",
+      "rarity": "Illustration rare",
+      "dexId": 611,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-151"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Yuya Oka"
+      }
+    },
+    {
+      "id": "SV11B-152-ja",
+      "localId": "152",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "オノノクス",
+      "rarity": "Illustration rare",
+      "dexId": 612,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-152"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "akagi"
+      }
+    },
+    {
+      "id": "SV11B-153-ja",
+      "localId": "153",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "マメパト",
+      "rarity": "Illustration rare",
+      "dexId": 519,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-153"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Mori Yuu"
+      }
+    },
+    {
+      "id": "SV11B-154-ja",
+      "localId": "154",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ハトーボー",
+      "rarity": "Illustration rare",
+      "dexId": 520,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-154"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "cochi8i"
+      }
+    },
+    {
+      "id": "SV11B-155-ja",
+      "localId": "155",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ケンホロウ",
+      "rarity": "Illustration rare",
+      "dexId": 521,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-155"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Yoshioka"
+      }
+    },
+    {
+      "id": "SV11B-156-ja",
+      "localId": "156",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "タブンネ",
+      "rarity": "Illustration rare",
+      "dexId": 531,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-156"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Asako Ito"
+      }
+    },
+    {
+      "id": "SV11B-157-ja",
+      "localId": "157",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "チラーミィ",
+      "rarity": "Illustration rare",
+      "dexId": 572,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-157"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Natsumi Yoshida"
+      }
+    },
+    {
+      "id": "SV11B-158-ja",
+      "localId": "158",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "チラチーノ",
+      "rarity": "Illustration rare",
+      "dexId": 573,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-158"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "tono"
+      }
+    },
+    {
+      "id": "SV11B-159-ja",
+      "localId": "159",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ジャローダex",
+      "rarity": "Ultra Rare",
+      "dexId": 497,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-159"
+      },
+      "meta": {
+        "hp": 320,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "N-DESIGN Inc."
+      }
+    },
+    {
+      "id": "SV11B-160-ja",
+      "localId": "160",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "キュレムex",
+      "rarity": "Ultra Rare",
+      "dexId": 646,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-160"
+      },
+      "meta": {
+        "hp": 230,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "N-DESIGN Inc."
+      }
+    },
+    {
+      "id": "SV11B-161-ja",
+      "localId": "161",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ゼクロムex",
+      "rarity": "Ultra Rare",
+      "dexId": 644,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-161"
+      },
+      "meta": {
+        "hp": 230,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "takuyoa"
+      }
+    },
+    {
+      "id": "SV11B-162-ja",
+      "localId": "162",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "メロエッタex",
+      "rarity": "Ultra Rare",
+      "dexId": 648,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-162"
+      },
+      "meta": {
+        "hp": 200,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "SV11B-163-ja",
+      "localId": "163",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ドリュウズex",
+      "rarity": "Ultra Rare",
+      "dexId": 530,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-163"
+      },
+      "meta": {
+        "hp": 270,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "N-DESIGN Inc."
+      }
+    },
+    {
+      "id": "SV11B-164-ja",
+      "localId": "164",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ゲノセクトex",
+      "rarity": "Ultra Rare",
+      "dexId": 649,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-164"
+      },
+      "meta": {
+        "hp": 220,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "SV11B-165-ja",
+      "localId": "165",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "Nの筋書き",
+      "rarity": "Ultra Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-165"
+      },
+      "meta": {
+        "illustrator": "hncl"
+      }
+    },
+    {
+      "id": "SV11B-166-ja",
+      "localId": "166",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "マコモ",
+      "rarity": "Ultra Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-166"
+      },
+      "meta": {
+        "illustrator": "Yuu Nishida"
+      }
+    },
+    {
+      "id": "SV11B-167-ja",
+      "localId": "167",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ジャローダex",
+      "rarity": "Special illustration rare",
+      "dexId": 497,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-167"
+      },
+      "meta": {
+        "hp": 320,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Ryota Murayama"
+      }
+    },
+    {
+      "id": "SV11B-168-ja",
+      "localId": "168",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "キュレムex",
+      "rarity": "Special illustration rare",
+      "dexId": 646,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-168"
+      },
+      "meta": {
+        "hp": 230,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "chibi"
+      }
+    },
+    {
+      "id": "SV11B-169-ja",
+      "localId": "169",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ゼクロムex",
+      "rarity": "Special illustration rare",
+      "dexId": 644,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-169"
+      },
+      "meta": {
+        "hp": 230,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "danciao"
+      }
+    },
+    {
+      "id": "SV11B-170-ja",
+      "localId": "170",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "メロエッタex",
+      "rarity": "Special illustration rare",
+      "dexId": 648,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-170"
+      },
+      "meta": {
+        "hp": 200,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "LINNE"
+      }
+    },
+    {
+      "id": "SV11B-171-ja",
+      "localId": "171",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ドリュウズex",
+      "rarity": "Special illustration rare",
+      "dexId": 530,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-171"
+      },
+      "meta": {
+        "hp": 270,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "SV11B-172-ja",
+      "localId": "172",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ゲノセクトex",
+      "rarity": "Special illustration rare",
+      "dexId": 649,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-172"
+      },
+      "meta": {
+        "hp": 220,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "kantaro"
+      }
+    },
+    {
+      "id": "SV11B-173-ja",
+      "localId": "173",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "Nの筋書き",
+      "rarity": "Special illustration rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-173"
+      },
+      "meta": {
+        "illustrator": "REND"
+      }
+    },
+    {
+      "id": "SV11B-174-ja",
+      "localId": "174",
+      "setId": "SV11B",
+      "language": "ja",
+      "name": "ゼクロムex",
+      "rarity": "Black White Rare",
+      "dexId": 644,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "SV11B-174"
+      },
+      "meta": {
+        "hp": 230,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "takuyoa"
+      }
+    }
+  ]
+}

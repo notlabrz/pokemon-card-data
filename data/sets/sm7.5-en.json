@@ -1,0 +1,2152 @@
+{
+  "set": {
+    "id": "sm7.5",
+    "language": "en",
+    "name": "Dragon Majesty",
+    "code": "sm",
+    "releaseDate": "2018-09-07",
+    "totalCards": 78,
+    "logoUrl": null,
+    "symbolUrl": null,
+    "cardIds": [
+      "sm7.5-1-en",
+      "sm7.5-2-en",
+      "sm7.5-3-en",
+      "sm7.5-4-en",
+      "sm7.5-5-en",
+      "sm7.5-6-en",
+      "sm7.5-7-en",
+      "sm7.5-8-en",
+      "sm7.5-9-en",
+      "sm7.5-10-en",
+      "sm7.5-11-en",
+      "sm7.5-12-en",
+      "sm7.5-13-en",
+      "sm7.5-14-en",
+      "sm7.5-15-en",
+      "sm7.5-16-en",
+      "sm7.5-17-en",
+      "sm7.5-18-en",
+      "sm7.5-19-en",
+      "sm7.5-20-en",
+      "sm7.5-21-en",
+      "sm7.5-22-en",
+      "sm7.5-23-en",
+      "sm7.5-24-en",
+      "sm7.5-25-en",
+      "sm7.5-26-en",
+      "sm7.5-27-en",
+      "sm7.5-28-en",
+      "sm7.5-29-en",
+      "sm7.5-30-en",
+      "sm7.5-31-en",
+      "sm7.5-32-en",
+      "sm7.5-33-en",
+      "sm7.5-34-en",
+      "sm7.5-35-en",
+      "sm7.5-36-en",
+      "sm7.5-37-en",
+      "sm7.5-38-en",
+      "sm7.5-39-en",
+      "sm7.5-40-en",
+      "sm7.5-41-en",
+      "sm7.5-42-en",
+      "sm7.5-43-en",
+      "sm7.5-44-en",
+      "sm7.5-45-en",
+      "sm7.5-46-en",
+      "sm7.5-47-en",
+      "sm7.5-48-en",
+      "sm7.5-49-en",
+      "sm7.5-50-en",
+      "sm7.5-51-en",
+      "sm7.5-52-en",
+      "sm7.5-53-en",
+      "sm7.5-54-en",
+      "sm7.5-55-en",
+      "sm7.5-56-en",
+      "sm7.5-57-en",
+      "sm7.5-58-en",
+      "sm7.5-59-en",
+      "sm7.5-60-en",
+      "sm7.5-61-en",
+      "sm7.5-62-en",
+      "sm7.5-63-en",
+      "sm7.5-64-en",
+      "sm7.5-65-en",
+      "sm7.5-66-en",
+      "sm7.5-67-en",
+      "sm7.5-68-en",
+      "sm7.5-69-en",
+      "sm7.5-70-en",
+      "sm7.5-71-en",
+      "sm7.5-72-en",
+      "sm7.5-73-en",
+      "sm7.5-74-en",
+      "sm7.5-75-en",
+      "sm7.5-76-en",
+      "sm7.5-77-en",
+      "sm7.5-78-en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "sm7.5-1-en",
+      "localId": "1",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Charmander",
+      "rarity": "Common",
+      "dexId": 4,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-1"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "tetsuya koizumi"
+      }
+    },
+    {
+      "id": "sm7.5-2-en",
+      "localId": "2",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Charmeleon",
+      "rarity": "Uncommon",
+      "dexId": 5,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-2"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "kodama"
+      }
+    },
+    {
+      "id": "sm7.5-3-en",
+      "localId": "3",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Charizard",
+      "rarity": "Rare",
+      "dexId": 6,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-3"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Ryota Murayama"
+      }
+    },
+    {
+      "id": "sm7.5-4-en",
+      "localId": "4",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Torchic",
+      "rarity": "Common",
+      "dexId": 255,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-4"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "sm7.5-5-en",
+      "localId": "5",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Combusken",
+      "rarity": "Uncommon",
+      "dexId": 256,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-5"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "sm7.5-6-en",
+      "localId": "6",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Blaziken",
+      "rarity": "Rare",
+      "dexId": 257,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-6"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "sm7.5-7-en",
+      "localId": "7",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Victini ◇",
+      "rarity": "Rare",
+      "dexId": 494,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-7"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "sm7.5-8-en",
+      "localId": "8",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Darumaka",
+      "rarity": "Common",
+      "dexId": 554,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-8"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "sm7.5-9-en",
+      "localId": "9",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Darmanitan",
+      "rarity": "Uncommon",
+      "dexId": 555,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-9"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "sm7.5-10-en",
+      "localId": "10",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Heatmor",
+      "rarity": "Uncommon",
+      "dexId": 631,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-10"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "sm7.5-11-en",
+      "localId": "11",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Reshiram GX",
+      "rarity": "Ultra Rare",
+      "dexId": 643,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-11"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "PLANETA Otani"
+      }
+    },
+    {
+      "id": "sm7.5-12-en",
+      "localId": "12",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Litten",
+      "rarity": "Common",
+      "dexId": 725,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-12"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Ryota Murayama"
+      }
+    },
+    {
+      "id": "sm7.5-13-en",
+      "localId": "13",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Salandit",
+      "rarity": "Common",
+      "dexId": 757,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-13"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "MAHOU"
+      }
+    },
+    {
+      "id": "sm7.5-14-en",
+      "localId": "14",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Salazzle",
+      "rarity": "Uncommon",
+      "dexId": 758,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-14"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Naoki Saito"
+      }
+    },
+    {
+      "id": "sm7.5-15-en",
+      "localId": "15",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Horsea",
+      "rarity": "Common",
+      "dexId": 116,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-15"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Yukiko Baba"
+      }
+    },
+    {
+      "id": "sm7.5-16-en",
+      "localId": "16",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Horsea",
+      "rarity": "Common",
+      "dexId": 116,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-16"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Mizue"
+      }
+    },
+    {
+      "id": "sm7.5-17-en",
+      "localId": "17",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Seadra",
+      "rarity": "Uncommon",
+      "dexId": 117,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-17"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Yumi"
+      }
+    },
+    {
+      "id": "sm7.5-18-en",
+      "localId": "18",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Kingdra GX",
+      "rarity": "Ultra Rare",
+      "dexId": 230,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-18"
+      },
+      "meta": {
+        "hp": 230,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sm7.5-19-en",
+      "localId": "19",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Magikarp",
+      "rarity": "Common",
+      "dexId": 129,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-19"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Sekio"
+      }
+    },
+    {
+      "id": "sm7.5-20-en",
+      "localId": "20",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Gyarados",
+      "rarity": "Rare",
+      "dexId": 130,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-20"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "kawayoo"
+      }
+    },
+    {
+      "id": "sm7.5-21-en",
+      "localId": "21",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Lapras",
+      "rarity": "Uncommon",
+      "dexId": 131,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-21"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Saya Tsuruta"
+      }
+    },
+    {
+      "id": "sm7.5-22-en",
+      "localId": "22",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Totodile",
+      "rarity": "Common",
+      "dexId": 158,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-22"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Hironobu Yoshida"
+      }
+    },
+    {
+      "id": "sm7.5-23-en",
+      "localId": "23",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Croconaw",
+      "rarity": "Uncommon",
+      "dexId": 159,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-23"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "sm7.5-24-en",
+      "localId": "24",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Feraligatr",
+      "rarity": "Rare",
+      "dexId": 160,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-24"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "sm7.5-25-en",
+      "localId": "25",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Wooper",
+      "rarity": "Common",
+      "dexId": 194,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-25"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Shibuzoh."
+      }
+    },
+    {
+      "id": "sm7.5-26-en",
+      "localId": "26",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Quagsire",
+      "rarity": "Uncommon",
+      "dexId": 195,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-26"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "sm7.5-27-en",
+      "localId": "27",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Corsola",
+      "rarity": "Common",
+      "dexId": 222,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-27"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "sm7.5-28-en",
+      "localId": "28",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Feebas",
+      "rarity": "Common",
+      "dexId": 349,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-28"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "sm7.5-29-en",
+      "localId": "29",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Milotic",
+      "rarity": "Uncommon",
+      "dexId": 350,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-29"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "hatachu"
+      }
+    },
+    {
+      "id": "sm7.5-30-en",
+      "localId": "30",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Phione",
+      "rarity": "Uncommon",
+      "dexId": 489,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-30"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "kawayoo"
+      }
+    },
+    {
+      "id": "sm7.5-31-en",
+      "localId": "31",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Wishiwashi",
+      "rarity": "Common",
+      "dexId": 746,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-31"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "sm7.5-32-en",
+      "localId": "32",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Trapinch",
+      "rarity": "Common",
+      "dexId": 328,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-32"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    },
+    {
+      "id": "sm7.5-33-en",
+      "localId": "33",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Hydreigon",
+      "rarity": "Rare",
+      "dexId": 635,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-33"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "sm7.5-34-en",
+      "localId": "34",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Dratini",
+      "rarity": "Common",
+      "dexId": 147,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-34"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Ayaka Yoshida"
+      }
+    },
+    {
+      "id": "sm7.5-35-en",
+      "localId": "35",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Dratini",
+      "rarity": "Common",
+      "dexId": 147,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-35"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Anesaki Dynamic"
+      }
+    },
+    {
+      "id": "sm7.5-36-en",
+      "localId": "36",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Dragonair",
+      "rarity": "Uncommon",
+      "dexId": 148,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-36"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "sui"
+      }
+    },
+    {
+      "id": "sm7.5-37-en",
+      "localId": "37",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Dragonite GX",
+      "rarity": "Ultra Rare",
+      "dexId": 149,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-37"
+      },
+      "meta": {
+        "hp": 250,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sm7.5-38-en",
+      "localId": "38",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Vibrava",
+      "rarity": "Common",
+      "dexId": 329,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-38"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "sm7.5-39-en",
+      "localId": "39",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Flygon",
+      "rarity": "Uncommon",
+      "dexId": 330,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-39"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Shigenori Negishi"
+      }
+    },
+    {
+      "id": "sm7.5-40-en",
+      "localId": "40",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Altaria",
+      "rarity": "Rare",
+      "dexId": 334,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-40"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Kyoko Umemoto"
+      }
+    },
+    {
+      "id": "sm7.5-41-en",
+      "localId": "41",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Altaria GX",
+      "rarity": "Ultra Rare",
+      "dexId": 334,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-41"
+      },
+      "meta": {
+        "hp": 200,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sm7.5-42-en",
+      "localId": "42",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Bagon",
+      "rarity": "Common",
+      "dexId": 371,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-42"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "sm7.5-43-en",
+      "localId": "43",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Shelgon",
+      "rarity": "Uncommon",
+      "dexId": 372,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-43"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Yuka Morii"
+      }
+    },
+    {
+      "id": "sm7.5-44-en",
+      "localId": "44",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Salamence GX",
+      "rarity": "Ultra Rare",
+      "dexId": 373,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-44"
+      },
+      "meta": {
+        "hp": 250,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sm7.5-45-en",
+      "localId": "45",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Druddigon",
+      "rarity": "Uncommon",
+      "dexId": 621,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-45"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "sm7.5-46-en",
+      "localId": "46",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Zekrom",
+      "rarity": "Rare",
+      "dexId": 644,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-46"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Hasuno"
+      }
+    },
+    {
+      "id": "sm7.5-47-en",
+      "localId": "47",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Kyurem",
+      "rarity": "Rare",
+      "dexId": 646,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-47"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "TOKIYA"
+      }
+    },
+    {
+      "id": "sm7.5-48-en",
+      "localId": "48",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "White Kyurem GX",
+      "rarity": "Ultra Rare",
+      "dexId": 646,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-48"
+      },
+      "meta": {
+        "hp": 190,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sm7.5-49-en",
+      "localId": "49",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Zygarde",
+      "rarity": "Uncommon",
+      "dexId": 718,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-49"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Misa Tsutsui"
+      }
+    },
+    {
+      "id": "sm7.5-50-en",
+      "localId": "50",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Turtonator",
+      "rarity": "Uncommon",
+      "dexId": 776,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-50"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "sm7.5-51-en",
+      "localId": "51",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Drampa",
+      "rarity": "Uncommon",
+      "dexId": 780,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-51"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Sanosuke Sakuma"
+      }
+    },
+    {
+      "id": "sm7.5-52-en",
+      "localId": "52",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Jangmo-o",
+      "rarity": "Common",
+      "dexId": 782,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-52"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Yusuke Ohmura"
+      }
+    },
+    {
+      "id": "sm7.5-53-en",
+      "localId": "53",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Hakamo-o",
+      "rarity": "Common",
+      "dexId": 783,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-53"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "hatachu"
+      }
+    },
+    {
+      "id": "sm7.5-54-en",
+      "localId": "54",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Kommo-o",
+      "rarity": "Rare",
+      "dexId": 784,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-54"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "so-taro"
+      }
+    },
+    {
+      "id": "sm7.5-55-en",
+      "localId": "55",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Kangaskhan",
+      "rarity": "Common",
+      "dexId": 115,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-55"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    },
+    {
+      "id": "sm7.5-56-en",
+      "localId": "56",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Swablu",
+      "rarity": "Common",
+      "dexId": 333,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-56"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Yukiko Baba"
+      }
+    },
+    {
+      "id": "sm7.5-57-en",
+      "localId": "57",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Swablu",
+      "rarity": "Common",
+      "dexId": 333,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-57"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Shibuzoh."
+      }
+    },
+    {
+      "id": "sm7.5-58-en",
+      "localId": "58",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Blaine’s Last Stand",
+      "rarity": "Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-58"
+      },
+      "meta": {
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "sm7.5-59-en",
+      "localId": "59",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Dragon Talon",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-59"
+      },
+      "meta": {
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "sm7.5-60-en",
+      "localId": "60",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Fiery Flint",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-60"
+      },
+      "meta": {
+        "illustrator": "Eske Yoshinob"
+      }
+    },
+    {
+      "id": "sm7.5-61-en",
+      "localId": "61",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Lance ◇",
+      "rarity": "Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-61"
+      },
+      "meta": {
+        "illustrator": "kodama"
+      }
+    },
+    {
+      "id": "sm7.5-62-en",
+      "localId": "62",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Switch Raft",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-62"
+      },
+      "meta": {
+        "illustrator": "Yoshinobu Saito"
+      }
+    },
+    {
+      "id": "sm7.5-63-en",
+      "localId": "63",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Wela Volcano Park",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-63"
+      },
+      "meta": {
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sm7.5-64-en",
+      "localId": "64",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Zinnia",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-64"
+      },
+      "meta": {
+        "illustrator": "Megumi Mizutani"
+      }
+    },
+    {
+      "id": "sm7.5-65-en",
+      "localId": "65",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Reshiram GX",
+      "rarity": "Ultra Rare",
+      "dexId": 643,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-65"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "PLANETA Igarashi"
+      }
+    },
+    {
+      "id": "sm7.5-66-en",
+      "localId": "66",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Kingdra GX",
+      "rarity": "Ultra Rare",
+      "dexId": 230,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-66"
+      },
+      "meta": {
+        "hp": 230,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sm7.5-67-en",
+      "localId": "67",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Dragonite GX",
+      "rarity": "Ultra Rare",
+      "dexId": 149,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-67"
+      },
+      "meta": {
+        "hp": 250,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sm7.5-68-en",
+      "localId": "68",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Altaria GX",
+      "rarity": "Ultra Rare",
+      "dexId": 334,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-68"
+      },
+      "meta": {
+        "hp": 200,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sm7.5-69-en",
+      "localId": "69",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Blaine’s Last Stand",
+      "rarity": "Ultra Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-69"
+      },
+      "meta": {
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "sm7.5-70-en",
+      "localId": "70",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Zinnia",
+      "rarity": "Ultra Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-70"
+      },
+      "meta": {
+        "illustrator": "Hideki Ishikawa"
+      }
+    },
+    {
+      "id": "sm7.5-71-en",
+      "localId": "71",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Reshiram GX",
+      "rarity": "Secret Rare",
+      "dexId": 643,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-71"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "PLANETA Igarashi"
+      }
+    },
+    {
+      "id": "sm7.5-72-en",
+      "localId": "72",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Altaria GX",
+      "rarity": "Secret Rare",
+      "dexId": 334,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-72"
+      },
+      "meta": {
+        "hp": 200,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sm7.5-73-en",
+      "localId": "73",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Salamence GX",
+      "rarity": "Secret Rare",
+      "dexId": 373,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-73"
+      },
+      "meta": {
+        "hp": 250,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sm7.5-74-en",
+      "localId": "74",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "White Kyurem GX",
+      "rarity": "Secret Rare",
+      "dexId": 646,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-74"
+      },
+      "meta": {
+        "hp": 190,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "sm7.5-75-en",
+      "localId": "75",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Dragon Talon",
+      "rarity": "Secret Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-75"
+      },
+      "meta": {
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "sm7.5-76-en",
+      "localId": "76",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Fiery Flint",
+      "rarity": "Secret Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-76"
+      },
+      "meta": {
+        "illustrator": "Eske Yoshinob"
+      }
+    },
+    {
+      "id": "sm7.5-77-en",
+      "localId": "77",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Switch Raft",
+      "rarity": "Secret Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-77"
+      },
+      "meta": {
+        "illustrator": "Yoshinobu Saito"
+      }
+    },
+    {
+      "id": "sm7.5-78-en",
+      "localId": "78",
+      "setId": "sm7.5",
+      "language": "en",
+      "name": "Ultra Necrozma GX",
+      "rarity": "Secret Rare",
+      "dexId": 800,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "sm7.5-78"
+      },
+      "meta": {
+        "hp": 190,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "PLANETA Igarashi"
+      }
+    }
+  ]
+}

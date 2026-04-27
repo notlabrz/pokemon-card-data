@@ -1,0 +1,495 @@
+{
+  "set": {
+    "id": "pop9",
+    "language": "en",
+    "name": "POP Series 9",
+    "code": "pop",
+    "releaseDate": "2009-03-01",
+    "totalCards": 17,
+    "logoUrl": "https://assets.tcgdex.net/en/pop/pop9/logo.png",
+    "symbolUrl": "https://assets.tcgdex.net/univ/pop/pop9/symbol.png",
+    "cardIds": [
+      "pop9-1-en",
+      "pop9-2-en",
+      "pop9-3-en",
+      "pop9-4-en",
+      "pop9-5-en",
+      "pop9-6-en",
+      "pop9-7-en",
+      "pop9-8-en",
+      "pop9-9-en",
+      "pop9-10-en",
+      "pop9-11-en",
+      "pop9-12-en",
+      "pop9-13-en",
+      "pop9-14-en",
+      "pop9-15-en",
+      "pop9-16-en",
+      "pop9-17-en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "pop9-1-en",
+      "localId": "1",
+      "setId": "pop9",
+      "language": "en",
+      "name": "Garchomp",
+      "rarity": "Rare",
+      "dexId": 445,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop9/1/high.png",
+      "externalIds": {
+        "tcgdex": "pop9-1"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "pop9-2-en",
+      "localId": "2",
+      "setId": "pop9",
+      "language": "en",
+      "name": "Manaphy",
+      "rarity": "Rare",
+      "dexId": 490,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop9/2/high.png",
+      "externalIds": {
+        "tcgdex": "pop9-2"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "pop9-3-en",
+      "localId": "3",
+      "setId": "pop9",
+      "language": "en",
+      "name": "Raichu",
+      "rarity": "Rare",
+      "dexId": 26,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "reverse",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop9/3/high.png",
+      "externalIds": {
+        "tcgdex": "pop9-3"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "pop9-4-en",
+      "localId": "4",
+      "setId": "pop9",
+      "language": "en",
+      "name": "Regigigas",
+      "rarity": "Rare",
+      "dexId": 486,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop9/4/high.png",
+      "externalIds": {
+        "tcgdex": "pop9-4"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Kent Kanetsuna"
+      }
+    },
+    {
+      "id": "pop9-5-en",
+      "localId": "5",
+      "setId": "pop9",
+      "language": "en",
+      "name": "Rotom",
+      "rarity": "Rare",
+      "dexId": 479,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop9/5/high.png",
+      "externalIds": {
+        "tcgdex": "pop9-5"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "pop9-6-en",
+      "localId": "6",
+      "setId": "pop9",
+      "language": "en",
+      "name": "Buizel",
+      "rarity": "Uncommon",
+      "dexId": 418,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop9/6/high.png",
+      "externalIds": {
+        "tcgdex": "pop9-6"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "pop9-7-en",
+      "localId": "7",
+      "setId": "pop9",
+      "language": "en",
+      "name": "Croagunk",
+      "rarity": "Uncommon",
+      "dexId": 453,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop9/7/high.png",
+      "externalIds": {
+        "tcgdex": "pop9-7"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "pop9-8-en",
+      "localId": "8",
+      "setId": "pop9",
+      "language": "en",
+      "name": "Gabite",
+      "rarity": "Uncommon",
+      "dexId": 444,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop9/8/high.png",
+      "externalIds": {
+        "tcgdex": "pop9-8"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "pop9-9-en",
+      "localId": "9",
+      "setId": "pop9",
+      "language": "en",
+      "name": "Lopunny",
+      "rarity": "Uncommon",
+      "dexId": 428,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop9/9/high.png",
+      "externalIds": {
+        "tcgdex": "pop9-9"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "pop9-10-en",
+      "localId": "10",
+      "setId": "pop9",
+      "language": "en",
+      "name": "Pachirisu",
+      "rarity": "Uncommon",
+      "dexId": 417,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop9/10/high.png",
+      "externalIds": {
+        "tcgdex": "pop9-10"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "pop9-11-en",
+      "localId": "11",
+      "setId": "pop9",
+      "language": "en",
+      "name": "Pichu",
+      "rarity": "Uncommon",
+      "dexId": 172,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop9/11/high.png",
+      "externalIds": {
+        "tcgdex": "pop9-11"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "pop9-12-en",
+      "localId": "12",
+      "setId": "pop9",
+      "language": "en",
+      "name": "Buneary",
+      "rarity": "Common",
+      "dexId": 427,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop9/12/high.png",
+      "externalIds": {
+        "tcgdex": "pop9-12"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "pop9-13-en",
+      "localId": "13",
+      "setId": "pop9",
+      "language": "en",
+      "name": "Chimchar",
+      "rarity": "Common",
+      "dexId": 390,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop9/13/high.png",
+      "externalIds": {
+        "tcgdex": "pop9-13"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "pop9-14-en",
+      "localId": "14",
+      "setId": "pop9",
+      "language": "en",
+      "name": "Gible",
+      "rarity": "Common",
+      "dexId": 443,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop9/14/high.png",
+      "externalIds": {
+        "tcgdex": "pop9-14"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Hiroki Fuchino"
+      }
+    },
+    {
+      "id": "pop9-15-en",
+      "localId": "15",
+      "setId": "pop9",
+      "language": "en",
+      "name": "Pikachu",
+      "rarity": "Common",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop9/15/high.png",
+      "externalIds": {
+        "tcgdex": "pop9-15"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "pop9-16-en",
+      "localId": "16",
+      "setId": "pop9",
+      "language": "en",
+      "name": "Piplup",
+      "rarity": "Common",
+      "dexId": 393,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop9/16/high.png",
+      "externalIds": {
+        "tcgdex": "pop9-16"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "pop9-17-en",
+      "localId": "17",
+      "setId": "pop9",
+      "language": "en",
+      "name": "Turtwig",
+      "rarity": "Common",
+      "dexId": 387,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop9/17/high.png",
+      "externalIds": {
+        "tcgdex": "pop9-17"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    }
+  ]
+}

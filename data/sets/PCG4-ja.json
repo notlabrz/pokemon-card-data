@@ -1,0 +1,2828 @@
+{
+  "set": {
+    "id": "PCG4",
+    "language": "ja",
+    "name": "金の空、銀の海",
+    "code": "PCG",
+    "releaseDate": "2005-04-08",
+    "totalCards": 106,
+    "logoUrl": null,
+    "symbolUrl": null,
+    "cardIds": [
+      "PCG4-001-ja",
+      "PCG4-002-ja",
+      "PCG4-003-ja",
+      "PCG4-004-ja",
+      "PCG4-005-ja",
+      "PCG4-006-ja",
+      "PCG4-007-ja",
+      "PCG4-008-ja",
+      "PCG4-009-ja",
+      "PCG4-010-ja",
+      "PCG4-011-ja",
+      "PCG4-012-ja",
+      "PCG4-013-ja",
+      "PCG4-014-ja",
+      "PCG4-015-ja",
+      "PCG4-016-ja",
+      "PCG4-017-ja",
+      "PCG4-018-ja",
+      "PCG4-019-ja",
+      "PCG4-020-ja",
+      "PCG4-021-ja",
+      "PCG4-022-ja",
+      "PCG4-023-ja",
+      "PCG4-024-ja",
+      "PCG4-025-ja",
+      "PCG4-026-ja",
+      "PCG4-027-ja",
+      "PCG4-028-ja",
+      "PCG4-029-ja",
+      "PCG4-030-ja",
+      "PCG4-031-ja",
+      "PCG4-032-ja",
+      "PCG4-033-ja",
+      "PCG4-034-ja",
+      "PCG4-035-ja",
+      "PCG4-036-ja",
+      "PCG4-037-ja",
+      "PCG4-038-ja",
+      "PCG4-039-ja",
+      "PCG4-040-ja",
+      "PCG4-041-ja",
+      "PCG4-042-ja",
+      "PCG4-043-ja",
+      "PCG4-044-ja",
+      "PCG4-045-ja",
+      "PCG4-046-ja",
+      "PCG4-047-ja",
+      "PCG4-048-ja",
+      "PCG4-049-ja",
+      "PCG4-050-ja",
+      "PCG4-051-ja",
+      "PCG4-052-ja",
+      "PCG4-053-ja",
+      "PCG4-054-ja",
+      "PCG4-055-ja",
+      "PCG4-056-ja",
+      "PCG4-057-ja",
+      "PCG4-058-ja",
+      "PCG4-059-ja",
+      "PCG4-060-ja",
+      "PCG4-061-ja",
+      "PCG4-062-ja",
+      "PCG4-063-ja",
+      "PCG4-064-ja",
+      "PCG4-065-ja",
+      "PCG4-066-ja",
+      "PCG4-067-ja",
+      "PCG4-068-ja",
+      "PCG4-069-ja",
+      "PCG4-070-ja",
+      "PCG4-071-ja",
+      "PCG4-072-ja",
+      "PCG4-073-ja",
+      "PCG4-074-ja",
+      "PCG4-075-ja",
+      "PCG4-076-ja",
+      "PCG4-077-ja",
+      "PCG4-078-ja",
+      "PCG4-079-ja",
+      "PCG4-080-ja",
+      "PCG4-081-ja",
+      "PCG4-082-ja",
+      "PCG4-083-ja",
+      "PCG4-084-ja",
+      "PCG4-085-ja",
+      "PCG4-086-ja",
+      "PCG4-087-ja",
+      "PCG4-088-ja",
+      "PCG4-089-ja",
+      "PCG4-090-ja",
+      "PCG4-091-ja",
+      "PCG4-092-ja",
+      "PCG4-093-ja",
+      "PCG4-094-ja",
+      "PCG4-095-ja",
+      "PCG4-096-ja",
+      "PCG4-097-ja",
+      "PCG4-098-ja",
+      "PCG4-099-ja",
+      "PCG4-100-ja",
+      "PCG4-101-ja",
+      "PCG4-102-ja",
+      "PCG4-103-ja",
+      "PCG4-104-ja",
+      "PCG4-105-ja",
+      "PCG4-106-ja"
+    ]
+  },
+  "cards": [
+    {
+      "id": "PCG4-001-ja",
+      "localId": "001",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "奇妙な",
+      "rarity": "Common",
+      "dexId": 43,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-001"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-002-ja",
+      "localId": "002",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "暗闇",
+      "rarity": "Common",
+      "dexId": 44,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-002"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-003-ja",
+      "localId": "003",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "スキスター",
+      "rarity": "Rare",
+      "dexId": 123,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-003"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-004-ja",
+      "localId": "004",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "ミーガニウム",
+      "rarity": "Holo Rare",
+      "dexId": 154,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-004"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-005-ja",
+      "localId": "005",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "スパラク",
+      "rarity": "Common",
+      "dexId": 167,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-005"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-006-ja",
+      "localId": "006",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "アリアドス",
+      "rarity": "Holo Rare",
+      "dexId": 168,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-006"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-007-ja",
+      "localId": "007",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "Bellossom",
+      "rarity": "Holo Rare",
+      "dexId": 182,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-007"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-008-ja",
+      "localId": "008",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "サンカーン",
+      "rarity": "Common",
+      "dexId": 191,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-008"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-009-ja",
+      "localId": "009",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "サンフロラ",
+      "rarity": "Holo Rare",
+      "dexId": 192,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-009"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-010-ja",
+      "localId": "010",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "ヤンマ",
+      "rarity": "Uncommon",
+      "dexId": 193,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-010"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-011-ja",
+      "localId": "011",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "Pineco",
+      "rarity": "Common",
+      "dexId": 204,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-011"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-012-ja",
+      "localId": "012",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "シャックル",
+      "rarity": "Rare",
+      "dexId": 213,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-012"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-013-ja",
+      "localId": "013",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "フレアロン",
+      "rarity": "Holo Rare",
+      "dexId": 136,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-013"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-014-ja",
+      "localId": "014",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "染色",
+      "rarity": "Holo Rare",
+      "dexId": 157,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-014"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-015-ja",
+      "localId": "015",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "slugma",
+      "rarity": "Common",
+      "dexId": 218,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-015"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-016-ja",
+      "localId": "016",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "マグカルゴ",
+      "rarity": "Rare",
+      "dexId": 219,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-016"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-017-ja",
+      "localId": "017",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "猟犬",
+      "rarity": "Common",
+      "dexId": 228,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-017"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-018-ja",
+      "localId": "018",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "猟犬",
+      "rarity": "Holo Rare",
+      "dexId": 229,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-018"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-019-ja",
+      "localId": "019",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "Entei Star",
+      "rarity": "Shiny rare",
+      "dexId": 244,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-019"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-020-ja",
+      "localId": "020",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "ho-oh ex",
+      "rarity": "Holo Rare",
+      "dexId": 250,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-020"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-021-ja",
+      "localId": "021",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "poliwag",
+      "rarity": "Common",
+      "dexId": 60,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-021"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-022-ja",
+      "localId": "022",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "PoliWhirl",
+      "rarity": "Common",
+      "dexId": 61,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-022"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-023-ja",
+      "localId": "023",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "スローブロ",
+      "rarity": "Holo Rare",
+      "dexId": 80,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-023"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-024-ja",
+      "localId": "024",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "ジンクス",
+      "rarity": "Rare",
+      "dexId": 124,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-024"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-025-ja",
+      "localId": "025",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "Vaporeon",
+      "rarity": "Holo Rare",
+      "dexId": 134,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-025"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-026-ja",
+      "localId": "026",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "feraligatr",
+      "rarity": "Holo Rare",
+      "dexId": 160,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-026"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-027-ja",
+      "localId": "027",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "Politoed Ex",
+      "rarity": "Holo Rare",
+      "dexId": 186,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-027"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-028-ja",
+      "localId": "028",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "コルサラ",
+      "rarity": "Rare",
+      "dexId": 222,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-028"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-029-ja",
+      "localId": "029",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "REMORAID",
+      "rarity": "Common",
+      "dexId": 223,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-029"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-030-ja",
+      "localId": "030",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "オクリリー",
+      "rarity": "Holo Rare",
+      "dexId": 224,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-030"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-031-ja",
+      "localId": "031",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "スムーチュム",
+      "rarity": "Rare",
+      "dexId": 238,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-031"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-032-ja",
+      "localId": "032",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "Suicune Star",
+      "rarity": "Shiny rare",
+      "dexId": 245,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-032"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-033-ja",
+      "localId": "033",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "Electabuzz",
+      "rarity": "Rare",
+      "dexId": 125,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-033"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-034-ja",
+      "localId": "034",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "ジョルテオン",
+      "rarity": "Holo Rare",
+      "dexId": 135,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-034"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-035-ja",
+      "localId": "035",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "Mareep",
+      "rarity": "Common",
+      "dexId": 179,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-035"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-036-ja",
+      "localId": "036",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "フラフィー",
+      "rarity": "Common",
+      "dexId": 180,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-036"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-037-ja",
+      "localId": "037",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "アンファロス",
+      "rarity": "Holo Rare",
+      "dexId": 181,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-037"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-038-ja",
+      "localId": "038",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "Elekid",
+      "rarity": "Rare",
+      "dexId": 239,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-038"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-039-ja",
+      "localId": "039",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "ライコウスター",
+      "rarity": "Shiny rare",
+      "dexId": 243,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-039"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-040-ja",
+      "localId": "040",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "slowpoke",
+      "rarity": "Common",
+      "dexId": 79,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-040"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-041-ja",
+      "localId": "041",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "Espeon Ex",
+      "rarity": "Holo Rare",
+      "dexId": 196,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-041"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-042-ja",
+      "localId": "042",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "スローキング",
+      "rarity": "Holo Rare",
+      "dexId": 199,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-042"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-043-ja",
+      "localId": "043",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Uncommon",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-043"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-044-ja",
+      "localId": "044",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Common",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-044"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-045-ja",
+      "localId": "045",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Uncommon",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-045"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-046-ja",
+      "localId": "046",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Uncommon",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-046"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-047-ja",
+      "localId": "047",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Uncommon",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-047"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-048-ja",
+      "localId": "048",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Common",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-048"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-049-ja",
+      "localId": "049",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Uncommon",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-049"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-050-ja",
+      "localId": "050",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Uncommon",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-050"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-051-ja",
+      "localId": "051",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Uncommon",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-051"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-052-ja",
+      "localId": "052",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Uncommon",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-052"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-053-ja",
+      "localId": "053",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Common",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-053"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-054-ja",
+      "localId": "054",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Uncommon",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-054"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-055-ja",
+      "localId": "055",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Uncommon",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-055"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-056-ja",
+      "localId": "056",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Common",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-056"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-057-ja",
+      "localId": "057",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Common",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-057"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-058-ja",
+      "localId": "058",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Common",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-058"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-059-ja",
+      "localId": "059",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Uncommon",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-059"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-060-ja",
+      "localId": "060",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Uncommon",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-060"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-061-ja",
+      "localId": "061",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Common",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-061"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-062-ja",
+      "localId": "062",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Uncommon",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-062"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-063-ja",
+      "localId": "063",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Uncommon",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-063"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-064-ja",
+      "localId": "064",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Common",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-064"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-065-ja",
+      "localId": "065",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Common",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-065"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-066-ja",
+      "localId": "066",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Uncommon",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-066"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-067-ja",
+      "localId": "067",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "未知",
+      "rarity": "Uncommon",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-067"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-068-ja",
+      "localId": "068",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "Poliwrath",
+      "rarity": "Holo Rare",
+      "dexId": 62,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-068"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-069-ja",
+      "localId": "069",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "onix",
+      "rarity": "Common",
+      "dexId": 95,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-069"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-070-ja",
+      "localId": "070",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "Hitmonlee",
+      "rarity": "Rare",
+      "dexId": 106,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-070"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-071-ja",
+      "localId": "071",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "ヒットモンチャン",
+      "rarity": "Rare",
+      "dexId": 107,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-071"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-072-ja",
+      "localId": "072",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "sudowoodo",
+      "rarity": "Rare",
+      "dexId": 185,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-072"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-073-ja",
+      "localId": "073",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "グリガー",
+      "rarity": "Uncommon",
+      "dexId": 207,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-073"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-074-ja",
+      "localId": "074",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "タイログ",
+      "rarity": "Rare",
+      "dexId": 236,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-074"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-075-ja",
+      "localId": "075",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "ヒットモントップ",
+      "rarity": "Rare",
+      "dexId": 237,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-075"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-076-ja",
+      "localId": "076",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "幼虫",
+      "rarity": "Common",
+      "dexId": 246,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-076"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-077-ja",
+      "localId": "077",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "Pupitar",
+      "rarity": "Common",
+      "dexId": 247,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-077"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-078-ja",
+      "localId": "078",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "チャンジー",
+      "rarity": "Rare",
+      "dexId": 113,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-078"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-079-ja",
+      "localId": "079",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "Eevee",
+      "rarity": "Common",
+      "dexId": 133,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-079"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-080-ja",
+      "localId": "080",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "ポリゴン",
+      "rarity": "Common",
+      "dexId": 137,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-080"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-081-ja",
+      "localId": "081",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "クレファ",
+      "rarity": "Rare",
+      "dexId": 173,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-081"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-082-ja",
+      "localId": "082",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "aipom",
+      "rarity": "Uncommon",
+      "dexId": 190,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-082"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-083-ja",
+      "localId": "083",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "Teddiursa",
+      "rarity": "Common",
+      "dexId": 216,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-083"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-084-ja",
+      "localId": "084",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "ウルサリング",
+      "rarity": "Holo Rare",
+      "dexId": 217,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-084"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-085-ja",
+      "localId": "085",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "Porygon2",
+      "rarity": "Holo Rare",
+      "dexId": 233,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-085"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-086-ja",
+      "localId": "086",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "スタントラー",
+      "rarity": "Rare",
+      "dexId": 234,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-086"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-087-ja",
+      "localId": "087",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "Smeargle",
+      "rarity": "Rare",
+      "dexId": 235,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-087"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-088-ja",
+      "localId": "088",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "ミルタンク",
+      "rarity": "Uncommon",
+      "dexId": 241,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-088"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-089-ja",
+      "localId": "089",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "Blissey Ex",
+      "rarity": "Holo Rare",
+      "dexId": 242,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-089"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-090-ja",
+      "localId": "090",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "Lugia Ex",
+      "rarity": "Holo Rare",
+      "dexId": 249,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-090"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-091-ja",
+      "localId": "091",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "Umbreon ex",
+      "rarity": "Holo Rare",
+      "dexId": 197,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-091"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Darkness"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-092-ja",
+      "localId": "092",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "マークロウ",
+      "rarity": "Rare",
+      "dexId": 198,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-092"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Darkness"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-093-ja",
+      "localId": "093",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "ティラニターエクス",
+      "rarity": "Holo Rare",
+      "dexId": 248,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-093"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Darkness"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-094-ja",
+      "localId": "094",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "forretress",
+      "rarity": "Holo Rare",
+      "dexId": 205,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-094"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Metal"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-095-ja",
+      "localId": "095",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "Steelix Ex",
+      "rarity": "Holo Rare",
+      "dexId": 208,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-095"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Metal"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-096-ja",
+      "localId": "096",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "Scizor Ex",
+      "rarity": "Holo Rare",
+      "dexId": 212,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-096"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Metal"
+        ]
+      }
+    },
+    {
+      "id": "PCG4-097-ja",
+      "localId": "097",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "エルム教授のトレーニング方法",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-097"
+      },
+      "meta": {}
+    },
+    {
+      "id": "PCG4-098-ja",
+      "localId": "098",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "メアリーの要求",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-098"
+      },
+      "meta": {}
+    },
+    {
+      "id": "PCG4-099-ja",
+      "localId": "099",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "堅実な怒り",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-099"
+      },
+      "meta": {}
+    },
+    {
+      "id": "PCG4-100-ja",
+      "localId": "100",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "シトラスベリー",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-100"
+      },
+      "meta": {}
+    },
+    {
+      "id": "PCG4-101-ja",
+      "localId": "101",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "エネルギー根",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-101"
+      },
+      "meta": {}
+    },
+    {
+      "id": "PCG4-102-ja",
+      "localId": "102",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "呪いパウダー",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-102"
+      },
+      "meta": {}
+    },
+    {
+      "id": "PCG4-103-ja",
+      "localId": "103",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "ふわふわベリー",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-103"
+      },
+      "meta": {}
+    },
+    {
+      "id": "PCG4-104-ja",
+      "localId": "104",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "保護オーブ",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-104"
+      },
+      "meta": {}
+    },
+    {
+      "id": "PCG4-105-ja",
+      "localId": "105",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "サイクロンエネルギー",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-105"
+      },
+      "meta": {}
+    },
+    {
+      "id": "PCG4-106-ja",
+      "localId": "106",
+      "setId": "PCG4",
+      "language": "ja",
+      "name": "ワープエネルギー",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "PCG4-106"
+      },
+      "meta": {}
+    }
+  ]
+}

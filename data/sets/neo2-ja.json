@@ -1,0 +1,1530 @@
+{
+  "set": {
+    "id": "neo2",
+    "language": "ja",
+    "name": "遺跡をこえて...",
+    "code": "neo",
+    "releaseDate": "2000-07-07",
+    "totalCards": 57,
+    "logoUrl": null,
+    "symbolUrl": "https://assets.tcgdex.net/univ/neo/neo2/symbol.png",
+    "cardIds": [
+      "neo2-001-ja",
+      "neo2-002-ja",
+      "neo2-003-ja",
+      "neo2-004-ja",
+      "neo2-005-ja",
+      "neo2-006-ja",
+      "neo2-007-ja",
+      "neo2-008-ja",
+      "neo2-009-ja",
+      "neo2-010-ja",
+      "neo2-011-ja",
+      "neo2-012-ja",
+      "neo2-013-ja",
+      "neo2-014-ja",
+      "neo2-015-ja",
+      "neo2-016-ja",
+      "neo2-017-ja",
+      "neo2-018-ja",
+      "neo2-019-ja",
+      "neo2-020-ja",
+      "neo2-021-ja",
+      "neo2-022-ja",
+      "neo2-023-ja",
+      "neo2-024-ja",
+      "neo2-025-ja",
+      "neo2-026-ja",
+      "neo2-027-ja",
+      "neo2-028-ja",
+      "neo2-029-ja",
+      "neo2-030-ja",
+      "neo2-031-ja",
+      "neo2-032-ja",
+      "neo2-033-ja",
+      "neo2-034-ja",
+      "neo2-035-ja",
+      "neo2-036-ja",
+      "neo2-037-ja",
+      "neo2-038-ja",
+      "neo2-039-ja",
+      "neo2-040-ja",
+      "neo2-041-ja",
+      "neo2-042-ja",
+      "neo2-043-ja",
+      "neo2-044-ja",
+      "neo2-045-ja",
+      "neo2-046-ja",
+      "neo2-047-ja",
+      "neo2-048-ja",
+      "neo2-049-ja",
+      "neo2-050-ja",
+      "neo2-051-ja",
+      "neo2-052-ja",
+      "neo2-053-ja",
+      "neo2-054-ja",
+      "neo2-055-ja",
+      "neo2-056-ja",
+      "neo2-057-ja"
+    ]
+  },
+  "cards": [
+    {
+      "id": "neo2-001-ja",
+      "localId": "001",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "キャタピー",
+      "rarity": "Common",
+      "dexId": 10,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-001"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "neo2-002-ja",
+      "localId": "002",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "雑草",
+      "rarity": "Common",
+      "dexId": 13,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-002"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "neo2-003-ja",
+      "localId": "003",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "スパラク",
+      "rarity": "Common",
+      "dexId": 167,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-003"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "neo2-004-ja",
+      "localId": "004",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "ホッピップ",
+      "rarity": "Common",
+      "dexId": 187,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-004"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "neo2-005-ja",
+      "localId": "005",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "Pineco",
+      "rarity": "Common",
+      "dexId": 204,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-005"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "neo2-006-ja",
+      "localId": "006",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "メタポッド",
+      "rarity": "Uncommon",
+      "dexId": 11,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-006"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "neo2-007-ja",
+      "localId": "007",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "カクナ",
+      "rarity": "Uncommon",
+      "dexId": 14,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-007"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "neo2-008-ja",
+      "localId": "008",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "スキスター",
+      "rarity": "Uncommon",
+      "dexId": 123,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-008"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "neo2-009-ja",
+      "localId": "009",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "蝶",
+      "rarity": "Holo Rare",
+      "dexId": 12,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-009"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "neo2-010-ja",
+      "localId": "010",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "beedrill",
+      "rarity": "Holo Rare",
+      "dexId": 15,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-010"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "neo2-011-ja",
+      "localId": "011",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "ヤンマ",
+      "rarity": "Holo Rare",
+      "dexId": 193,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-011"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "neo2-012-ja",
+      "localId": "012",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "ハウンドア（HR）",
+      "rarity": "Holo Rare",
+      "dexId": 228,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-012"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "neo2-013-ja",
+      "localId": "013",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "poliwag",
+      "rarity": "Common",
+      "dexId": 60,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-013"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "neo2-014-ja",
+      "localId": "014",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "カブト",
+      "rarity": "Common",
+      "dexId": 140,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-014"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "neo2-015-ja",
+      "localId": "015",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "ウーパー",
+      "rarity": "Common",
+      "dexId": 194,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-015"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "neo2-016-ja",
+      "localId": "016",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "PoliWhirl",
+      "rarity": "Uncommon",
+      "dexId": 61,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-016"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "neo2-017-ja",
+      "localId": "017",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "コルサラ",
+      "rarity": "Uncommon",
+      "dexId": 222,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-017"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "neo2-018-ja",
+      "localId": "018",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "カブトップス",
+      "rarity": "Holo Rare",
+      "dexId": 141,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-018"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "neo2-019-ja",
+      "localId": "019",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "政治",
+      "rarity": "Holo Rare",
+      "dexId": 186,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-019"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "neo2-020-ja",
+      "localId": "020",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "Mareep",
+      "rarity": "Common",
+      "dexId": 179,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-020"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "neo2-021-ja",
+      "localId": "021",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "ダークライチュ",
+      "rarity": "Secret Rare",
+      "dexId": 26,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-021"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "neo2-022-ja",
+      "localId": "022",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "natu",
+      "rarity": "Common",
+      "dexId": 177,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-022"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "neo2-023-ja",
+      "localId": "023",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "未作外",
+      "rarity": "Common",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-023"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "neo2-024-ja",
+      "localId": "024",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "xatu",
+      "rarity": "Uncommon",
+      "dexId": 178,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-024"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "neo2-025-ja",
+      "localId": "025",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "d",
+      "rarity": "Uncommon",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-025"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "neo2-026-ja",
+      "localId": "026",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "f",
+      "rarity": "Uncommon",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-026"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "neo2-027-ja",
+      "localId": "027",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "未定のm",
+      "rarity": "Uncommon",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-027"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "neo2-028-ja",
+      "localId": "028",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "Unown u",
+      "rarity": "Uncommon",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-028"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "neo2-029-ja",
+      "localId": "029",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "エスペオン",
+      "rarity": "Holo Rare",
+      "dexId": 196,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-029"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "neo2-030-ja",
+      "localId": "030",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "a",
+      "rarity": "Holo Rare",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-030"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "neo2-031-ja",
+      "localId": "031",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "ウォブバフェット",
+      "rarity": "Holo Rare",
+      "dexId": 202,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-031"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "neo2-032-ja",
+      "localId": "032",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "オマニテ",
+      "rarity": "Common",
+      "dexId": 138,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-032"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "neo2-033-ja",
+      "localId": "033",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "タイログ",
+      "rarity": "Common",
+      "dexId": 236,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-033"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "neo2-034-ja",
+      "localId": "034",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "幼虫",
+      "rarity": "Common",
+      "dexId": 246,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-034"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "neo2-035-ja",
+      "localId": "035",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "Omastar",
+      "rarity": "Uncommon",
+      "dexId": 139,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-035"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "neo2-036-ja",
+      "localId": "036",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "Pupitar",
+      "rarity": "Uncommon",
+      "dexId": 247,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-036"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "neo2-037-ja",
+      "localId": "037",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "Poliwrath",
+      "rarity": "Holo Rare",
+      "dexId": 62,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-037"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "neo2-038-ja",
+      "localId": "038",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "ヒットモントップ",
+      "rarity": "Holo Rare",
+      "dexId": 237,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-038"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "neo2-039-ja",
+      "localId": "039",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "houndour（u）",
+      "rarity": "Uncommon",
+      "dexId": 228,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-039"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Darkness"
+        ]
+      }
+    },
+    {
+      "id": "neo2-040-ja",
+      "localId": "040",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "Umbreon",
+      "rarity": "Holo Rare",
+      "dexId": 197,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-040"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Darkness"
+        ]
+      }
+    },
+    {
+      "id": "neo2-041-ja",
+      "localId": "041",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "猟犬",
+      "rarity": "Holo Rare",
+      "dexId": 229,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-041"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Darkness"
+        ]
+      }
+    },
+    {
+      "id": "neo2-042-ja",
+      "localId": "042",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "タイラニター",
+      "rarity": "Holo Rare",
+      "dexId": 248,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-042"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Darkness"
+        ]
+      }
+    },
+    {
+      "id": "neo2-043-ja",
+      "localId": "043",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "マグナイト",
+      "rarity": "Holo Rare",
+      "dexId": 81,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-043"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Metal"
+        ]
+      }
+    },
+    {
+      "id": "neo2-044-ja",
+      "localId": "044",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "forretress",
+      "rarity": "Holo Rare",
+      "dexId": 205,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-044"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Metal"
+        ]
+      }
+    },
+    {
+      "id": "neo2-045-ja",
+      "localId": "045",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "Scizor",
+      "rarity": "Holo Rare",
+      "dexId": 212,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-045"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Metal"
+        ]
+      }
+    },
+    {
+      "id": "neo2-046-ja",
+      "localId": "046",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "セントレット",
+      "rarity": "Common",
+      "dexId": 161,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-046"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "neo2-047-ja",
+      "localId": "047",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "ダンズパース",
+      "rarity": "Common",
+      "dexId": 206,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-047"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "neo2-048-ja",
+      "localId": "048",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "Teddiursa",
+      "rarity": "Common",
+      "dexId": 216,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-048"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "neo2-049-ja",
+      "localId": "049",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "Eevee",
+      "rarity": "Uncommon",
+      "dexId": 133,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-049"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "neo2-050-ja",
+      "localId": "050",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "Igglybuff",
+      "rarity": "Uncommon",
+      "dexId": 174,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-050"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "neo2-051-ja",
+      "localId": "051",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "ウルサリング",
+      "rarity": "Holo Rare",
+      "dexId": 217,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-051"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "neo2-052-ja",
+      "localId": "052",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "Smeargle",
+      "rarity": "Holo Rare",
+      "dexId": 235,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-052"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "neo2-053-ja",
+      "localId": "053",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "エネルギーアーク",
+      "rarity": "Common",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-053"
+      },
+      "meta": {}
+    },
+    {
+      "id": "neo2-054-ja",
+      "localId": "054",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "壁を台無しにする[カブト]",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-054"
+      },
+      "meta": {}
+    },
+    {
+      "id": "neo2-055-ja",
+      "localId": "055",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "化石卵",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-055"
+      },
+      "meta": {}
+    },
+    {
+      "id": "neo2-056-ja",
+      "localId": "056",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "ハイパーデボルブスプレー",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-056"
+      },
+      "meta": {}
+    },
+    {
+      "id": "neo2-057-ja",
+      "localId": "057",
+      "setId": "neo2",
+      "language": "ja",
+      "name": "壁を台無しにする[aerodactyl]",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "neo2-057"
+      },
+      "meta": {}
+    }
+  ]
+}

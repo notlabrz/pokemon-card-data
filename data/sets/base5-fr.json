@@ -1,0 +1,2695 @@
+{
+  "set": {
+    "id": "base5",
+    "language": "fr",
+    "name": "Team Rocket",
+    "code": "base",
+    "releaseDate": "2000-04-24",
+    "totalCards": 83,
+    "logoUrl": "https://assets.tcgdex.net/fr/base/base5/logo.png",
+    "symbolUrl": "https://assets.tcgdex.net/univ/base/base5/symbol.png",
+    "cardIds": [
+      "base5-1-fr",
+      "base5-2-fr",
+      "base5-3-fr",
+      "base5-4-fr",
+      "base5-5-fr",
+      "base5-6-fr",
+      "base5-7-fr",
+      "base5-8-fr",
+      "base5-9-fr",
+      "base5-10-fr",
+      "base5-11-fr",
+      "base5-12-fr",
+      "base5-13-fr",
+      "base5-14-fr",
+      "base5-15-fr",
+      "base5-16-fr",
+      "base5-17-fr",
+      "base5-18-fr",
+      "base5-19-fr",
+      "base5-20-fr",
+      "base5-21-fr",
+      "base5-22-fr",
+      "base5-23-fr",
+      "base5-24-fr",
+      "base5-25-fr",
+      "base5-26-fr",
+      "base5-27-fr",
+      "base5-28-fr",
+      "base5-29-fr",
+      "base5-30-fr",
+      "base5-31-fr",
+      "base5-32-fr",
+      "base5-33-fr",
+      "base5-34-fr",
+      "base5-35-fr",
+      "base5-36-fr",
+      "base5-37-fr",
+      "base5-38-fr",
+      "base5-39-fr",
+      "base5-40-fr",
+      "base5-41-fr",
+      "base5-42-fr",
+      "base5-43-fr",
+      "base5-44-fr",
+      "base5-45-fr",
+      "base5-46-fr",
+      "base5-47-fr",
+      "base5-48-fr",
+      "base5-49-fr",
+      "base5-50-fr",
+      "base5-51-fr",
+      "base5-52-fr",
+      "base5-53-fr",
+      "base5-54-fr",
+      "base5-55-fr",
+      "base5-56-fr",
+      "base5-57-fr",
+      "base5-58-fr",
+      "base5-59-fr",
+      "base5-60-fr",
+      "base5-61-fr",
+      "base5-62-fr",
+      "base5-63-fr",
+      "base5-64-fr",
+      "base5-65-fr",
+      "base5-66-fr",
+      "base5-67-fr",
+      "base5-68-fr",
+      "base5-69-fr",
+      "base5-70-fr",
+      "base5-71-fr",
+      "base5-72-fr",
+      "base5-73-fr",
+      "base5-74-fr",
+      "base5-75-fr",
+      "base5-76-fr",
+      "base5-77-fr",
+      "base5-78-fr",
+      "base5-79-fr",
+      "base5-80-fr",
+      "base5-81-fr",
+      "base5-82-fr",
+      "base5-83-fr"
+    ]
+  },
+  "cards": [
+    {
+      "id": "base5-1-fr",
+      "localId": "1",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Alakazam obscur",
+      "rarity": "Rare",
+      "dexId": 65,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/1/high.png",
+      "externalIds": {
+        "tcgdex": "base5-1"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base5-2-fr",
+      "localId": "2",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Arbok obscur",
+      "rarity": "Rare",
+      "dexId": 24,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/2/high.png",
+      "externalIds": {
+        "tcgdex": "base5-2"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base5-3-fr",
+      "localId": "3",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Tortank obscur",
+      "rarity": "Rare",
+      "dexId": 9,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/3/high.png",
+      "externalIds": {
+        "tcgdex": "base5-3"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base5-4-fr",
+      "localId": "4",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Dracaufeu obscur",
+      "rarity": "Rare",
+      "dexId": 6,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/4/high.png",
+      "externalIds": {
+        "tcgdex": "base5-4"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base5-5-fr",
+      "localId": "5",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Dracolosse obscur",
+      "rarity": "Rare",
+      "dexId": 149,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/5/high.png",
+      "externalIds": {
+        "tcgdex": "base5-5"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base5-6-fr",
+      "localId": "6",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Triopikeur obscur",
+      "rarity": "Rare",
+      "dexId": 51,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/6/high.png",
+      "externalIds": {
+        "tcgdex": "base5-6"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base5-7-fr",
+      "localId": "7",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Nosferalto obscur",
+      "rarity": "Rare",
+      "dexId": 42,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/7/high.png",
+      "externalIds": {
+        "tcgdex": "base5-7"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base5-8-fr",
+      "localId": "8",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Léviator obscur",
+      "rarity": "Rare",
+      "dexId": 130,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/8/high.png",
+      "externalIds": {
+        "tcgdex": "base5-8"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base5-9-fr",
+      "localId": "9",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Hypnomade obscur",
+      "rarity": "Rare",
+      "dexId": 97,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/9/high.png",
+      "externalIds": {
+        "tcgdex": "base5-9"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base5-10-fr",
+      "localId": "10",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Mackogneur obscur",
+      "rarity": "Rare",
+      "dexId": 68,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/10/high.png",
+      "externalIds": {
+        "tcgdex": "base5-10"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base5-11-fr",
+      "localId": "11",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Magneton obscur",
+      "rarity": "Rare",
+      "dexId": 82,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/11/high.png",
+      "externalIds": {
+        "tcgdex": "base5-11"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Miki Tanaka"
+      }
+    },
+    {
+      "id": "base5-12-fr",
+      "localId": "12",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Flagadoss obscur",
+      "rarity": "Rare",
+      "dexId": 80,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/12/high.png",
+      "externalIds": {
+        "tcgdex": "base5-12"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base5-13-fr",
+      "localId": "13",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Rafflesia obscur",
+      "rarity": "Rare",
+      "dexId": 45,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/13/high.png",
+      "externalIds": {
+        "tcgdex": "base5-13"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base5-14-fr",
+      "localId": "14",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Smogogo obscur",
+      "rarity": "Rare",
+      "dexId": 110,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/14/high.png",
+      "externalIds": {
+        "tcgdex": "base5-14"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Shin-ichi Yoshida"
+      }
+    },
+    {
+      "id": "base5-15-fr",
+      "localId": "15",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Et voila les Team Rocket !",
+      "rarity": "Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/15/high.png",
+      "externalIds": {
+        "tcgdex": "base5-15"
+      },
+      "meta": {
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base5-16-fr",
+      "localId": "16",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Attaque sournoise des Rocket",
+      "rarity": "Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/16/high.png",
+      "externalIds": {
+        "tcgdex": "base5-16"
+      },
+      "meta": {
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base5-17-fr",
+      "localId": "17",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Énergie multicolore",
+      "rarity": "Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/17/high.png",
+      "externalIds": {
+        "tcgdex": "base5-17"
+      },
+      "meta": {
+        "illustrator": "Takumi Akabane"
+      }
+    },
+    {
+      "id": "base5-18-fr",
+      "localId": "18",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Alakazam obscur",
+      "rarity": "Rare",
+      "dexId": 65,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/18/high.png",
+      "externalIds": {
+        "tcgdex": "base5-18"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base5-19-fr",
+      "localId": "19",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Arbok obscur",
+      "rarity": "Rare",
+      "dexId": 24,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/19/high.png",
+      "externalIds": {
+        "tcgdex": "base5-19"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base5-20-fr",
+      "localId": "20",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Tortank obscur",
+      "rarity": "Rare",
+      "dexId": 9,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/20/high.png",
+      "externalIds": {
+        "tcgdex": "base5-20"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base5-21-fr",
+      "localId": "21",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Dracaufeu obscur",
+      "rarity": "Rare",
+      "dexId": 6,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/21/high.png",
+      "externalIds": {
+        "tcgdex": "base5-21"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base5-22-fr",
+      "localId": "22",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Dracolosse obscur",
+      "rarity": "Rare",
+      "dexId": 149,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/22/high.png",
+      "externalIds": {
+        "tcgdex": "base5-22"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base5-23-fr",
+      "localId": "23",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Triopikeur obscur",
+      "rarity": "Rare",
+      "dexId": 51,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/23/high.png",
+      "externalIds": {
+        "tcgdex": "base5-23"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base5-24-fr",
+      "localId": "24",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Nosferalto obscur",
+      "rarity": "Rare",
+      "dexId": 42,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/24/high.png",
+      "externalIds": {
+        "tcgdex": "base5-24"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base5-25-fr",
+      "localId": "25",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Léviator obscur",
+      "rarity": "Rare",
+      "dexId": 130,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/25/high.png",
+      "externalIds": {
+        "tcgdex": "base5-25"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base5-26-fr",
+      "localId": "26",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Hypnomade obscur",
+      "rarity": "Rare",
+      "dexId": 97,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/26/high.png",
+      "externalIds": {
+        "tcgdex": "base5-26"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base5-27-fr",
+      "localId": "27",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Mackogneur obscur",
+      "rarity": "Rare",
+      "dexId": 68,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/27/high.png",
+      "externalIds": {
+        "tcgdex": "base5-27"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base5-28-fr",
+      "localId": "28",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Magneton obscur",
+      "rarity": "Rare",
+      "dexId": 82,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/28/high.png",
+      "externalIds": {
+        "tcgdex": "base5-28"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Miki Tanaka"
+      }
+    },
+    {
+      "id": "base5-29-fr",
+      "localId": "29",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Flagadoss obscur",
+      "rarity": "Rare",
+      "dexId": 80,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/29/high.png",
+      "externalIds": {
+        "tcgdex": "base5-29"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base5-30-fr",
+      "localId": "30",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Rafflesia obscur",
+      "rarity": "Rare",
+      "dexId": 45,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/30/high.png",
+      "externalIds": {
+        "tcgdex": "base5-30"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base5-31-fr",
+      "localId": "31",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Smogogo obscur",
+      "rarity": "Rare",
+      "dexId": 110,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/31/high.png",
+      "externalIds": {
+        "tcgdex": "base5-31"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Shin-ichi Yoshida"
+      }
+    },
+    {
+      "id": "base5-32-fr",
+      "localId": "32",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Reptincel Obscur",
+      "rarity": "Peu Commune",
+      "dexId": 5,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/32/high.png",
+      "externalIds": {
+        "tcgdex": "base5-32"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base5-33-fr",
+      "localId": "33",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Draco obscur",
+      "rarity": "Peu Commune",
+      "dexId": 148,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/33/high.png",
+      "externalIds": {
+        "tcgdex": "base5-33"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base5-34-fr",
+      "localId": "34",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Electrode obscur",
+      "rarity": "Peu Commune",
+      "dexId": 101,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/34/high.png",
+      "externalIds": {
+        "tcgdex": "base5-34"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base5-35-fr",
+      "localId": "35",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Pyroli obscur",
+      "rarity": "Peu Commune",
+      "dexId": 136,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/35/high.png",
+      "externalIds": {
+        "tcgdex": "base5-35"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base5-36-fr",
+      "localId": "36",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Ortide obscur",
+      "rarity": "Peu Commune",
+      "dexId": 44,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/36/high.png",
+      "externalIds": {
+        "tcgdex": "base5-36"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base5-37-fr",
+      "localId": "37",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Akwakwak obscur",
+      "rarity": "Peu Commune",
+      "dexId": 55,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/37/high.png",
+      "externalIds": {
+        "tcgdex": "base5-37"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base5-38-fr",
+      "localId": "38",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Voltali obscur",
+      "rarity": "Peu Commune",
+      "dexId": 135,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/38/high.png",
+      "externalIds": {
+        "tcgdex": "base5-38"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base5-39-fr",
+      "localId": "39",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Kadabra obscur",
+      "rarity": "Peu Commune",
+      "dexId": 64,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/39/high.png",
+      "externalIds": {
+        "tcgdex": "base5-39"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base5-40-fr",
+      "localId": "40",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Machopeur obscur",
+      "rarity": "Peu Commune",
+      "dexId": 67,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/40/high.png",
+      "externalIds": {
+        "tcgdex": "base5-40"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base5-41-fr",
+      "localId": "41",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Grotadmorv obscur",
+      "rarity": "Peu Commune",
+      "dexId": 89,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/41/high.png",
+      "externalIds": {
+        "tcgdex": "base5-41"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base5-42-fr",
+      "localId": "42",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Persian obscur",
+      "rarity": "Peu Commune",
+      "dexId": 53,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/42/high.png",
+      "externalIds": {
+        "tcgdex": "base5-42"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Shin-ichi Yoshida"
+      }
+    },
+    {
+      "id": "base5-43-fr",
+      "localId": "43",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Colossinge obscur",
+      "rarity": "Peu Commune",
+      "dexId": 57,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/43/high.png",
+      "externalIds": {
+        "tcgdex": "base5-43"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base5-44-fr",
+      "localId": "44",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Galopa obscur",
+      "rarity": "Peu Commune",
+      "dexId": 78,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/44/high.png",
+      "externalIds": {
+        "tcgdex": "base5-44"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base5-45-fr",
+      "localId": "45",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Aquali obscur",
+      "rarity": "Peu Commune",
+      "dexId": 134,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/45/high.png",
+      "externalIds": {
+        "tcgdex": "base5-45"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base5-46-fr",
+      "localId": "46",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Carabaffe obscur",
+      "rarity": "Peu Commune",
+      "dexId": 8,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/46/high.png",
+      "externalIds": {
+        "tcgdex": "base5-46"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base5-47-fr",
+      "localId": "47",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Magicarpe",
+      "rarity": "Peu Commune",
+      "dexId": 129,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/47/high.png",
+      "externalIds": {
+        "tcgdex": "base5-47"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base5-48-fr",
+      "localId": "48",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Porygon",
+      "rarity": "Peu Commune",
+      "dexId": 137,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/48/high.png",
+      "externalIds": {
+        "tcgdex": "base5-48"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Keiji Kinebuchi"
+      }
+    },
+    {
+      "id": "base5-49-fr",
+      "localId": "49",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Abra",
+      "rarity": "Commune",
+      "dexId": 63,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/49/high.png",
+      "externalIds": {
+        "tcgdex": "base5-49"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "base5-50-fr",
+      "localId": "50",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Salamèche",
+      "rarity": "Commune",
+      "dexId": 4,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/50/high.png",
+      "externalIds": {
+        "tcgdex": "base5-50"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base5-51-fr",
+      "localId": "51",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Rattatac obscur",
+      "rarity": "Commune",
+      "dexId": 20,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/51/high.png",
+      "externalIds": {
+        "tcgdex": "base5-51"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Shin-ichi Yoshida"
+      }
+    },
+    {
+      "id": "base5-52-fr",
+      "localId": "52",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Taupiqueur",
+      "rarity": "Commune",
+      "dexId": 50,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/52/high.png",
+      "externalIds": {
+        "tcgdex": "base5-52"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "base5-53-fr",
+      "localId": "53",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Minidraco",
+      "rarity": "Commune",
+      "dexId": 147,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/53/high.png",
+      "externalIds": {
+        "tcgdex": "base5-53"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base5-54-fr",
+      "localId": "54",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Soporifik",
+      "rarity": "Commune",
+      "dexId": 96,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/54/high.png",
+      "externalIds": {
+        "tcgdex": "base5-54"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base5-55-fr",
+      "localId": "55",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Évoli",
+      "rarity": "Commune",
+      "dexId": 133,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/55/high.png",
+      "externalIds": {
+        "tcgdex": "base5-55"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "base5-56-fr",
+      "localId": "56",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Abo",
+      "rarity": "Commune",
+      "dexId": 23,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/56/high.png",
+      "externalIds": {
+        "tcgdex": "base5-56"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base5-57-fr",
+      "localId": "57",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Tadmorv",
+      "rarity": "Commune",
+      "dexId": 88,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/57/high.png",
+      "externalIds": {
+        "tcgdex": "base5-57"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base5-58-fr",
+      "localId": "58",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Smogo",
+      "rarity": "Commune",
+      "dexId": 109,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/58/high.png",
+      "externalIds": {
+        "tcgdex": "base5-58"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "base5-59-fr",
+      "localId": "59",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Machoc",
+      "rarity": "Commune",
+      "dexId": 66,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/59/high.png",
+      "externalIds": {
+        "tcgdex": "base5-59"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base5-60-fr",
+      "localId": "60",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Magneti",
+      "rarity": "Commune",
+      "dexId": 81,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/60/high.png",
+      "externalIds": {
+        "tcgdex": "base5-60"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Miki Tanaka"
+      }
+    },
+    {
+      "id": "base5-61-fr",
+      "localId": "61",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Férosinge",
+      "rarity": "Commune",
+      "dexId": 56,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/61/high.png",
+      "externalIds": {
+        "tcgdex": "base5-61"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "base5-62-fr",
+      "localId": "62",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Miaouss",
+      "rarity": "Commune",
+      "dexId": 52,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/62/high.png",
+      "externalIds": {
+        "tcgdex": "base5-62"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "base5-63-fr",
+      "localId": "63",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Mystherbe",
+      "rarity": "Commune",
+      "dexId": 43,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/63/high.png",
+      "externalIds": {
+        "tcgdex": "base5-63"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base5-64-fr",
+      "localId": "64",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Ponyta",
+      "rarity": "Commune",
+      "dexId": 77,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/64/high.png",
+      "externalIds": {
+        "tcgdex": "base5-64"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "base5-65-fr",
+      "localId": "65",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Psykokwak",
+      "rarity": "Commune",
+      "dexId": 54,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/65/high.png",
+      "externalIds": {
+        "tcgdex": "base5-65"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base5-66-fr",
+      "localId": "66",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Rattata",
+      "rarity": "Commune",
+      "dexId": 19,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/66/high.png",
+      "externalIds": {
+        "tcgdex": "base5-66"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "base5-67-fr",
+      "localId": "67",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Ramoloss",
+      "rarity": "Commune",
+      "dexId": 79,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/67/high.png",
+      "externalIds": {
+        "tcgdex": "base5-67"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "base5-68-fr",
+      "localId": "68",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Carapuce",
+      "rarity": "Commune",
+      "dexId": 7,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/68/high.png",
+      "externalIds": {
+        "tcgdex": "base5-68"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "base5-69-fr",
+      "localId": "69",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Voltorbe",
+      "rarity": "Commune",
+      "dexId": 100,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/69/high.png",
+      "externalIds": {
+        "tcgdex": "base5-69"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base5-70-fr",
+      "localId": "70",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Nosferapti",
+      "rarity": "Commune",
+      "dexId": 41,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/70/high.png",
+      "externalIds": {
+        "tcgdex": "base5-70"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "base5-71-fr",
+      "localId": "71",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Et voila les Team Rocket !",
+      "rarity": "Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/71/high.png",
+      "externalIds": {
+        "tcgdex": "base5-71"
+      },
+      "meta": {
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base5-72-fr",
+      "localId": "72",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Attaque sournoise des Rocket",
+      "rarity": "Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/72/high.png",
+      "externalIds": {
+        "tcgdex": "base5-72"
+      },
+      "meta": {
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base5-73-fr",
+      "localId": "73",
+      "setId": "base5",
+      "language": "fr",
+      "name": "À la façon du Boss",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/73/high.png",
+      "externalIds": {
+        "tcgdex": "base5-73"
+      },
+      "meta": {
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base5-74-fr",
+      "localId": "74",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Défi !",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/74/high.png",
+      "externalIds": {
+        "tcgdex": "base5-74"
+      },
+      "meta": {
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "base5-75-fr",
+      "localId": "75",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Excavatrice",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/75/high.png",
+      "externalIds": {
+        "tcgdex": "base5-75"
+      },
+      "meta": {
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "base5-76-fr",
+      "localId": "76",
+      "setId": "base5",
+      "language": "fr",
+      "name": "La revanche de Chen, l'imposteur",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/76/high.png",
+      "externalIds": {
+        "tcgdex": "base5-76"
+      },
+      "meta": {
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "base5-77-fr",
+      "localId": "77",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Raid nocturne dans les poubelles",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/77/high.png",
+      "externalIds": {
+        "tcgdex": "base5-77"
+      },
+      "meta": {
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "base5-78-fr",
+      "localId": "78",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Attaque au gaz gluant",
+      "rarity": "Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/78/high.png",
+      "externalIds": {
+        "tcgdex": "base5-78"
+      },
+      "meta": {
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "base5-79-fr",
+      "localId": "79",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Bonne nuit, les petits !",
+      "rarity": "Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/79/high.png",
+      "externalIds": {
+        "tcgdex": "base5-79"
+      },
+      "meta": {
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "base5-80-fr",
+      "localId": "80",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Énergie multicolore",
+      "rarity": "Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/80/high.png",
+      "externalIds": {
+        "tcgdex": "base5-80"
+      },
+      "meta": {
+        "illustrator": "Takumi Akabane"
+      }
+    },
+    {
+      "id": "base5-81-fr",
+      "localId": "81",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Énergie guérisseuse",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/81/high.png",
+      "externalIds": {
+        "tcgdex": "base5-81"
+      },
+      "meta": {
+        "illustrator": "Keiji Kinebuchi"
+      }
+    },
+    {
+      "id": "base5-82-fr",
+      "localId": "82",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Énergie potion",
+      "rarity": "Peu Commune",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/82/high.png",
+      "externalIds": {
+        "tcgdex": "base5-82"
+      },
+      "meta": {
+        "illustrator": "Keiji Kinebuchi"
+      }
+    },
+    {
+      "id": "base5-83-fr",
+      "localId": "83",
+      "setId": "base5",
+      "language": "fr",
+      "name": "Raichu obscur",
+      "rarity": "Rare",
+      "dexId": 26,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/base/base5/83/high.png",
+      "externalIds": {
+        "tcgdex": "base5-83"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    }
+  ]
+}

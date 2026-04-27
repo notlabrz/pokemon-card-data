@@ -1,0 +1,3392 @@
+{
+  "set": {
+    "id": "E1",
+    "language": "ja",
+    "name": "基本拡張パック",
+    "code": "e",
+    "releaseDate": "2001-12-01",
+    "totalCards": 128,
+    "logoUrl": null,
+    "symbolUrl": null,
+    "cardIds": [
+      "E1-001-ja",
+      "E1-002-ja",
+      "E1-003-ja",
+      "E1-004-ja",
+      "E1-005-ja",
+      "E1-006-ja",
+      "E1-007-ja",
+      "E1-008-ja",
+      "E1-009-ja",
+      "E1-010-ja",
+      "E1-011-ja",
+      "E1-012-ja",
+      "E1-013-ja",
+      "E1-014-ja",
+      "E1-015-ja",
+      "E1-016-ja",
+      "E1-017-ja",
+      "E1-018-ja",
+      "E1-019-ja",
+      "E1-020-ja",
+      "E1-021-ja",
+      "E1-022-ja",
+      "E1-023-ja",
+      "E1-024-ja",
+      "E1-025-ja",
+      "E1-026-ja",
+      "E1-027-ja",
+      "E1-028-ja",
+      "E1-029-ja",
+      "E1-030-ja",
+      "E1-031-ja",
+      "E1-032-ja",
+      "E1-033-ja",
+      "E1-034-ja",
+      "E1-035-ja",
+      "E1-036-ja",
+      "E1-037-ja",
+      "E1-038-ja",
+      "E1-039-ja",
+      "E1-040-ja",
+      "E1-041-ja",
+      "E1-042-ja",
+      "E1-043-ja",
+      "E1-044-ja",
+      "E1-045-ja",
+      "E1-046-ja",
+      "E1-047-ja",
+      "E1-048-ja",
+      "E1-049-ja",
+      "E1-050-ja",
+      "E1-051-ja",
+      "E1-052-ja",
+      "E1-053-ja",
+      "E1-054-ja",
+      "E1-055-ja",
+      "E1-056-ja",
+      "E1-057-ja",
+      "E1-058-ja",
+      "E1-059-ja",
+      "E1-060-ja",
+      "E1-061-ja",
+      "E1-062-ja",
+      "E1-063-ja",
+      "E1-064-ja",
+      "E1-065-ja",
+      "E1-066-ja",
+      "E1-067-ja",
+      "E1-068-ja",
+      "E1-069-ja",
+      "E1-070-ja",
+      "E1-071-ja",
+      "E1-072-ja",
+      "E1-073-ja",
+      "E1-074-ja",
+      "E1-075-ja",
+      "E1-076-ja",
+      "E1-077-ja",
+      "E1-078-ja",
+      "E1-079-ja",
+      "E1-080-ja",
+      "E1-081-ja",
+      "E1-082-ja",
+      "E1-083-ja",
+      "E1-084-ja",
+      "E1-085-ja",
+      "E1-086-ja",
+      "E1-087-ja",
+      "E1-088-ja",
+      "E1-089-ja",
+      "E1-090-ja",
+      "E1-091-ja",
+      "E1-092-ja",
+      "E1-093-ja",
+      "E1-094-ja",
+      "E1-095-ja",
+      "E1-096-ja",
+      "E1-097-ja",
+      "E1-098-ja",
+      "E1-099-ja",
+      "E1-100-ja",
+      "E1-101-ja",
+      "E1-102-ja",
+      "E1-103-ja",
+      "E1-104-ja",
+      "E1-105-ja",
+      "E1-106-ja",
+      "E1-107-ja",
+      "E1-108-ja",
+      "E1-109-ja",
+      "E1-110-ja",
+      "E1-111-ja",
+      "E1-112-ja",
+      "E1-113-ja",
+      "E1-114-ja",
+      "E1-115-ja",
+      "E1-116-ja",
+      "E1-117-ja",
+      "E1-118-ja",
+      "E1-119-ja",
+      "E1-120-ja",
+      "E1-121-ja",
+      "E1-122-ja",
+      "E1-123-ja",
+      "E1-124-ja",
+      "E1-125-ja",
+      "E1-126-ja",
+      "E1-127-ja",
+      "E1-128-ja"
+    ]
+  },
+  "cards": [
+    {
+      "id": "E1-001-ja",
+      "localId": "001",
+      "setId": "E1",
+      "language": "ja",
+      "name": "Koffing",
+      "rarity": "Common",
+      "dexId": 109,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-001"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "E1-002-ja",
+      "localId": "002",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ホッピップ",
+      "rarity": "Common",
+      "dexId": 187,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-002"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "E1-003-ja",
+      "localId": "003",
+      "setId": "E1",
+      "language": "ja",
+      "name": "キャタピー",
+      "rarity": "Common",
+      "dexId": 10,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-003"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "E1-004-ja",
+      "localId": "004",
+      "setId": "E1",
+      "language": "ja",
+      "name": "エカン",
+      "rarity": "Common",
+      "dexId": 23,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-004"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "E1-005-ja",
+      "localId": "005",
+      "setId": "E1",
+      "language": "ja",
+      "name": "奇妙な",
+      "rarity": "Common",
+      "dexId": 43,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-005"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "E1-006-ja",
+      "localId": "006",
+      "setId": "E1",
+      "language": "ja",
+      "name": "Vulpix",
+      "rarity": "Common",
+      "dexId": 37,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-006"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "E1-007-ja",
+      "localId": "007",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ポニータ",
+      "rarity": "Common",
+      "dexId": 77,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-007"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "E1-008-ja",
+      "localId": "008",
+      "setId": "E1",
+      "language": "ja",
+      "name": "poliwag",
+      "rarity": "Common",
+      "dexId": 60,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-008"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "E1-009-ja",
+      "localId": "009",
+      "setId": "E1",
+      "language": "ja",
+      "name": "シェルダー",
+      "rarity": "Common",
+      "dexId": 90,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-009"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "E1-010-ja",
+      "localId": "010",
+      "setId": "E1",
+      "language": "ja",
+      "name": "クラビー",
+      "rarity": "Common",
+      "dexId": 98,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-010"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "E1-011-ja",
+      "localId": "011",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ゴールデン",
+      "rarity": "Common",
+      "dexId": 118,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-011"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "E1-012-ja",
+      "localId": "012",
+      "setId": "E1",
+      "language": "ja",
+      "name": "Magikarp",
+      "rarity": "Common",
+      "dexId": 129,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-012"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "E1-013-ja",
+      "localId": "013",
+      "setId": "E1",
+      "language": "ja",
+      "name": "マリル",
+      "rarity": "Common",
+      "dexId": 183,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-013"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "E1-014-ja",
+      "localId": "014",
+      "setId": "E1",
+      "language": "ja",
+      "name": "qwilfish",
+      "rarity": "Common",
+      "dexId": 211,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-014"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "E1-015-ja",
+      "localId": "015",
+      "setId": "E1",
+      "language": "ja",
+      "name": "コルサラ",
+      "rarity": "Common",
+      "dexId": 222,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-015"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "E1-016-ja",
+      "localId": "016",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ピカチュウ",
+      "rarity": "Common",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-016"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "E1-017-ja",
+      "localId": "017",
+      "setId": "E1",
+      "language": "ja",
+      "name": "Mareep",
+      "rarity": "Common",
+      "dexId": 179,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-017"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "E1-018-ja",
+      "localId": "018",
+      "setId": "E1",
+      "language": "ja",
+      "name": "アブラ",
+      "rarity": "Common",
+      "dexId": 63,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-018"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "E1-019-ja",
+      "localId": "019",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ガストリー",
+      "rarity": "Common",
+      "dexId": 92,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-019"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "E1-020-ja",
+      "localId": "020",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ディグレット",
+      "rarity": "Common",
+      "dexId": 50,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-020"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "E1-021-ja",
+      "localId": "021",
+      "setId": "E1",
+      "language": "ja",
+      "name": "マチョップ",
+      "rarity": "Common",
+      "dexId": 66,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-021"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "E1-022-ja",
+      "localId": "022",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ジオドード",
+      "rarity": "Common",
+      "dexId": 74,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-022"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "E1-023-ja",
+      "localId": "023",
+      "setId": "E1",
+      "language": "ja",
+      "name": "キューボン",
+      "rarity": "Common",
+      "dexId": 104,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-023"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "E1-024-ja",
+      "localId": "024",
+      "setId": "E1",
+      "language": "ja",
+      "name": "幼虫",
+      "rarity": "Common",
+      "dexId": 246,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-024"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "E1-025-ja",
+      "localId": "025",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ピッジー",
+      "rarity": "Common",
+      "dexId": 16,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-025"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "E1-026-ja",
+      "localId": "026",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ラッタタ",
+      "rarity": "Common",
+      "dexId": 19,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-026"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "E1-027-ja",
+      "localId": "027",
+      "setId": "E1",
+      "language": "ja",
+      "name": "槍",
+      "rarity": "Common",
+      "dexId": 21,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-027"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "E1-028-ja",
+      "localId": "028",
+      "setId": "E1",
+      "language": "ja",
+      "name": "クリーフ",
+      "rarity": "Common",
+      "dexId": 35,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-028"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "E1-029-ja",
+      "localId": "029",
+      "setId": "E1",
+      "language": "ja",
+      "name": "meowth",
+      "rarity": "Common",
+      "dexId": 52,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-029"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "E1-030-ja",
+      "localId": "030",
+      "setId": "E1",
+      "language": "ja",
+      "name": "タウロス",
+      "rarity": "Common",
+      "dexId": 128,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-030"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "E1-031-ja",
+      "localId": "031",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ドラチーニ",
+      "rarity": "Common",
+      "dexId": 147,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-031"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "E1-032-ja",
+      "localId": "032",
+      "setId": "E1",
+      "language": "ja",
+      "name": "猟犬",
+      "rarity": "Common",
+      "dexId": 228,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-032"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Darkness"
+        ]
+      }
+    },
+    {
+      "id": "E1-033-ja",
+      "localId": "033",
+      "setId": "E1",
+      "language": "ja",
+      "name": "メタポッド",
+      "rarity": "Uncommon",
+      "dexId": 11,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-033"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "E1-034-ja",
+      "localId": "034",
+      "setId": "E1",
+      "language": "ja",
+      "name": "暗闇",
+      "rarity": "Uncommon",
+      "dexId": 44,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-034"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "E1-035-ja",
+      "localId": "035",
+      "setId": "E1",
+      "language": "ja",
+      "name": "マグマー",
+      "rarity": "Uncommon",
+      "dexId": 126,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-035"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "E1-036-ja",
+      "localId": "036",
+      "setId": "E1",
+      "language": "ja",
+      "name": "PoliWhirl",
+      "rarity": "Uncommon",
+      "dexId": 61,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-036"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "E1-037-ja",
+      "localId": "037",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ジンクス",
+      "rarity": "Uncommon",
+      "dexId": 124,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-037"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "E1-038-ja",
+      "localId": "038",
+      "setId": "E1",
+      "language": "ja",
+      "name": "Electabuzz",
+      "rarity": "Uncommon",
+      "dexId": 125,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-038"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "E1-039-ja",
+      "localId": "039",
+      "setId": "E1",
+      "language": "ja",
+      "name": "フラフィー",
+      "rarity": "Uncommon",
+      "dexId": 180,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-039"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "E1-040-ja",
+      "localId": "040",
+      "setId": "E1",
+      "language": "ja",
+      "name": "カダブラ",
+      "rarity": "Uncommon",
+      "dexId": 64,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-040"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "E1-041-ja",
+      "localId": "041",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ハンター",
+      "rarity": "Uncommon",
+      "dexId": 93,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-041"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "E1-042-ja",
+      "localId": "042",
+      "setId": "E1",
+      "language": "ja",
+      "name": "マチョーク",
+      "rarity": "Uncommon",
+      "dexId": 67,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-042"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "E1-043-ja",
+      "localId": "043",
+      "setId": "E1",
+      "language": "ja",
+      "name": "砂利",
+      "rarity": "Uncommon",
+      "dexId": 75,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-043"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "E1-044-ja",
+      "localId": "044",
+      "setId": "E1",
+      "language": "ja",
+      "name": "Hitmonlee",
+      "rarity": "Uncommon",
+      "dexId": 106,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-044"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "E1-045-ja",
+      "localId": "045",
+      "setId": "E1",
+      "language": "ja",
+      "name": "Pupitar",
+      "rarity": "Uncommon",
+      "dexId": 247,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-045"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "E1-046-ja",
+      "localId": "046",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ピッジット",
+      "rarity": "Uncommon",
+      "dexId": 17,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-046"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "E1-047-ja",
+      "localId": "047",
+      "setId": "E1",
+      "language": "ja",
+      "name": "チャンジー",
+      "rarity": "Uncommon",
+      "dexId": 113,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-047"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "E1-048-ja",
+      "localId": "048",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ドラゴンエア",
+      "rarity": "Uncommon",
+      "dexId": 148,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-048"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "E1-049-ja",
+      "localId": "049",
+      "setId": "E1",
+      "language": "ja",
+      "name": "エルム教授のトレーニング方法",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-049"
+      },
+      "meta": {}
+    },
+    {
+      "id": "E1-050-ja",
+      "localId": "050",
+      "setId": "E1",
+      "language": "ja",
+      "name": "エネルギー回復",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-050"
+      },
+      "meta": {}
+    },
+    {
+      "id": "E1-051-ja",
+      "localId": "051",
+      "setId": "E1",
+      "language": "ja",
+      "name": "エネルギー電荷",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-051"
+      },
+      "meta": {}
+    },
+    {
+      "id": "E1-052-ja",
+      "localId": "052",
+      "setId": "E1",
+      "language": "ja",
+      "name": "エネルギー除去2",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-052"
+      },
+      "meta": {}
+    },
+    {
+      "id": "E1-053-ja",
+      "localId": "053",
+      "setId": "E1",
+      "language": "ja",
+      "name": "オーク教授の研究",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-053"
+      },
+      "meta": {}
+    },
+    {
+      "id": "E1-054-ja",
+      "localId": "054",
+      "setId": "E1",
+      "language": "ja",
+      "name": "メアリーの衝動",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-054"
+      },
+      "meta": {}
+    },
+    {
+      "id": "E1-055-ja",
+      "localId": "055",
+      "setId": "E1",
+      "language": "ja",
+      "name": "スーパースクープアップ",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-055"
+      },
+      "meta": {}
+    },
+    {
+      "id": "E1-056-ja",
+      "localId": "056",
+      "setId": "E1",
+      "language": "ja",
+      "name": "強さの魅力",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-056"
+      },
+      "meta": {}
+    },
+    {
+      "id": "E1-057-ja",
+      "localId": "057",
+      "setId": "E1",
+      "language": "ja",
+      "name": "デュアルボール",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-057"
+      },
+      "meta": {}
+    },
+    {
+      "id": "E1-058-ja",
+      "localId": "058",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ポケモンナース",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-058"
+      },
+      "meta": {}
+    },
+    {
+      "id": "E1-059-ja",
+      "localId": "059",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ポケモン反転",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-059"
+      },
+      "meta": {}
+    },
+    {
+      "id": "E1-060-ja",
+      "localId": "060",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ビルのメンテナンス",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-060"
+      },
+      "meta": {}
+    },
+    {
+      "id": "E1-061-ja",
+      "localId": "061",
+      "setId": "E1",
+      "language": "ja",
+      "name": "マスターボール",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-061"
+      },
+      "meta": {}
+    },
+    {
+      "id": "E1-062-ja",
+      "localId": "062",
+      "setId": "E1",
+      "language": "ja",
+      "name": "マルチテクニカルマシン01",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-062"
+      },
+      "meta": {}
+    },
+    {
+      "id": "E1-063-ja",
+      "localId": "063",
+      "setId": "E1",
+      "language": "ja",
+      "name": "模倣",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-063"
+      },
+      "meta": {}
+    },
+    {
+      "id": "E1-064-ja",
+      "localId": "064",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ワープポイント",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-064"
+      },
+      "meta": {}
+    },
+    {
+      "id": "E1-065-ja",
+      "localId": "065",
+      "setId": "E1",
+      "language": "ja",
+      "name": "金星",
+      "rarity": "Rare",
+      "dexId": 3,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-065"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "E1-066-ja",
+      "localId": "066",
+      "setId": "E1",
+      "language": "ja",
+      "name": "蝶",
+      "rarity": "Rare",
+      "dexId": 12,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-066"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "E1-067-ja",
+      "localId": "067",
+      "setId": "E1",
+      "language": "ja",
+      "name": "アーボック",
+      "rarity": "Rare",
+      "dexId": 24,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-067"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "E1-068-ja",
+      "localId": "068",
+      "setId": "E1",
+      "language": "ja",
+      "name": "vileplume",
+      "rarity": "Rare",
+      "dexId": 45,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-068"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "E1-069-ja",
+      "localId": "069",
+      "setId": "E1",
+      "language": "ja",
+      "name": "おしっこ",
+      "rarity": "Rare",
+      "dexId": 110,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-069"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "E1-070-ja",
+      "localId": "070",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ミーガニウム",
+      "rarity": "Rare",
+      "dexId": 154,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-070"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "E1-071-ja",
+      "localId": "071",
+      "setId": "E1",
+      "language": "ja",
+      "name": "カリザード",
+      "rarity": "Rare",
+      "dexId": 6,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-071"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "E1-072-ja",
+      "localId": "072",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ニネタール",
+      "rarity": "Rare",
+      "dexId": 38,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-072"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "E1-073-ja",
+      "localId": "073",
+      "setId": "E1",
+      "language": "ja",
+      "name": "Rapidash",
+      "rarity": "Rare",
+      "dexId": 78,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-073"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "E1-074-ja",
+      "localId": "074",
+      "setId": "E1",
+      "language": "ja",
+      "name": "染色",
+      "rarity": "Rare",
+      "dexId": 157,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-074"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "E1-075-ja",
+      "localId": "075",
+      "setId": "E1",
+      "language": "ja",
+      "name": "マグビー",
+      "rarity": "Rare",
+      "dexId": 240,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-075"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "E1-076-ja",
+      "localId": "076",
+      "setId": "E1",
+      "language": "ja",
+      "name": "爆風",
+      "rarity": "Rare",
+      "dexId": 9,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-076"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "E1-077-ja",
+      "localId": "077",
+      "setId": "E1",
+      "language": "ja",
+      "name": "Poliwrath",
+      "rarity": "Rare",
+      "dexId": 62,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-077"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "E1-078-ja",
+      "localId": "078",
+      "setId": "E1",
+      "language": "ja",
+      "name": "クロイスター",
+      "rarity": "Rare",
+      "dexId": 91,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-078"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "E1-079-ja",
+      "localId": "079",
+      "setId": "E1",
+      "language": "ja",
+      "name": "キングラー",
+      "rarity": "Rare",
+      "dexId": 99,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-079"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "E1-080-ja",
+      "localId": "080",
+      "setId": "E1",
+      "language": "ja",
+      "name": "feraligatr",
+      "rarity": "Rare",
+      "dexId": 160,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-080"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "E1-081-ja",
+      "localId": "081",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ライチュ",
+      "rarity": "Rare",
+      "dexId": 26,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-081"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "E1-082-ja",
+      "localId": "082",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ピチュ",
+      "rarity": "Rare",
+      "dexId": 172,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-082"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "E1-083-ja",
+      "localId": "083",
+      "setId": "E1",
+      "language": "ja",
+      "name": "アンファロス",
+      "rarity": "Rare",
+      "dexId": 181,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-083"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "E1-084-ja",
+      "localId": "084",
+      "setId": "E1",
+      "language": "ja",
+      "name": "アラカザム",
+      "rarity": "Rare",
+      "dexId": 65,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-084"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "E1-085-ja",
+      "localId": "085",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ジェンガー",
+      "rarity": "Rare",
+      "dexId": 94,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-085"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "E1-086-ja",
+      "localId": "086",
+      "setId": "E1",
+      "language": "ja",
+      "name": "mewtwo",
+      "rarity": "Rare",
+      "dexId": 150,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-086"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "E1-087-ja",
+      "localId": "087",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ミュー",
+      "rarity": "Rare",
+      "dexId": 151,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-087"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "E1-088-ja",
+      "localId": "088",
+      "setId": "E1",
+      "language": "ja",
+      "name": "Dugtrio",
+      "rarity": "Rare",
+      "dexId": 51,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-088"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "E1-089-ja",
+      "localId": "089",
+      "setId": "E1",
+      "language": "ja",
+      "name": "マチャンプ",
+      "rarity": "Rare",
+      "dexId": 68,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-089"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "E1-090-ja",
+      "localId": "090",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ゴーレム",
+      "rarity": "Rare",
+      "dexId": 76,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-090"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "E1-091-ja",
+      "localId": "091",
+      "setId": "E1",
+      "language": "ja",
+      "name": "pidgeot",
+      "rarity": "Rare",
+      "dexId": 18,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-091"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "E1-092-ja",
+      "localId": "092",
+      "setId": "E1",
+      "language": "ja",
+      "name": "恐れて",
+      "rarity": "Rare",
+      "dexId": 22,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-092"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "E1-093-ja",
+      "localId": "093",
+      "setId": "E1",
+      "language": "ja",
+      "name": "Clefable",
+      "rarity": "Rare",
+      "dexId": 36,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-093"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "E1-094-ja",
+      "localId": "094",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ドラゴナイト",
+      "rarity": "Rare",
+      "dexId": 149,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-094"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "E1-095-ja",
+      "localId": "095",
+      "setId": "E1",
+      "language": "ja",
+      "name": "タイラニター",
+      "rarity": "Rare",
+      "dexId": 248,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-095"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Darkness"
+        ]
+      }
+    },
+    {
+      "id": "E1-096-ja",
+      "localId": "096",
+      "setId": "E1",
+      "language": "ja",
+      "name": "スカルモリー",
+      "rarity": "Rare",
+      "dexId": 227,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-096"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Metal"
+        ]
+      }
+    },
+    {
+      "id": "E1-097-ja",
+      "localId": "097",
+      "setId": "E1",
+      "language": "ja",
+      "name": "金星",
+      "rarity": "Holo Rare",
+      "dexId": 3,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-097"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "E1-098-ja",
+      "localId": "098",
+      "setId": "E1",
+      "language": "ja",
+      "name": "蝶",
+      "rarity": "Holo Rare",
+      "dexId": 12,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-098"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "E1-099-ja",
+      "localId": "099",
+      "setId": "E1",
+      "language": "ja",
+      "name": "アーボック",
+      "rarity": "Holo Rare",
+      "dexId": 24,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-099"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "E1-100-ja",
+      "localId": "100",
+      "setId": "E1",
+      "language": "ja",
+      "name": "vileplume",
+      "rarity": "Holo Rare",
+      "dexId": 45,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-100"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "E1-101-ja",
+      "localId": "101",
+      "setId": "E1",
+      "language": "ja",
+      "name": "おしっこ",
+      "rarity": "Holo Rare",
+      "dexId": 110,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-101"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "E1-102-ja",
+      "localId": "102",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ミーガニウム",
+      "rarity": "Holo Rare",
+      "dexId": 154,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-102"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Grass"
+        ]
+      }
+    },
+    {
+      "id": "E1-103-ja",
+      "localId": "103",
+      "setId": "E1",
+      "language": "ja",
+      "name": "カリザード",
+      "rarity": "Holo Rare",
+      "dexId": 6,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-103"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "E1-104-ja",
+      "localId": "104",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ニネタール",
+      "rarity": "Holo Rare",
+      "dexId": 38,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-104"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "E1-105-ja",
+      "localId": "105",
+      "setId": "E1",
+      "language": "ja",
+      "name": "Rapidash",
+      "rarity": "Holo Rare",
+      "dexId": 78,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-105"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "E1-106-ja",
+      "localId": "106",
+      "setId": "E1",
+      "language": "ja",
+      "name": "染色",
+      "rarity": "Holo Rare",
+      "dexId": 157,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-106"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "E1-107-ja",
+      "localId": "107",
+      "setId": "E1",
+      "language": "ja",
+      "name": "マグビー",
+      "rarity": "Holo Rare",
+      "dexId": 240,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-107"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    {
+      "id": "E1-108-ja",
+      "localId": "108",
+      "setId": "E1",
+      "language": "ja",
+      "name": "爆風",
+      "rarity": "Holo Rare",
+      "dexId": 9,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-108"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "E1-109-ja",
+      "localId": "109",
+      "setId": "E1",
+      "language": "ja",
+      "name": "Poliwrath",
+      "rarity": "Holo Rare",
+      "dexId": 62,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-109"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "E1-110-ja",
+      "localId": "110",
+      "setId": "E1",
+      "language": "ja",
+      "name": "クロイスター",
+      "rarity": "Holo Rare",
+      "dexId": 91,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-110"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "E1-111-ja",
+      "localId": "111",
+      "setId": "E1",
+      "language": "ja",
+      "name": "キングラー",
+      "rarity": "Holo Rare",
+      "dexId": 99,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-111"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "E1-112-ja",
+      "localId": "112",
+      "setId": "E1",
+      "language": "ja",
+      "name": "feraligatr",
+      "rarity": "Holo Rare",
+      "dexId": 160,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-112"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Water"
+        ]
+      }
+    },
+    {
+      "id": "E1-113-ja",
+      "localId": "113",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ライチュ",
+      "rarity": "Holo Rare",
+      "dexId": 26,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-113"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "E1-114-ja",
+      "localId": "114",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ピチュ",
+      "rarity": "Holo Rare",
+      "dexId": 172,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-114"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "E1-115-ja",
+      "localId": "115",
+      "setId": "E1",
+      "language": "ja",
+      "name": "アンファロス",
+      "rarity": "Holo Rare",
+      "dexId": 181,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-115"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Lightning"
+        ]
+      }
+    },
+    {
+      "id": "E1-116-ja",
+      "localId": "116",
+      "setId": "E1",
+      "language": "ja",
+      "name": "アラカザム",
+      "rarity": "Holo Rare",
+      "dexId": 65,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-116"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "E1-117-ja",
+      "localId": "117",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ジェンガー",
+      "rarity": "Holo Rare",
+      "dexId": 94,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-117"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "E1-118-ja",
+      "localId": "118",
+      "setId": "E1",
+      "language": "ja",
+      "name": "mewtwo",
+      "rarity": "Holo Rare",
+      "dexId": 150,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-118"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "E1-119-ja",
+      "localId": "119",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ミュー",
+      "rarity": "Holo Rare",
+      "dexId": 151,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-119"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "E1-120-ja",
+      "localId": "120",
+      "setId": "E1",
+      "language": "ja",
+      "name": "Dugtrio",
+      "rarity": "Holo Rare",
+      "dexId": 51,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-120"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "E1-121-ja",
+      "localId": "121",
+      "setId": "E1",
+      "language": "ja",
+      "name": "マチャンプ",
+      "rarity": "Holo Rare",
+      "dexId": 68,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-121"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "E1-122-ja",
+      "localId": "122",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ゴーレム",
+      "rarity": "Holo Rare",
+      "dexId": 76,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-122"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Fighting"
+        ]
+      }
+    },
+    {
+      "id": "E1-123-ja",
+      "localId": "123",
+      "setId": "E1",
+      "language": "ja",
+      "name": "pidgeot",
+      "rarity": "Holo Rare",
+      "dexId": 18,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-123"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "E1-124-ja",
+      "localId": "124",
+      "setId": "E1",
+      "language": "ja",
+      "name": "恐れて",
+      "rarity": "Holo Rare",
+      "dexId": 22,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-124"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "E1-125-ja",
+      "localId": "125",
+      "setId": "E1",
+      "language": "ja",
+      "name": "Clefable",
+      "rarity": "Holo Rare",
+      "dexId": 36,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-125"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "E1-126-ja",
+      "localId": "126",
+      "setId": "E1",
+      "language": "ja",
+      "name": "ドラゴナイト",
+      "rarity": "Holo Rare",
+      "dexId": 149,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-126"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Colorless"
+        ]
+      }
+    },
+    {
+      "id": "E1-127-ja",
+      "localId": "127",
+      "setId": "E1",
+      "language": "ja",
+      "name": "タイラニター",
+      "rarity": "Holo Rare",
+      "dexId": 248,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-127"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Darkness"
+        ]
+      }
+    },
+    {
+      "id": "E1-128-ja",
+      "localId": "128",
+      "setId": "E1",
+      "language": "ja",
+      "name": "スカルモリー",
+      "rarity": "Holo Rare",
+      "dexId": 227,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": null,
+      "externalIds": {
+        "tcgdex": "E1-128"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Metal"
+        ]
+      }
+    }
+  ]
+}

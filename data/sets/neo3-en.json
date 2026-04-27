@@ -1,0 +1,2172 @@
+{
+  "set": {
+    "id": "neo3",
+    "language": "en",
+    "name": "Neo Revelation",
+    "code": "neo",
+    "releaseDate": "2001-09-21",
+    "totalCards": 66,
+    "logoUrl": "https://assets.tcgdex.net/en/neo/neo3/logo.png",
+    "symbolUrl": "https://assets.tcgdex.net/univ/neo/neo3/symbol.png",
+    "cardIds": [
+      "neo3-1-en",
+      "neo3-2-en",
+      "neo3-3-en",
+      "neo3-4-en",
+      "neo3-5-en",
+      "neo3-6-en",
+      "neo3-7-en",
+      "neo3-8-en",
+      "neo3-9-en",
+      "neo3-10-en",
+      "neo3-11-en",
+      "neo3-12-en",
+      "neo3-13-en",
+      "neo3-14-en",
+      "neo3-15-en",
+      "neo3-16-en",
+      "neo3-17-en",
+      "neo3-18-en",
+      "neo3-19-en",
+      "neo3-20-en",
+      "neo3-21-en",
+      "neo3-22-en",
+      "neo3-23-en",
+      "neo3-24-en",
+      "neo3-25-en",
+      "neo3-26-en",
+      "neo3-27-en",
+      "neo3-28-en",
+      "neo3-29-en",
+      "neo3-30-en",
+      "neo3-31-en",
+      "neo3-32-en",
+      "neo3-33-en",
+      "neo3-34-en",
+      "neo3-35-en",
+      "neo3-36-en",
+      "neo3-37-en",
+      "neo3-38-en",
+      "neo3-39-en",
+      "neo3-40-en",
+      "neo3-41-en",
+      "neo3-42-en",
+      "neo3-43-en",
+      "neo3-44-en",
+      "neo3-45-en",
+      "neo3-46-en",
+      "neo3-47-en",
+      "neo3-48-en",
+      "neo3-49-en",
+      "neo3-50-en",
+      "neo3-51-en",
+      "neo3-52-en",
+      "neo3-53-en",
+      "neo3-54-en",
+      "neo3-55-en",
+      "neo3-56-en",
+      "neo3-57-en",
+      "neo3-58-en",
+      "neo3-59-en",
+      "neo3-60-en",
+      "neo3-61-en",
+      "neo3-62-en",
+      "neo3-63-en",
+      "neo3-64-en",
+      "neo3-65-en",
+      "neo3-66-en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "neo3-1-en",
+      "localId": "1",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Ampharos",
+      "rarity": "Rare",
+      "dexId": 181,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/1/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-1"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Toshinao Aoki"
+      }
+    },
+    {
+      "id": "neo3-2-en",
+      "localId": "2",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Blissey",
+      "rarity": "Rare",
+      "dexId": 242,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/2/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-2"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Yuka Morii"
+      }
+    },
+    {
+      "id": "neo3-3-en",
+      "localId": "3",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Celebi",
+      "rarity": "Rare",
+      "dexId": 251,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/3/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-3"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Hironobu Yoshida"
+      }
+    },
+    {
+      "id": "neo3-4-en",
+      "localId": "4",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Crobat",
+      "rarity": "Rare",
+      "dexId": 169,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/4/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-4"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Shin-ichi Yoshida"
+      }
+    },
+    {
+      "id": "neo3-5-en",
+      "localId": "5",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Delibird",
+      "rarity": "Rare",
+      "dexId": 225,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/5/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-5"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Tomokazu Komiya"
+      }
+    },
+    {
+      "id": "neo3-6-en",
+      "localId": "6",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Entei",
+      "rarity": "Rare",
+      "dexId": 244,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/6/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-6"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "neo3-7-en",
+      "localId": "7",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Ho-oh",
+      "rarity": "Rare",
+      "dexId": 250,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/7/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-7"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Kimiya Masago"
+      }
+    },
+    {
+      "id": "neo3-8-en",
+      "localId": "8",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Houndoom",
+      "rarity": "Rare",
+      "dexId": 229,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/8/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-8"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "neo3-9-en",
+      "localId": "9",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Jumpluff",
+      "rarity": "Rare",
+      "dexId": 189,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/9/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-9"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "neo3-10-en",
+      "localId": "10",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Magneton",
+      "rarity": "Rare",
+      "dexId": 82,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/10/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-10"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Metal"
+        ]
+      }
+    },
+    {
+      "id": "neo3-11-en",
+      "localId": "11",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Misdreavus",
+      "rarity": "Rare",
+      "dexId": 200,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/11/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-11"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "neo3-12-en",
+      "localId": "12",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Porygon2",
+      "rarity": "Rare",
+      "dexId": 233,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/12/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-12"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Keiji Kinebuchi"
+      }
+    },
+    {
+      "id": "neo3-13-en",
+      "localId": "13",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Raikou",
+      "rarity": "Rare",
+      "dexId": 243,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/13/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-13"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "neo3-14-en",
+      "localId": "14",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Suicune",
+      "rarity": "Rare",
+      "dexId": 245,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/14/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-14"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "neo3-15-en",
+      "localId": "15",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Aerodactyl",
+      "rarity": "Rare",
+      "dexId": 142,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/15/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-15"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Shin-ichi Yoshida"
+      }
+    },
+    {
+      "id": "neo3-16-en",
+      "localId": "16",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Celebi",
+      "rarity": "Rare",
+      "dexId": 251,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/16/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-16"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "neo3-17-en",
+      "localId": "17",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Entei",
+      "rarity": "Rare",
+      "dexId": 244,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/17/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-17"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    },
+    {
+      "id": "neo3-18-en",
+      "localId": "18",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Ho-oh",
+      "rarity": "Rare",
+      "dexId": 250,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/18/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-18"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Aya Kusube"
+      }
+    },
+    {
+      "id": "neo3-19-en",
+      "localId": "19",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Kingdra",
+      "rarity": "Rare",
+      "dexId": 230,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/19/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-19"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "neo3-20-en",
+      "localId": "20",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Lugia",
+      "rarity": "Rare",
+      "dexId": 249,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/20/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-20"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Aya Kusube"
+      }
+    },
+    {
+      "id": "neo3-21-en",
+      "localId": "21",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Raichu",
+      "rarity": "Rare",
+      "dexId": 26,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/21/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-21"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Masako Yamashita"
+      }
+    },
+    {
+      "id": "neo3-22-en",
+      "localId": "22",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Raikou",
+      "rarity": "Rare",
+      "dexId": 243,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/22/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-22"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    },
+    {
+      "id": "neo3-23-en",
+      "localId": "23",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Skarmory",
+      "rarity": "Rare",
+      "dexId": 227,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/23/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-23"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Aya Kusube"
+      }
+    },
+    {
+      "id": "neo3-24-en",
+      "localId": "24",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Sneasel",
+      "rarity": "Rare",
+      "dexId": 215,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/24/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-24"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "neo3-25-en",
+      "localId": "25",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Starmie",
+      "rarity": "Rare",
+      "dexId": 121,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/25/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-25"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ]
+      }
+    },
+    {
+      "id": "neo3-26-en",
+      "localId": "26",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Sudowoodo",
+      "rarity": "Rare",
+      "dexId": 185,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/26/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-26"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "neo3-27-en",
+      "localId": "27",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Suicune",
+      "rarity": "Rare",
+      "dexId": 245,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/27/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-27"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    },
+    {
+      "id": "neo3-28-en",
+      "localId": "28",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Flaaffy",
+      "rarity": "Uncommon",
+      "dexId": 180,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/28/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-28"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Toshinao Aoki"
+      }
+    },
+    {
+      "id": "neo3-29-en",
+      "localId": "29",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Golbat",
+      "rarity": "Uncommon",
+      "dexId": 42,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/29/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-29"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Masako Yamashita"
+      }
+    },
+    {
+      "id": "neo3-30-en",
+      "localId": "30",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Graveler",
+      "rarity": "Uncommon",
+      "dexId": 75,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/30/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-30"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Yukiko Baba"
+      }
+    },
+    {
+      "id": "neo3-31-en",
+      "localId": "31",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Jynx",
+      "rarity": "Uncommon",
+      "dexId": 124,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/31/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-31"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Tomokazu Komiya"
+      }
+    },
+    {
+      "id": "neo3-32-en",
+      "localId": "32",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Lanturn",
+      "rarity": "Uncommon",
+      "dexId": 171,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/32/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-32"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "neo3-33-en",
+      "localId": "33",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Magcargo",
+      "rarity": "Uncommon",
+      "dexId": 219,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/33/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-33"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Shin-ichi Yoshida"
+      }
+    },
+    {
+      "id": "neo3-34-en",
+      "localId": "34",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Octillery",
+      "rarity": "Uncommon",
+      "dexId": 224,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/34/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-34"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Tomokazu Komiya"
+      }
+    },
+    {
+      "id": "neo3-35-en",
+      "localId": "35",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Parasect",
+      "rarity": "Uncommon",
+      "dexId": 47,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/35/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-35"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "neo3-36-en",
+      "localId": "36",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Piloswine",
+      "rarity": "Uncommon",
+      "dexId": 221,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/36/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-36"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "neo3-37-en",
+      "localId": "37",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Seaking",
+      "rarity": "Uncommon",
+      "dexId": 119,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/37/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-37"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Miki Tanaka"
+      }
+    },
+    {
+      "id": "neo3-38-en",
+      "localId": "38",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Stantler",
+      "rarity": "Uncommon",
+      "dexId": 234,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/38/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-38"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Yukiko Baba"
+      }
+    },
+    {
+      "id": "neo3-39-en",
+      "localId": "39",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Unown [B]",
+      "rarity": "Uncommon",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/39/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-39"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "CR CG gangs"
+      }
+    },
+    {
+      "id": "neo3-40-en",
+      "localId": "40",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Unown [Y]",
+      "rarity": "Uncommon",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/40/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-40"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "CR CG gangs"
+      }
+    },
+    {
+      "id": "neo3-41-en",
+      "localId": "41",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Aipom",
+      "rarity": "Common",
+      "dexId": 190,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/41/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-41"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "neo3-42-en",
+      "localId": "42",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Chinchou",
+      "rarity": "Common",
+      "dexId": 170,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/42/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-42"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "neo3-43-en",
+      "localId": "43",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Farfetch'd",
+      "rarity": "Common",
+      "dexId": 83,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/43/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-43"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Miki Tanaka"
+      }
+    },
+    {
+      "id": "neo3-44-en",
+      "localId": "44",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Geodude",
+      "rarity": "Common",
+      "dexId": 74,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/44/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-44"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Masako Yamashita"
+      }
+    },
+    {
+      "id": "neo3-45-en",
+      "localId": "45",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Goldeen",
+      "rarity": "Common",
+      "dexId": 118,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/45/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-45"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Yuka Morii"
+      }
+    },
+    {
+      "id": "neo3-46-en",
+      "localId": "46",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Murkrow",
+      "rarity": "Common",
+      "dexId": 198,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/46/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-46"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Hironobu Yoshida"
+      }
+    },
+    {
+      "id": "neo3-47-en",
+      "localId": "47",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Paras",
+      "rarity": "Common",
+      "dexId": 46,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/47/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-47"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "neo3-48-en",
+      "localId": "48",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Quagsire",
+      "rarity": "Common",
+      "dexId": 195,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/48/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-48"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Yuka Morii"
+      }
+    },
+    {
+      "id": "neo3-49-en",
+      "localId": "49",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Qwilfish",
+      "rarity": "Common",
+      "dexId": 211,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/49/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-49"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "neo3-50-en",
+      "localId": "50",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Remoraid",
+      "rarity": "Common",
+      "dexId": 223,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/50/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-50"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Miki Tanaka"
+      }
+    },
+    {
+      "id": "neo3-51-en",
+      "localId": "51",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Shuckle",
+      "rarity": "Common",
+      "dexId": 213,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/51/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-51"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Yuka Morii"
+      }
+    },
+    {
+      "id": "neo3-52-en",
+      "localId": "52",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Skiploom",
+      "rarity": "Common",
+      "dexId": 188,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/52/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-52"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "neo3-53-en",
+      "localId": "53",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Slugma",
+      "rarity": "Common",
+      "dexId": 218,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/53/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-53"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "neo3-54-en",
+      "localId": "54",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Smoochum",
+      "rarity": "Common",
+      "dexId": 238,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/54/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-54"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "neo3-55-en",
+      "localId": "55",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Snubbull",
+      "rarity": "Common",
+      "dexId": 209,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/55/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-55"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Tomokazu Komiya"
+      }
+    },
+    {
+      "id": "neo3-56-en",
+      "localId": "56",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Staryu",
+      "rarity": "Common",
+      "dexId": 120,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/56/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-56"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "neo3-57-en",
+      "localId": "57",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Swinub",
+      "rarity": "Common",
+      "dexId": 220,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/57/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-57"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Miki Tanaka"
+      }
+    },
+    {
+      "id": "neo3-58-en",
+      "localId": "58",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Unown [K]",
+      "rarity": "Common",
+      "dexId": 201,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/58/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-58"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "CR CG gangs"
+      }
+    },
+    {
+      "id": "neo3-59-en",
+      "localId": "59",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Zubat",
+      "rarity": "Common",
+      "dexId": 41,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/59/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-59"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Yukiko Baba"
+      }
+    },
+    {
+      "id": "neo3-60-en",
+      "localId": "60",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Balloon Berry",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/60/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-60"
+      },
+      "meta": {
+        "illustrator": "Keiji Kinebuchi"
+      }
+    },
+    {
+      "id": "neo3-61-en",
+      "localId": "61",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Healing Field",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/61/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-61"
+      },
+      "meta": {
+        "illustrator": "Keiji Kinebuchi"
+      }
+    },
+    {
+      "id": "neo3-62-en",
+      "localId": "62",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Pokémon Breeder Fields",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/62/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-62"
+      },
+      "meta": {
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "neo3-63-en",
+      "localId": "63",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Rocket's Hideout",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/63/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-63"
+      },
+      "meta": {
+        "illustrator": "Keiji Kinebuchi"
+      }
+    },
+    {
+      "id": "neo3-64-en",
+      "localId": "64",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Old Rod",
+      "rarity": "Common",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/64/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-64"
+      },
+      "meta": {
+        "illustrator": "Keiji Kinebuchi"
+      }
+    },
+    {
+      "id": "neo3-65-en",
+      "localId": "65",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Shining Gyarados",
+      "rarity": "Rare",
+      "dexId": 130,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/65/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-65"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "neo3-66-en",
+      "localId": "66",
+      "setId": "neo3",
+      "language": "en",
+      "name": "Shining Magikarp",
+      "rarity": "Rare",
+      "dexId": 129,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "firstEdition",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/neo/neo3/66/high.png",
+      "externalIds": {
+        "tcgdex": "neo3-66"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    }
+  ]
+}

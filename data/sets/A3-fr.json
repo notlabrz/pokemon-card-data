@@ -1,0 +1,6612 @@
+{
+  "set": {
+    "id": "A3",
+    "language": "fr",
+    "name": "Gardiens Astraux",
+    "code": "tcgp",
+    "releaseDate": "2025-04-30",
+    "totalCards": 239,
+    "logoUrl": null,
+    "symbolUrl": null,
+    "cardIds": [
+      "A3-001-fr",
+      "A3-002-fr",
+      "A3-003-fr",
+      "A3-004-fr",
+      "A3-005-fr",
+      "A3-006-fr",
+      "A3-007-fr",
+      "A3-008-fr",
+      "A3-009-fr",
+      "A3-010-fr",
+      "A3-011-fr",
+      "A3-012-fr",
+      "A3-013-fr",
+      "A3-014-fr",
+      "A3-015-fr",
+      "A3-016-fr",
+      "A3-017-fr",
+      "A3-018-fr",
+      "A3-019-fr",
+      "A3-020-fr",
+      "A3-021-fr",
+      "A3-022-fr",
+      "A3-023-fr",
+      "A3-024-fr",
+      "A3-025-fr",
+      "A3-026-fr",
+      "A3-027-fr",
+      "A3-028-fr",
+      "A3-029-fr",
+      "A3-030-fr",
+      "A3-031-fr",
+      "A3-032-fr",
+      "A3-033-fr",
+      "A3-034-fr",
+      "A3-035-fr",
+      "A3-036-fr",
+      "A3-037-fr",
+      "A3-038-fr",
+      "A3-039-fr",
+      "A3-040-fr",
+      "A3-041-fr",
+      "A3-042-fr",
+      "A3-043-fr",
+      "A3-044-fr",
+      "A3-045-fr",
+      "A3-046-fr",
+      "A3-047-fr",
+      "A3-048-fr",
+      "A3-049-fr",
+      "A3-050-fr",
+      "A3-051-fr",
+      "A3-052-fr",
+      "A3-053-fr",
+      "A3-054-fr",
+      "A3-055-fr",
+      "A3-056-fr",
+      "A3-057-fr",
+      "A3-058-fr",
+      "A3-059-fr",
+      "A3-060-fr",
+      "A3-061-fr",
+      "A3-062-fr",
+      "A3-063-fr",
+      "A3-064-fr",
+      "A3-065-fr",
+      "A3-066-fr",
+      "A3-067-fr",
+      "A3-068-fr",
+      "A3-069-fr",
+      "A3-070-fr",
+      "A3-071-fr",
+      "A3-072-fr",
+      "A3-073-fr",
+      "A3-074-fr",
+      "A3-075-fr",
+      "A3-076-fr",
+      "A3-077-fr",
+      "A3-078-fr",
+      "A3-079-fr",
+      "A3-080-fr",
+      "A3-081-fr",
+      "A3-082-fr",
+      "A3-083-fr",
+      "A3-084-fr",
+      "A3-085-fr",
+      "A3-086-fr",
+      "A3-087-fr",
+      "A3-088-fr",
+      "A3-089-fr",
+      "A3-090-fr",
+      "A3-091-fr",
+      "A3-092-fr",
+      "A3-093-fr",
+      "A3-094-fr",
+      "A3-095-fr",
+      "A3-096-fr",
+      "A3-097-fr",
+      "A3-098-fr",
+      "A3-099-fr",
+      "A3-100-fr",
+      "A3-101-fr",
+      "A3-102-fr",
+      "A3-103-fr",
+      "A3-104-fr",
+      "A3-105-fr",
+      "A3-106-fr",
+      "A3-107-fr",
+      "A3-108-fr",
+      "A3-109-fr",
+      "A3-110-fr",
+      "A3-111-fr",
+      "A3-112-fr",
+      "A3-113-fr",
+      "A3-114-fr",
+      "A3-115-fr",
+      "A3-116-fr",
+      "A3-117-fr",
+      "A3-118-fr",
+      "A3-119-fr",
+      "A3-120-fr",
+      "A3-121-fr",
+      "A3-122-fr",
+      "A3-123-fr",
+      "A3-124-fr",
+      "A3-125-fr",
+      "A3-126-fr",
+      "A3-127-fr",
+      "A3-128-fr",
+      "A3-129-fr",
+      "A3-130-fr",
+      "A3-131-fr",
+      "A3-132-fr",
+      "A3-133-fr",
+      "A3-134-fr",
+      "A3-135-fr",
+      "A3-136-fr",
+      "A3-137-fr",
+      "A3-138-fr",
+      "A3-139-fr",
+      "A3-140-fr",
+      "A3-141-fr",
+      "A3-142-fr",
+      "A3-143-fr",
+      "A3-144-fr",
+      "A3-145-fr",
+      "A3-146-fr",
+      "A3-147-fr",
+      "A3-148-fr",
+      "A3-149-fr",
+      "A3-150-fr",
+      "A3-151-fr",
+      "A3-152-fr",
+      "A3-153-fr",
+      "A3-154-fr",
+      "A3-155-fr",
+      "A3-156-fr",
+      "A3-157-fr",
+      "A3-158-fr",
+      "A3-159-fr",
+      "A3-160-fr",
+      "A3-161-fr",
+      "A3-162-fr",
+      "A3-163-fr",
+      "A3-164-fr",
+      "A3-165-fr",
+      "A3-166-fr",
+      "A3-167-fr",
+      "A3-168-fr",
+      "A3-169-fr",
+      "A3-170-fr",
+      "A3-171-fr",
+      "A3-172-fr",
+      "A3-173-fr",
+      "A3-174-fr",
+      "A3-175-fr",
+      "A3-176-fr",
+      "A3-177-fr",
+      "A3-178-fr",
+      "A3-179-fr",
+      "A3-180-fr",
+      "A3-181-fr",
+      "A3-182-fr",
+      "A3-183-fr",
+      "A3-184-fr",
+      "A3-185-fr",
+      "A3-186-fr",
+      "A3-187-fr",
+      "A3-188-fr",
+      "A3-189-fr",
+      "A3-190-fr",
+      "A3-191-fr",
+      "A3-192-fr",
+      "A3-193-fr",
+      "A3-194-fr",
+      "A3-195-fr",
+      "A3-196-fr",
+      "A3-197-fr",
+      "A3-198-fr",
+      "A3-199-fr",
+      "A3-200-fr",
+      "A3-201-fr",
+      "A3-202-fr",
+      "A3-203-fr",
+      "A3-204-fr",
+      "A3-205-fr",
+      "A3-206-fr",
+      "A3-207-fr",
+      "A3-208-fr",
+      "A3-209-fr",
+      "A3-210-fr",
+      "A3-211-fr",
+      "A3-212-fr",
+      "A3-213-fr",
+      "A3-214-fr",
+      "A3-215-fr",
+      "A3-216-fr",
+      "A3-217-fr",
+      "A3-218-fr",
+      "A3-219-fr",
+      "A3-220-fr",
+      "A3-221-fr",
+      "A3-222-fr",
+      "A3-223-fr",
+      "A3-224-fr",
+      "A3-225-fr",
+      "A3-226-fr",
+      "A3-227-fr",
+      "A3-228-fr",
+      "A3-229-fr",
+      "A3-230-fr",
+      "A3-231-fr",
+      "A3-232-fr",
+      "A3-233-fr",
+      "A3-234-fr",
+      "A3-235-fr",
+      "A3-236-fr",
+      "A3-237-fr",
+      "A3-238-fr",
+      "A3-239-fr"
+    ]
+  },
+  "cards": [
+    {
+      "id": "A3-001-fr",
+      "localId": "001",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Noeunoeuf",
+      "rarity": "Un Diamant",
+      "dexId": 102,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/001/high.png",
+      "externalIds": {
+        "tcgdex": "A3-001"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "HYOGONOSUKE"
+      }
+    },
+    {
+      "id": "A3-002-fr",
+      "localId": "002",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Noadkokod'Alola",
+      "rarity": "Trois Diamants",
+      "dexId": 103,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/002/high.png",
+      "externalIds": {
+        "tcgdex": "A3-002"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Anesaki Dynamic"
+      }
+    },
+    {
+      "id": "A3-003-fr",
+      "localId": "003",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Arakdo",
+      "rarity": "Un Diamant",
+      "dexId": 283,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/003/high.png",
+      "externalIds": {
+        "tcgdex": "A3-003"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Miki Tanaka"
+      }
+    },
+    {
+      "id": "A3-004-fr",
+      "localId": "004",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Maskadra",
+      "rarity": "Deux Diamants",
+      "dexId": 284,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/004/high.png",
+      "externalIds": {
+        "tcgdex": "A3-004"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Kanako Eo"
+      }
+    },
+    {
+      "id": "A3-005-fr",
+      "localId": "005",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Maracachi",
+      "rarity": "Un Diamant",
+      "dexId": 556,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/005/high.png",
+      "externalIds": {
+        "tcgdex": "A3-005"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "A3-006-fr",
+      "localId": "006",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Carabing",
+      "rarity": "Un Diamant",
+      "dexId": 588,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/006/high.png",
+      "externalIds": {
+        "tcgdex": "A3-006"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "OOYAMA"
+      }
+    },
+    {
+      "id": "A3-007-fr",
+      "localId": "007",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Brocélôme",
+      "rarity": "Un Diamant",
+      "dexId": 708,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/007/high.png",
+      "externalIds": {
+        "tcgdex": "A3-007"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "miki kudo"
+      }
+    },
+    {
+      "id": "A3-008-fr",
+      "localId": "008",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Desséliande",
+      "rarity": "Deux Diamants",
+      "dexId": 709,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/008/high.png",
+      "externalIds": {
+        "tcgdex": "A3-008"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "A3-009-fr",
+      "localId": "009",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Brindibou",
+      "rarity": "Un Diamant",
+      "dexId": 722,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/009/high.png",
+      "externalIds": {
+        "tcgdex": "A3-009"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Megumi Mizutani"
+      }
+    },
+    {
+      "id": "A3-010-fr",
+      "localId": "010",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Brindibou",
+      "rarity": "Un Diamant",
+      "dexId": 722,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/010/high.png",
+      "externalIds": {
+        "tcgdex": "A3-010"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Saya Tsuruta"
+      }
+    },
+    {
+      "id": "A3-011-fr",
+      "localId": "011",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Efflèche",
+      "rarity": "Deux Diamants",
+      "dexId": 723,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/011/high.png",
+      "externalIds": {
+        "tcgdex": "A3-011"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Mizue"
+      }
+    },
+    {
+      "id": "A3-012-fr",
+      "localId": "012",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Archéduc-ex",
+      "rarity": "Quatre Diamants",
+      "dexId": 724,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/012/high.png",
+      "externalIds": {
+        "tcgdex": "A3-012"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "PLANETA CG Works"
+      }
+    },
+    {
+      "id": "A3-013-fr",
+      "localId": "013",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Larvibule",
+      "rarity": "Un Diamant",
+      "dexId": 736,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/013/high.png",
+      "externalIds": {
+        "tcgdex": "A3-013"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Yuka Morii"
+      }
+    },
+    {
+      "id": "A3-014-fr",
+      "localId": "014",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Mimantis",
+      "rarity": "Un Diamant",
+      "dexId": 753,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/014/high.png",
+      "externalIds": {
+        "tcgdex": "A3-014"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "A3-015-fr",
+      "localId": "015",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Floramantis",
+      "rarity": "Deux Diamants",
+      "dexId": 754,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/015/high.png",
+      "externalIds": {
+        "tcgdex": "A3-015"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "AKIRA EGAWA"
+      }
+    },
+    {
+      "id": "A3-016-fr",
+      "localId": "016",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Spododo",
+      "rarity": "Un Diamant",
+      "dexId": 755,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/016/high.png",
+      "externalIds": {
+        "tcgdex": "A3-016"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "You Iribi"
+      }
+    },
+    {
+      "id": "A3-017-fr",
+      "localId": "017",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Lampignon",
+      "rarity": "Deux Diamants",
+      "dexId": 756,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/017/high.png",
+      "externalIds": {
+        "tcgdex": "A3-017"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Suwama Chiaki"
+      }
+    },
+    {
+      "id": "A3-018-fr",
+      "localId": "018",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Croquine",
+      "rarity": "Un Diamant",
+      "dexId": 761,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/018/high.png",
+      "externalIds": {
+        "tcgdex": "A3-018"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Akira Komayama"
+      }
+    },
+    {
+      "id": "A3-019-fr",
+      "localId": "019",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Candine",
+      "rarity": "Deux Diamants",
+      "dexId": 762,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/019/high.png",
+      "externalIds": {
+        "tcgdex": "A3-019"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Mizue"
+      }
+    },
+    {
+      "id": "A3-020-fr",
+      "localId": "020",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Sucreine",
+      "rarity": "Trois Diamants",
+      "dexId": 763,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/020/high.png",
+      "externalIds": {
+        "tcgdex": "A3-020"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Hasuno"
+      }
+    },
+    {
+      "id": "A3-021-fr",
+      "localId": "021",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Sovkipou",
+      "rarity": "Un Diamant",
+      "dexId": 767,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/021/high.png",
+      "externalIds": {
+        "tcgdex": "A3-021"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "A3-022-fr",
+      "localId": "022",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Sarmuraï",
+      "rarity": "Trois Diamants",
+      "dexId": 768,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/022/high.png",
+      "externalIds": {
+        "tcgdex": "A3-022"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "A3-023-fr",
+      "localId": "023",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Sinistrail-ex",
+      "rarity": "Quatre Diamants",
+      "dexId": 781,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/023/high.png",
+      "externalIds": {
+        "tcgdex": "A3-023"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "PLANETA Tsuji"
+      }
+    },
+    {
+      "id": "A3-024-fr",
+      "localId": "024",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Tokotoro",
+      "rarity": "Trois Diamants",
+      "dexId": 787,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/024/high.png",
+      "externalIds": {
+        "tcgdex": "A3-024"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Satoshi Shirai"
+      }
+    },
+    {
+      "id": "A3-025-fr",
+      "localId": "025",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Caninos",
+      "rarity": "Un Diamant",
+      "dexId": 58,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/025/high.png",
+      "externalIds": {
+        "tcgdex": "A3-025"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    },
+    {
+      "id": "A3-026-fr",
+      "localId": "026",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Arcanin",
+      "rarity": "Deux Diamants",
+      "dexId": 59,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/026/high.png",
+      "externalIds": {
+        "tcgdex": "A3-026"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "match"
+      }
+    },
+    {
+      "id": "A3-027-fr",
+      "localId": "027",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Ossatueurd'Alola",
+      "rarity": "Deux Diamants",
+      "dexId": 105,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/027/high.png",
+      "externalIds": {
+        "tcgdex": "A3-027"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "miki kudo"
+      }
+    },
+    {
+      "id": "A3-028-fr",
+      "localId": "028",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Braisillon",
+      "rarity": "Un Diamant",
+      "dexId": 662,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/028/high.png",
+      "externalIds": {
+        "tcgdex": "A3-028"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Mina Nakai"
+      }
+    },
+    {
+      "id": "A3-029-fr",
+      "localId": "029",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Flambusard",
+      "rarity": "Trois Diamants",
+      "dexId": 663,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/029/high.png",
+      "externalIds": {
+        "tcgdex": "A3-029"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "A3-030-fr",
+      "localId": "030",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Flamiaou",
+      "rarity": "Un Diamant",
+      "dexId": 725,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/030/high.png",
+      "externalIds": {
+        "tcgdex": "A3-030"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Akira Komayama"
+      }
+    },
+    {
+      "id": "A3-031-fr",
+      "localId": "031",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Flamiaou",
+      "rarity": "Un Diamant",
+      "dexId": 725,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/031/high.png",
+      "externalIds": {
+        "tcgdex": "A3-031"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "sui"
+      }
+    },
+    {
+      "id": "A3-032-fr",
+      "localId": "032",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Matoufeu",
+      "rarity": "Deux Diamants",
+      "dexId": 726,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/032/high.png",
+      "externalIds": {
+        "tcgdex": "A3-032"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "tetsuya koizumi"
+      }
+    },
+    {
+      "id": "A3-033-fr",
+      "localId": "033",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Félinferno-ex",
+      "rarity": "Quatre Diamants",
+      "dexId": 727,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/033/high.png",
+      "externalIds": {
+        "tcgdex": "A3-033"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "PLANETA CG Works"
+      }
+    },
+    {
+      "id": "A3-034-fr",
+      "localId": "034",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Plumeline",
+      "rarity": "Deux Diamants",
+      "dexId": 741,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/034/high.png",
+      "externalIds": {
+        "tcgdex": "A3-034"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Jerky"
+      }
+    },
+    {
+      "id": "A3-035-fr",
+      "localId": "035",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Tritox",
+      "rarity": "Un Diamant",
+      "dexId": 757,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/035/high.png",
+      "externalIds": {
+        "tcgdex": "A3-035"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Yukiko Baba"
+      }
+    },
+    {
+      "id": "A3-036-fr",
+      "localId": "036",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Malamandre",
+      "rarity": "Un Diamant",
+      "dexId": 758,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/036/high.png",
+      "externalIds": {
+        "tcgdex": "A3-036"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Naoki Saito"
+      }
+    },
+    {
+      "id": "A3-037-fr",
+      "localId": "037",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Boumata",
+      "rarity": "Trois Diamants",
+      "dexId": 776,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/037/high.png",
+      "externalIds": {
+        "tcgdex": "A3-037"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "A3-038-fr",
+      "localId": "038",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Sabeletted'Alola",
+      "rarity": "Un Diamant",
+      "dexId": 27,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/038/high.png",
+      "externalIds": {
+        "tcgdex": "A3-038"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "ryoma uratsuka"
+      }
+    },
+    {
+      "id": "A3-039-fr",
+      "localId": "039",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Sablaireaud'Alola",
+      "rarity": "Deux Diamants",
+      "dexId": 28,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/039/high.png",
+      "externalIds": {
+        "tcgdex": "A3-039"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Hasuno"
+      }
+    },
+    {
+      "id": "A3-040-fr",
+      "localId": "040",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Goupixd'Alola",
+      "rarity": "Un Diamant",
+      "dexId": 37,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/040/high.png",
+      "externalIds": {
+        "tcgdex": "A3-040"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "You Iribi"
+      }
+    },
+    {
+      "id": "A3-041-fr",
+      "localId": "041",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Feunardd'Alola",
+      "rarity": "Trois Diamants",
+      "dexId": 38,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/041/high.png",
+      "externalIds": {
+        "tcgdex": "A3-041"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Eri Yamaki"
+      }
+    },
+    {
+      "id": "A3-042-fr",
+      "localId": "042",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Kokiyas",
+      "rarity": "Un Diamant",
+      "dexId": 90,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/042/high.png",
+      "externalIds": {
+        "tcgdex": "A3-042"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "A3-043-fr",
+      "localId": "043",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Crustabri",
+      "rarity": "Deux Diamants",
+      "dexId": 91,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/043/high.png",
+      "externalIds": {
+        "tcgdex": "A3-043"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "A3-044-fr",
+      "localId": "044",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Lokhlass",
+      "rarity": "Deux Diamants",
+      "dexId": 131,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/044/high.png",
+      "externalIds": {
+        "tcgdex": "A3-044"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Hitoshi Ariga"
+      }
+    },
+    {
+      "id": "A3-045-fr",
+      "localId": "045",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Otaquin",
+      "rarity": "Un Diamant",
+      "dexId": 728,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/045/high.png",
+      "externalIds": {
+        "tcgdex": "A3-045"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Kanami Ogata"
+      }
+    },
+    {
+      "id": "A3-046-fr",
+      "localId": "046",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Otaquin",
+      "rarity": "Un Diamant",
+      "dexId": 728,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/046/high.png",
+      "externalIds": {
+        "tcgdex": "A3-046"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "A3-047-fr",
+      "localId": "047",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Otarlette",
+      "rarity": "Deux Diamants",
+      "dexId": 729,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/047/high.png",
+      "externalIds": {
+        "tcgdex": "A3-047"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Saya Tsuruta"
+      }
+    },
+    {
+      "id": "A3-048-fr",
+      "localId": "048",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Oratoria",
+      "rarity": "Trois Diamants",
+      "dexId": 730,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/048/high.png",
+      "externalIds": {
+        "tcgdex": "A3-048"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "A3-049-fr",
+      "localId": "049",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Crabominable-ex",
+      "rarity": "Quatre Diamants",
+      "dexId": 740,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/049/high.png",
+      "externalIds": {
+        "tcgdex": "A3-049"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "PLANETA CG Works"
+      }
+    },
+    {
+      "id": "A3-050-fr",
+      "localId": "050",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Froussardine",
+      "rarity": "Un Diamant",
+      "dexId": 746,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/050/high.png",
+      "externalIds": {
+        "tcgdex": "A3-050"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "A3-051-fr",
+      "localId": "051",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Froussardine-ex",
+      "rarity": "Quatre Diamants",
+      "dexId": 746,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/051/high.png",
+      "externalIds": {
+        "tcgdex": "A3-051"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "PLANETA CG Works"
+      }
+    },
+    {
+      "id": "A3-052-fr",
+      "localId": "052",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Araqua",
+      "rarity": "Un Diamant",
+      "dexId": 751,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/052/high.png",
+      "externalIds": {
+        "tcgdex": "A3-052"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "A3-053-fr",
+      "localId": "053",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Tarenbulle",
+      "rarity": "Deux Diamants",
+      "dexId": 752,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/053/high.png",
+      "externalIds": {
+        "tcgdex": "A3-053"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "kodama"
+      }
+    },
+    {
+      "id": "A3-054-fr",
+      "localId": "054",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Concombaffe",
+      "rarity": "Un Diamant",
+      "dexId": 771,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/054/high.png",
+      "externalIds": {
+        "tcgdex": "A3-054"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "You Iribi"
+      }
+    },
+    {
+      "id": "A3-055-fr",
+      "localId": "055",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Denticrisse",
+      "rarity": "Un Diamant",
+      "dexId": 779,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/055/high.png",
+      "externalIds": {
+        "tcgdex": "A3-055"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "A3-056-fr",
+      "localId": "056",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Tokopisco",
+      "rarity": "Trois Diamants",
+      "dexId": 788,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/056/high.png",
+      "externalIds": {
+        "tcgdex": "A3-056"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "chibi"
+      }
+    },
+    {
+      "id": "A3-057-fr",
+      "localId": "057",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Pikachu",
+      "rarity": "Un Diamant",
+      "dexId": 25,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/057/high.png",
+      "externalIds": {
+        "tcgdex": "A3-057"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    },
+    {
+      "id": "A3-058-fr",
+      "localId": "058",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Raichud'Alola-ex",
+      "rarity": "Quatre Diamants",
+      "dexId": 26,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/058/high.png",
+      "externalIds": {
+        "tcgdex": "A3-058"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "PLANETA CG Works"
+      }
+    },
+    {
+      "id": "A3-059-fr",
+      "localId": "059",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Racailloud'Alola",
+      "rarity": "Un Diamant",
+      "dexId": 74,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/059/high.png",
+      "externalIds": {
+        "tcgdex": "A3-059"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Hitoshi Ariga"
+      }
+    },
+    {
+      "id": "A3-060-fr",
+      "localId": "060",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Gravalanchd'Alola",
+      "rarity": "Deux Diamants",
+      "dexId": 75,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/060/high.png",
+      "externalIds": {
+        "tcgdex": "A3-060"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "match"
+      }
+    },
+    {
+      "id": "A3-061-fr",
+      "localId": "061",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Grolemd'Alola",
+      "rarity": "Trois Diamants",
+      "dexId": 76,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/061/high.png",
+      "externalIds": {
+        "tcgdex": "A3-061"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "kawayoo"
+      }
+    },
+    {
+      "id": "A3-062-fr",
+      "localId": "062",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Galvaran",
+      "rarity": "Un Diamant",
+      "dexId": 694,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/062/high.png",
+      "externalIds": {
+        "tcgdex": "A3-062"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "0313"
+      }
+    },
+    {
+      "id": "A3-063-fr",
+      "localId": "063",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Iguolta",
+      "rarity": "Un Diamant",
+      "dexId": 695,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/063/high.png",
+      "externalIds": {
+        "tcgdex": "A3-063"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "A3-064-fr",
+      "localId": "064",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Chrysapile",
+      "rarity": "Deux Diamants",
+      "dexId": 737,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/064/high.png",
+      "externalIds": {
+        "tcgdex": "A3-064"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Naoki Saito"
+      }
+    },
+    {
+      "id": "A3-065-fr",
+      "localId": "065",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Lucanon",
+      "rarity": "Trois Diamants",
+      "dexId": 738,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/065/high.png",
+      "externalIds": {
+        "tcgdex": "A3-065"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Hitoshi Ariga"
+      }
+    },
+    {
+      "id": "A3-066-fr",
+      "localId": "066",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Plumeline",
+      "rarity": "Trois Diamants",
+      "dexId": 741,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/066/high.png",
+      "externalIds": {
+        "tcgdex": "A3-066"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Jerky"
+      }
+    },
+    {
+      "id": "A3-067-fr",
+      "localId": "067",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Togedemaru",
+      "rarity": "Un Diamant",
+      "dexId": 777,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/067/high.png",
+      "externalIds": {
+        "tcgdex": "A3-067"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Misa Tsutsui"
+      }
+    },
+    {
+      "id": "A3-068-fr",
+      "localId": "068",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Tokorico",
+      "rarity": "Trois Diamants",
+      "dexId": 785,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/068/high.png",
+      "externalIds": {
+        "tcgdex": "A3-068"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "kirisAki"
+      }
+    },
+    {
+      "id": "A3-069-fr",
+      "localId": "069",
+      "setId": "A3",
+      "language": "fr",
+      "name": "M. Mime",
+      "rarity": "Deux Diamants",
+      "dexId": 122,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/069/high.png",
+      "externalIds": {
+        "tcgdex": "A3-069"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Yukihiro Tada"
+      }
+    },
+    {
+      "id": "A3-070-fr",
+      "localId": "070",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Ténéfix",
+      "rarity": "Deux Diamants",
+      "dexId": 302,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/070/high.png",
+      "externalIds": {
+        "tcgdex": "A3-070"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Aya Kusube"
+      }
+    },
+    {
+      "id": "A3-071-fr",
+      "localId": "071",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Spoink",
+      "rarity": "Un Diamant",
+      "dexId": 325,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/071/high.png",
+      "externalIds": {
+        "tcgdex": "A3-071"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Sekio"
+      }
+    },
+    {
+      "id": "A3-072-fr",
+      "localId": "072",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Groret",
+      "rarity": "Deux Diamants",
+      "dexId": 326,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/072/high.png",
+      "externalIds": {
+        "tcgdex": "A3-072"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Yukiko Baba"
+      }
+    },
+    {
+      "id": "A3-073-fr",
+      "localId": "073",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Séléroc",
+      "rarity": "Un Diamant",
+      "dexId": 337,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/073/high.png",
+      "externalIds": {
+        "tcgdex": "A3-073"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Hisao Nakamura"
+      }
+    },
+    {
+      "id": "A3-074-fr",
+      "localId": "074",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Polichombr",
+      "rarity": "Un Diamant",
+      "dexId": 353,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/074/high.png",
+      "externalIds": {
+        "tcgdex": "A3-074"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Kyoko Umemoto"
+      }
+    },
+    {
+      "id": "A3-075-fr",
+      "localId": "075",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Branette",
+      "rarity": "Un Diamant",
+      "dexId": 354,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/075/high.png",
+      "externalIds": {
+        "tcgdex": "A3-075"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Aya Kusube"
+      }
+    },
+    {
+      "id": "A3-076-fr",
+      "localId": "076",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Plumeline",
+      "rarity": "Deux Diamants",
+      "dexId": 741,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/076/high.png",
+      "externalIds": {
+        "tcgdex": "A3-076"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Jerky"
+      }
+    },
+    {
+      "id": "A3-077-fr",
+      "localId": "077",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Plumeline",
+      "rarity": "Deux Diamants",
+      "dexId": 741,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/077/high.png",
+      "externalIds": {
+        "tcgdex": "A3-077"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Jerky"
+      }
+    },
+    {
+      "id": "A3-078-fr",
+      "localId": "078",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Bombydou",
+      "rarity": "Un Diamant",
+      "dexId": 742,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/078/high.png",
+      "externalIds": {
+        "tcgdex": "A3-078"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Hitoshi Ariga"
+      }
+    },
+    {
+      "id": "A3-079-fr",
+      "localId": "079",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Rubombelle",
+      "rarity": "Un Diamant",
+      "dexId": 743,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/079/high.png",
+      "externalIds": {
+        "tcgdex": "A3-079"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Megumi Mizutani"
+      }
+    },
+    {
+      "id": "A3-080-fr",
+      "localId": "080",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Guérilande",
+      "rarity": "Trois Diamants",
+      "dexId": 764,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/080/high.png",
+      "externalIds": {
+        "tcgdex": "A3-080"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Sanosuke Sakuma"
+      }
+    },
+    {
+      "id": "A3-081-fr",
+      "localId": "081",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Bacabouh",
+      "rarity": "Un Diamant",
+      "dexId": 769,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/081/high.png",
+      "externalIds": {
+        "tcgdex": "A3-081"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Akira Komayama"
+      }
+    },
+    {
+      "id": "A3-082-fr",
+      "localId": "082",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Trépassable",
+      "rarity": "Trois Diamants",
+      "dexId": 770,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/082/high.png",
+      "externalIds": {
+        "tcgdex": "A3-082"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "OOYAMA"
+      }
+    },
+    {
+      "id": "A3-083-fr",
+      "localId": "083",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Mimiqui",
+      "rarity": "Un Diamant",
+      "dexId": 778,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/083/high.png",
+      "externalIds": {
+        "tcgdex": "A3-083"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "HYOGONOSUKE"
+      }
+    },
+    {
+      "id": "A3-084-fr",
+      "localId": "084",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Tokopiyon",
+      "rarity": "Trois Diamants",
+      "dexId": 786,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/084/high.png",
+      "externalIds": {
+        "tcgdex": "A3-084"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Misa Tsutsui"
+      }
+    },
+    {
+      "id": "A3-085-fr",
+      "localId": "085",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Cosmog",
+      "rarity": "Un Diamant",
+      "dexId": 789,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/085/high.png",
+      "externalIds": {
+        "tcgdex": "A3-085"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "sui"
+      }
+    },
+    {
+      "id": "A3-086-fr",
+      "localId": "086",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Cosmovum",
+      "rarity": "Deux Diamants",
+      "dexId": 790,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/086/high.png",
+      "externalIds": {
+        "tcgdex": "A3-086"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Aya Kusube"
+      }
+    },
+    {
+      "id": "A3-087-fr",
+      "localId": "087",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Lunala-ex",
+      "rarity": "Quatre Diamants",
+      "dexId": 792,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/087/high.png",
+      "externalIds": {
+        "tcgdex": "A3-087"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "PLANETA CG Works"
+      }
+    },
+    {
+      "id": "A3-088-fr",
+      "localId": "088",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Necrozma",
+      "rarity": "Trois Diamants",
+      "dexId": 800,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/088/high.png",
+      "externalIds": {
+        "tcgdex": "A3-088"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "A3-089-fr",
+      "localId": "089",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Osselait",
+      "rarity": "Un Diamant",
+      "dexId": 104,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/089/high.png",
+      "externalIds": {
+        "tcgdex": "A3-089"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "kawayoo"
+      }
+    },
+    {
+      "id": "A3-090-fr",
+      "localId": "090",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Makuhita",
+      "rarity": "Un Diamant",
+      "dexId": 296,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/090/high.png",
+      "externalIds": {
+        "tcgdex": "A3-090"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Mina Nakai"
+      }
+    },
+    {
+      "id": "A3-091-fr",
+      "localId": "091",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Hariyama",
+      "rarity": "Deux Diamants",
+      "dexId": 297,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/091/high.png",
+      "externalIds": {
+        "tcgdex": "A3-091"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Miki Tanaka"
+      }
+    },
+    {
+      "id": "A3-092-fr",
+      "localId": "092",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Solaroc",
+      "rarity": "Un Diamant",
+      "dexId": 338,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/092/high.png",
+      "externalIds": {
+        "tcgdex": "A3-092"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Kyoko Umemoto"
+      }
+    },
+    {
+      "id": "A3-093-fr",
+      "localId": "093",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Rototaupe",
+      "rarity": "Un Diamant",
+      "dexId": 529,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/093/high.png",
+      "externalIds": {
+        "tcgdex": "A3-093"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Tomokazu Komiya"
+      }
+    },
+    {
+      "id": "A3-094-fr",
+      "localId": "094",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Charpenti",
+      "rarity": "Un Diamant",
+      "dexId": 532,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/094/high.png",
+      "externalIds": {
+        "tcgdex": "A3-094"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Mizue"
+      }
+    },
+    {
+      "id": "A3-095-fr",
+      "localId": "095",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Ouvrifier",
+      "rarity": "Deux Diamants",
+      "dexId": 533,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/095/high.png",
+      "externalIds": {
+        "tcgdex": "A3-095"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Naoki Saito"
+      }
+    },
+    {
+      "id": "A3-096-fr",
+      "localId": "096",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Bétochef",
+      "rarity": "Trois Diamants",
+      "dexId": 534,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/096/high.png",
+      "externalIds": {
+        "tcgdex": "A3-096"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "kawayoo"
+      }
+    },
+    {
+      "id": "A3-097-fr",
+      "localId": "097",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Crabagarre",
+      "rarity": "Un Diamant",
+      "dexId": 739,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/097/high.png",
+      "externalIds": {
+        "tcgdex": "A3-097"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "kirisAki"
+      }
+    },
+    {
+      "id": "A3-098-fr",
+      "localId": "098",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Rocabot",
+      "rarity": "Un Diamant",
+      "dexId": 744,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/098/high.png",
+      "externalIds": {
+        "tcgdex": "A3-098"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Oswaldo KATO"
+      }
+    },
+    {
+      "id": "A3-099-fr",
+      "localId": "099",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Rocabot",
+      "rarity": "Un Diamant",
+      "dexId": 744,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/099/high.png",
+      "externalIds": {
+        "tcgdex": "A3-099"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Oswaldo KATO"
+      }
+    },
+    {
+      "id": "A3-100-fr",
+      "localId": "100",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Lougaroc",
+      "rarity": "Trois Diamants",
+      "dexId": 745,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/100/high.png",
+      "externalIds": {
+        "tcgdex": "A3-100"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Atsushi Furusawa"
+      }
+    },
+    {
+      "id": "A3-101-fr",
+      "localId": "101",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Lougaroc",
+      "rarity": "Trois Diamants",
+      "dexId": 745,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/101/high.png",
+      "externalIds": {
+        "tcgdex": "A3-101"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "A3-102-fr",
+      "localId": "102",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Tiboudet",
+      "rarity": "Un Diamant",
+      "dexId": 749,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/102/high.png",
+      "externalIds": {
+        "tcgdex": "A3-102"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Saya Tsuruta"
+      }
+    },
+    {
+      "id": "A3-103-fr",
+      "localId": "103",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Bourrinos",
+      "rarity": "Deux Diamants",
+      "dexId": 750,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/103/high.png",
+      "externalIds": {
+        "tcgdex": "A3-103"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Takeshi Nakamura"
+      }
+    },
+    {
+      "id": "A3-104-fr",
+      "localId": "104",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Quartermac-ex",
+      "rarity": "Quatre Diamants",
+      "dexId": 766,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/104/high.png",
+      "externalIds": {
+        "tcgdex": "A3-104"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "PLANETA Tsuji"
+      }
+    },
+    {
+      "id": "A3-105-fr",
+      "localId": "105",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Météno",
+      "rarity": "Deux Diamants",
+      "dexId": 774,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/105/high.png",
+      "externalIds": {
+        "tcgdex": "A3-105"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Amelicart"
+      }
+    },
+    {
+      "id": "A3-106-fr",
+      "localId": "106",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Rattatad'Alola",
+      "rarity": "Un Diamant",
+      "dexId": 19,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/106/high.png",
+      "externalIds": {
+        "tcgdex": "A3-106"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "nagimiso"
+      }
+    },
+    {
+      "id": "A3-107-fr",
+      "localId": "107",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Rattatacd'Alola",
+      "rarity": "Deux Diamants",
+      "dexId": 20,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/107/high.png",
+      "externalIds": {
+        "tcgdex": "A3-107"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "nagimiso"
+      }
+    },
+    {
+      "id": "A3-108-fr",
+      "localId": "108",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Miaoussd'Alola",
+      "rarity": "Un Diamant",
+      "dexId": 52,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/108/high.png",
+      "externalIds": {
+        "tcgdex": "A3-108"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "sui"
+      }
+    },
+    {
+      "id": "A3-109-fr",
+      "localId": "109",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Persiand'Alola",
+      "rarity": "Trois Diamants",
+      "dexId": 53,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/109/high.png",
+      "externalIds": {
+        "tcgdex": "A3-109"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "kirisAki"
+      }
+    },
+    {
+      "id": "A3-110-fr",
+      "localId": "110",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Tadmorvd'Alola",
+      "rarity": "Un Diamant",
+      "dexId": 88,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/110/high.png",
+      "externalIds": {
+        "tcgdex": "A3-110"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Akira Komayama"
+      }
+    },
+    {
+      "id": "A3-111-fr",
+      "localId": "111",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Grotadmorvd'Alola-ex",
+      "rarity": "Quatre Diamants",
+      "dexId": 89,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/111/high.png",
+      "externalIds": {
+        "tcgdex": "A3-111"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "PLANETA CG Works"
+      }
+    },
+    {
+      "id": "A3-112-fr",
+      "localId": "112",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Absol",
+      "rarity": "Trois Diamants",
+      "dexId": 359,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/112/high.png",
+      "externalIds": {
+        "tcgdex": "A3-112"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Anesaki Dynamic"
+      }
+    },
+    {
+      "id": "A3-113-fr",
+      "localId": "113",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Miamiasme",
+      "rarity": "Un Diamant",
+      "dexId": 568,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/113/high.png",
+      "externalIds": {
+        "tcgdex": "A3-113"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Tomokazu Komiya"
+      }
+    },
+    {
+      "id": "A3-114-fr",
+      "localId": "114",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Miasmax",
+      "rarity": "Deux Diamants",
+      "dexId": 569,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/114/high.png",
+      "externalIds": {
+        "tcgdex": "A3-114"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "match"
+      }
+    },
+    {
+      "id": "A3-115-fr",
+      "localId": "115",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Vorastérie",
+      "rarity": "Un Diamant",
+      "dexId": 747,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/115/high.png",
+      "externalIds": {
+        "tcgdex": "A3-115"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Saya Tsuruta"
+      }
+    },
+    {
+      "id": "A3-116-fr",
+      "localId": "116",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Prédastérie",
+      "rarity": "Un Diamant",
+      "dexId": 748,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/116/high.png",
+      "externalIds": {
+        "tcgdex": "A3-116"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "chibi"
+      }
+    },
+    {
+      "id": "A3-117-fr",
+      "localId": "117",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Taupiqueurd'Alola",
+      "rarity": "Un Diamant",
+      "dexId": 50,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/117/high.png",
+      "externalIds": {
+        "tcgdex": "A3-117"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "Naoyo Kimura"
+      }
+    },
+    {
+      "id": "A3-118-fr",
+      "localId": "118",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Triopikeurd'Alola",
+      "rarity": "Un Diamant",
+      "dexId": 51,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/118/high.png",
+      "externalIds": {
+        "tcgdex": "A3-118"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "Yuka Morii"
+      }
+    },
+    {
+      "id": "A3-119-fr",
+      "localId": "119",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Minotaupe",
+      "rarity": "Deux Diamants",
+      "dexId": 530,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/119/high.png",
+      "externalIds": {
+        "tcgdex": "A3-119"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "SATOSHI NAKAI"
+      }
+    },
+    {
+      "id": "A3-120-fr",
+      "localId": "120",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Lançargot",
+      "rarity": "Deux Diamants",
+      "dexId": 589,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/120/high.png",
+      "externalIds": {
+        "tcgdex": "A3-120"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "Satoshi Shirai"
+      }
+    },
+    {
+      "id": "A3-121-fr",
+      "localId": "121",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Trousselin",
+      "rarity": "Trois Diamants",
+      "dexId": 707,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/121/high.png",
+      "externalIds": {
+        "tcgdex": "A3-121"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "A3-122-fr",
+      "localId": "122",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Solgaleo-ex",
+      "rarity": "Quatre Diamants",
+      "dexId": 791,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/122/high.png",
+      "externalIds": {
+        "tcgdex": "A3-122"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "PLANETA CG Works"
+      }
+    },
+    {
+      "id": "A3-123-fr",
+      "localId": "123",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Magearna",
+      "rarity": "Trois Diamants",
+      "dexId": 801,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/123/high.png",
+      "externalIds": {
+        "tcgdex": "A3-123"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "kawayoo"
+      }
+    },
+    {
+      "id": "A3-124-fr",
+      "localId": "124",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Draïeul",
+      "rarity": "Trois Diamants",
+      "dexId": 780,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/124/high.png",
+      "externalIds": {
+        "tcgdex": "A3-124"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Anesaki Dynamic"
+      }
+    },
+    {
+      "id": "A3-125-fr",
+      "localId": "125",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Bébécaille",
+      "rarity": "Un Diamant",
+      "dexId": 782,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/125/high.png",
+      "externalIds": {
+        "tcgdex": "A3-125"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Naoki Saito"
+      }
+    },
+    {
+      "id": "A3-126-fr",
+      "localId": "126",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Écaïd",
+      "rarity": "Deux Diamants",
+      "dexId": 783,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/126/high.png",
+      "externalIds": {
+        "tcgdex": "A3-126"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Ryuta Fuse"
+      }
+    },
+    {
+      "id": "A3-127-fr",
+      "localId": "127",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Ékaïser",
+      "rarity": "Trois Diamants",
+      "dexId": 784,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/127/high.png",
+      "externalIds": {
+        "tcgdex": "A3-127"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "hatachu"
+      }
+    },
+    {
+      "id": "A3-128-fr",
+      "localId": "128",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Tauros",
+      "rarity": "Deux Diamants",
+      "dexId": 128,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/128/high.png",
+      "externalIds": {
+        "tcgdex": "A3-128"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Kazumasa Yasukuni"
+      }
+    },
+    {
+      "id": "A3-129-fr",
+      "localId": "129",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Skitty",
+      "rarity": "Un Diamant",
+      "dexId": 300,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/129/high.png",
+      "externalIds": {
+        "tcgdex": "A3-129"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "A3-130-fr",
+      "localId": "130",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Delcatty",
+      "rarity": "Deux Diamants",
+      "dexId": 301,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/130/high.png",
+      "externalIds": {
+        "tcgdex": "A3-130"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "0313"
+      }
+    },
+    {
+      "id": "A3-131-fr",
+      "localId": "131",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Passerouge",
+      "rarity": "Un Diamant",
+      "dexId": 661,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/131/high.png",
+      "externalIds": {
+        "tcgdex": "A3-131"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "A3-132-fr",
+      "localId": "132",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Brutalibré",
+      "rarity": "Deux Diamants",
+      "dexId": 701,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/132/high.png",
+      "externalIds": {
+        "tcgdex": "A3-132"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "miki kudo"
+      }
+    },
+    {
+      "id": "A3-133-fr",
+      "localId": "133",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Picassaut",
+      "rarity": "Un Diamant",
+      "dexId": 731,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/133/high.png",
+      "externalIds": {
+        "tcgdex": "A3-133"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "A3-134-fr",
+      "localId": "134",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Piclairon",
+      "rarity": "Un Diamant",
+      "dexId": 732,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/134/high.png",
+      "externalIds": {
+        "tcgdex": "A3-134"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "A3-135-fr",
+      "localId": "135",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Bazoucan",
+      "rarity": "Deux Diamants",
+      "dexId": 733,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/135/high.png",
+      "externalIds": {
+        "tcgdex": "A3-135"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Megumi Mizutani"
+      }
+    },
+    {
+      "id": "A3-136-fr",
+      "localId": "136",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Manglouton",
+      "rarity": "Un Diamant",
+      "dexId": 734,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/136/high.png",
+      "externalIds": {
+        "tcgdex": "A3-136"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Shigenori Negishi"
+      }
+    },
+    {
+      "id": "A3-137-fr",
+      "localId": "137",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Argouste",
+      "rarity": "Un Diamant",
+      "dexId": 735,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/137/high.png",
+      "externalIds": {
+        "tcgdex": "A3-137"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Shigenori Negishi"
+      }
+    },
+    {
+      "id": "A3-138-fr",
+      "localId": "138",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Nounourson",
+      "rarity": "Un Diamant",
+      "dexId": 759,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/138/high.png",
+      "externalIds": {
+        "tcgdex": "A3-138"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Sanosuke Sakuma"
+      }
+    },
+    {
+      "id": "A3-139-fr",
+      "localId": "139",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Chelours",
+      "rarity": "Trois Diamants",
+      "dexId": 760,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/139/high.png",
+      "externalIds": {
+        "tcgdex": "A3-139"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "kirisAki"
+      }
+    },
+    {
+      "id": "A3-140-fr",
+      "localId": "140",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Gouroutan",
+      "rarity": "Trois Diamants",
+      "dexId": 765,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/140/high.png",
+      "externalIds": {
+        "tcgdex": "A3-140"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Naoki Saito"
+      }
+    },
+    {
+      "id": "A3-141-fr",
+      "localId": "141",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Dodoala",
+      "rarity": "Deux Diamants",
+      "dexId": 775,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/141/high.png",
+      "externalIds": {
+        "tcgdex": "A3-141"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "A3-142-fr",
+      "localId": "142",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Malasada Maxi",
+      "rarity": "Deux Diamants",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/142/high.png",
+      "externalIds": {
+        "tcgdex": "A3-142"
+      },
+      "meta": {
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "A3-143-fr",
+      "localId": "143",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Filet de Pêche",
+      "rarity": "Deux Diamants",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/143/high.png",
+      "externalIds": {
+        "tcgdex": "A3-143"
+      },
+      "meta": {
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "A3-144-fr",
+      "localId": "144",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Super Bonbon",
+      "rarity": "Deux Diamants",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/144/high.png",
+      "externalIds": {
+        "tcgdex": "A3-144"
+      },
+      "meta": {
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "A3-145-fr",
+      "localId": "145",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Motisma-Dex",
+      "rarity": "Deux Diamants",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/145/high.png",
+      "externalIds": {
+        "tcgdex": "A3-145"
+      },
+      "meta": {
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "A3-146-fr",
+      "localId": "146",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Pic Venin",
+      "rarity": "Deux Diamants",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/146/high.png",
+      "externalIds": {
+        "tcgdex": "A3-146"
+      },
+      "meta": {
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "A3-147-fr",
+      "localId": "147",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Cape Sylvestre",
+      "rarity": "Deux Diamants",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/147/high.png",
+      "externalIds": {
+        "tcgdex": "A3-147"
+      },
+      "meta": {
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "A3-148-fr",
+      "localId": "148",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Margie",
+      "rarity": "Deux Diamants",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/148/high.png",
+      "externalIds": {
+        "tcgdex": "A3-148"
+      },
+      "meta": {
+        "illustrator": "Susumu Maeya"
+      }
+    },
+    {
+      "id": "A3-149-fr",
+      "localId": "149",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Althéo",
+      "rarity": "Deux Diamants",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/149/high.png",
+      "externalIds": {
+        "tcgdex": "A3-149"
+      },
+      "meta": {
+        "illustrator": "Teeziro"
+      }
+    },
+    {
+      "id": "A3-150-fr",
+      "localId": "150",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Kiawe",
+      "rarity": "Deux Diamants",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/150/high.png",
+      "externalIds": {
+        "tcgdex": "A3-150"
+      },
+      "meta": {
+        "illustrator": "Hideki Ishikawa"
+      }
+    },
+    {
+      "id": "A3-151-fr",
+      "localId": "151",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Guzma",
+      "rarity": "Deux Diamants",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/151/high.png",
+      "externalIds": {
+        "tcgdex": "A3-151"
+      },
+      "meta": {
+        "illustrator": "GOSSAN"
+      }
+    },
+    {
+      "id": "A3-152-fr",
+      "localId": "152",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Néphie",
+      "rarity": "Deux Diamants",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/152/high.png",
+      "externalIds": {
+        "tcgdex": "A3-152"
+      },
+      "meta": {
+        "illustrator": "Yuu Nishida"
+      }
+    },
+    {
+      "id": "A3-153-fr",
+      "localId": "153",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Chrys",
+      "rarity": "Deux Diamants",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/153/high.png",
+      "externalIds": {
+        "tcgdex": "A3-153"
+      },
+      "meta": {
+        "illustrator": "Akira Komayama"
+      }
+    },
+    {
+      "id": "A3-154-fr",
+      "localId": "154",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Barbara",
+      "rarity": "Deux Diamants",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/154/high.png",
+      "externalIds": {
+        "tcgdex": "A3-154"
+      },
+      "meta": {
+        "illustrator": "En Morikura"
+      }
+    },
+    {
+      "id": "A3-155-fr",
+      "localId": "155",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Lilie",
+      "rarity": "Deux Diamants",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/155/high.png",
+      "externalIds": {
+        "tcgdex": "A3-155"
+      },
+      "meta": {
+        "illustrator": "hechima"
+      }
+    },
+    {
+      "id": "A3-156-fr",
+      "localId": "156",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Noadkokod'Alola",
+      "rarity": "Une Étoile",
+      "dexId": 103,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/156/high.png",
+      "externalIds": {
+        "tcgdex": "A3-156"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Saboteri"
+      }
+    },
+    {
+      "id": "A3-157-fr",
+      "localId": "157",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Spododo",
+      "rarity": "Une Étoile",
+      "dexId": 755,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/157/high.png",
+      "externalIds": {
+        "tcgdex": "A3-157"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "kamonabe"
+      }
+    },
+    {
+      "id": "A3-158-fr",
+      "localId": "158",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Sucreine",
+      "rarity": "Une Étoile",
+      "dexId": 763,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/158/high.png",
+      "externalIds": {
+        "tcgdex": "A3-158"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Ligton"
+      }
+    },
+    {
+      "id": "A3-159-fr",
+      "localId": "159",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Tokotoro",
+      "rarity": "Une Étoile",
+      "dexId": 787,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/159/high.png",
+      "externalIds": {
+        "tcgdex": "A3-159"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "OKACHEKE"
+      }
+    },
+    {
+      "id": "A3-160-fr",
+      "localId": "160",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Ossatueurd'Alola",
+      "rarity": "Une Étoile",
+      "dexId": 105,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/160/high.png",
+      "externalIds": {
+        "tcgdex": "A3-160"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Gemi"
+      }
+    },
+    {
+      "id": "A3-161-fr",
+      "localId": "161",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Boumata",
+      "rarity": "Une Étoile",
+      "dexId": 776,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/161/high.png",
+      "externalIds": {
+        "tcgdex": "A3-161"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "akagi"
+      }
+    },
+    {
+      "id": "A3-162-fr",
+      "localId": "162",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Goupixd'Alola",
+      "rarity": "Une Étoile",
+      "dexId": 37,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/162/high.png",
+      "externalIds": {
+        "tcgdex": "A3-162"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "tono"
+      }
+    },
+    {
+      "id": "A3-163-fr",
+      "localId": "163",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Concombaffe",
+      "rarity": "Une Étoile",
+      "dexId": 771,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/163/high.png",
+      "externalIds": {
+        "tcgdex": "A3-163"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Toshinao Aoki"
+      }
+    },
+    {
+      "id": "A3-164-fr",
+      "localId": "164",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Tokopisco",
+      "rarity": "Une Étoile",
+      "dexId": 788,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/164/high.png",
+      "externalIds": {
+        "tcgdex": "A3-164"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "OKACHEKE"
+      }
+    },
+    {
+      "id": "A3-165-fr",
+      "localId": "165",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Plumeline",
+      "rarity": "Une Étoile",
+      "dexId": 741,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/165/high.png",
+      "externalIds": {
+        "tcgdex": "A3-165"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "USGMEN"
+      }
+    },
+    {
+      "id": "A3-166-fr",
+      "localId": "166",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Tokorico",
+      "rarity": "Une Étoile",
+      "dexId": 785,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/166/high.png",
+      "externalIds": {
+        "tcgdex": "A3-166"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "OKACHEKE"
+      }
+    },
+    {
+      "id": "A3-167-fr",
+      "localId": "167",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Bombydou",
+      "rarity": "Une Étoile",
+      "dexId": 742,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/167/high.png",
+      "externalIds": {
+        "tcgdex": "A3-167"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "kamonabe"
+      }
+    },
+    {
+      "id": "A3-168-fr",
+      "localId": "168",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Guérilande",
+      "rarity": "Une Étoile",
+      "dexId": 764,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/168/high.png",
+      "externalIds": {
+        "tcgdex": "A3-168"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "mashu"
+      }
+    },
+    {
+      "id": "A3-169-fr",
+      "localId": "169",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Bacabouh",
+      "rarity": "Une Étoile",
+      "dexId": 769,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/169/high.png",
+      "externalIds": {
+        "tcgdex": "A3-169"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Yukihiro Tada"
+      }
+    },
+    {
+      "id": "A3-170-fr",
+      "localId": "170",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Tokopiyon",
+      "rarity": "Une Étoile",
+      "dexId": 786,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/170/high.png",
+      "externalIds": {
+        "tcgdex": "A3-170"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "OKACHEKE"
+      }
+    },
+    {
+      "id": "A3-171-fr",
+      "localId": "171",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Cosmog",
+      "rarity": "Une Étoile",
+      "dexId": 789,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/171/high.png",
+      "externalIds": {
+        "tcgdex": "A3-171"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "Yoko Hishida"
+      }
+    },
+    {
+      "id": "A3-172-fr",
+      "localId": "172",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Rocabot",
+      "rarity": "Une Étoile",
+      "dexId": 744,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/172/high.png",
+      "externalIds": {
+        "tcgdex": "A3-172"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "mele"
+      }
+    },
+    {
+      "id": "A3-173-fr",
+      "localId": "173",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Bourrinos",
+      "rarity": "Une Étoile",
+      "dexId": 750,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/173/high.png",
+      "externalIds": {
+        "tcgdex": "A3-173"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Teeziro"
+      }
+    },
+    {
+      "id": "A3-174-fr",
+      "localId": "174",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Météno",
+      "rarity": "Une Étoile",
+      "dexId": 774,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/174/high.png",
+      "externalIds": {
+        "tcgdex": "A3-174"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "imoniii"
+      }
+    },
+    {
+      "id": "A3-175-fr",
+      "localId": "175",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Magearna",
+      "rarity": "Une Étoile",
+      "dexId": 801,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/175/high.png",
+      "externalIds": {
+        "tcgdex": "A3-175"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "Kuroimori"
+      }
+    },
+    {
+      "id": "A3-176-fr",
+      "localId": "176",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Draïeul",
+      "rarity": "Une Étoile",
+      "dexId": 780,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/176/high.png",
+      "externalIds": {
+        "tcgdex": "A3-176"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Shinji Kanda"
+      }
+    },
+    {
+      "id": "A3-177-fr",
+      "localId": "177",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Picassaut",
+      "rarity": "Une Étoile",
+      "dexId": 731,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/177/high.png",
+      "externalIds": {
+        "tcgdex": "A3-177"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Narumi Sato"
+      }
+    },
+    {
+      "id": "A3-178-fr",
+      "localId": "178",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Chelours",
+      "rarity": "Une Étoile",
+      "dexId": 760,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/178/high.png",
+      "externalIds": {
+        "tcgdex": "A3-178"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Tomowaka"
+      }
+    },
+    {
+      "id": "A3-179-fr",
+      "localId": "179",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Dodoala",
+      "rarity": "Une Étoile",
+      "dexId": 775,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/179/high.png",
+      "externalIds": {
+        "tcgdex": "A3-179"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "GOTO minori"
+      }
+    },
+    {
+      "id": "A3-180-fr",
+      "localId": "180",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Archéduc-ex",
+      "rarity": "Deux Étoiles",
+      "dexId": 724,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/180/high.png",
+      "externalIds": {
+        "tcgdex": "A3-180"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "PLANETA CG Works"
+      }
+    },
+    {
+      "id": "A3-181-fr",
+      "localId": "181",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Sinistrail-ex",
+      "rarity": "Deux Étoiles",
+      "dexId": 781,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/181/high.png",
+      "externalIds": {
+        "tcgdex": "A3-181"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "PLANETA Tsuji"
+      }
+    },
+    {
+      "id": "A3-182-fr",
+      "localId": "182",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Félinferno-ex",
+      "rarity": "Deux Étoiles",
+      "dexId": 727,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/182/high.png",
+      "externalIds": {
+        "tcgdex": "A3-182"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "PLANETA Tsuji"
+      }
+    },
+    {
+      "id": "A3-183-fr",
+      "localId": "183",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Crabominable-ex",
+      "rarity": "Deux Étoiles",
+      "dexId": 740,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/183/high.png",
+      "externalIds": {
+        "tcgdex": "A3-183"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "PLANETA CG Works"
+      }
+    },
+    {
+      "id": "A3-184-fr",
+      "localId": "184",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Froussardine-ex",
+      "rarity": "Deux Étoiles",
+      "dexId": 746,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/184/high.png",
+      "externalIds": {
+        "tcgdex": "A3-184"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "PLANETA CG Works"
+      }
+    },
+    {
+      "id": "A3-185-fr",
+      "localId": "185",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Raichud'Alola-ex",
+      "rarity": "Deux Étoiles",
+      "dexId": 26,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/185/high.png",
+      "externalIds": {
+        "tcgdex": "A3-185"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "PLANETA CG Works"
+      }
+    },
+    {
+      "id": "A3-186-fr",
+      "localId": "186",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Lunala-ex",
+      "rarity": "Deux Étoiles",
+      "dexId": 792,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/186/high.png",
+      "externalIds": {
+        "tcgdex": "A3-186"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "PLANETA CG Works"
+      }
+    },
+    {
+      "id": "A3-187-fr",
+      "localId": "187",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Quartermac-ex",
+      "rarity": "Deux Étoiles",
+      "dexId": 766,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/187/high.png",
+      "externalIds": {
+        "tcgdex": "A3-187"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "PLANETA Tsuji"
+      }
+    },
+    {
+      "id": "A3-188-fr",
+      "localId": "188",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Grotadmorvd'Alola-ex",
+      "rarity": "Deux Étoiles",
+      "dexId": 89,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/188/high.png",
+      "externalIds": {
+        "tcgdex": "A3-188"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "PLANETA CG Works"
+      }
+    },
+    {
+      "id": "A3-189-fr",
+      "localId": "189",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Solgaleo-ex",
+      "rarity": "Deux Étoiles",
+      "dexId": 791,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/189/high.png",
+      "externalIds": {
+        "tcgdex": "A3-189"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "PLANETA CG Works"
+      }
+    },
+    {
+      "id": "A3-190-fr",
+      "localId": "190",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Margie",
+      "rarity": "Deux Étoiles",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/190/high.png",
+      "externalIds": {
+        "tcgdex": "A3-190"
+      },
+      "meta": {
+        "illustrator": "Susumu Maeya"
+      }
+    },
+    {
+      "id": "A3-191-fr",
+      "localId": "191",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Althéo",
+      "rarity": "Deux Étoiles",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/191/high.png",
+      "externalIds": {
+        "tcgdex": "A3-191"
+      },
+      "meta": {
+        "illustrator": "Teeziro"
+      }
+    },
+    {
+      "id": "A3-192-fr",
+      "localId": "192",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Kiawe",
+      "rarity": "Deux Étoiles",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/192/high.png",
+      "externalIds": {
+        "tcgdex": "A3-192"
+      },
+      "meta": {
+        "illustrator": "Hideki Ishikawa"
+      }
+    },
+    {
+      "id": "A3-193-fr",
+      "localId": "193",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Guzma",
+      "rarity": "Deux Étoiles",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/193/high.png",
+      "externalIds": {
+        "tcgdex": "A3-193"
+      },
+      "meta": {
+        "illustrator": "GOSSAN"
+      }
+    },
+    {
+      "id": "A3-194-fr",
+      "localId": "194",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Néphie",
+      "rarity": "Deux Étoiles",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/194/high.png",
+      "externalIds": {
+        "tcgdex": "A3-194"
+      },
+      "meta": {
+        "illustrator": "Yuu Nishida"
+      }
+    },
+    {
+      "id": "A3-195-fr",
+      "localId": "195",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Chrys",
+      "rarity": "Deux Étoiles",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/195/high.png",
+      "externalIds": {
+        "tcgdex": "A3-195"
+      },
+      "meta": {
+        "illustrator": "Akira Komayama"
+      }
+    },
+    {
+      "id": "A3-196-fr",
+      "localId": "196",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Barbara",
+      "rarity": "Deux Étoiles",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/196/high.png",
+      "externalIds": {
+        "tcgdex": "A3-196"
+      },
+      "meta": {
+        "illustrator": "En Morikura"
+      }
+    },
+    {
+      "id": "A3-197-fr",
+      "localId": "197",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Lilie",
+      "rarity": "Deux Étoiles",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/197/high.png",
+      "externalIds": {
+        "tcgdex": "A3-197"
+      },
+      "meta": {
+        "illustrator": "hechima"
+      }
+    },
+    {
+      "id": "A3-198-fr",
+      "localId": "198",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Archéduc-ex",
+      "rarity": "Deux Étoiles",
+      "dexId": 724,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/198/high.png",
+      "externalIds": {
+        "tcgdex": "A3-198"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Takumi Wada"
+      }
+    },
+    {
+      "id": "A3-199-fr",
+      "localId": "199",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Sinistrail-ex",
+      "rarity": "Deux Étoiles",
+      "dexId": 781,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/199/high.png",
+      "externalIds": {
+        "tcgdex": "A3-199"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "IKEDA Saki"
+      }
+    },
+    {
+      "id": "A3-200-fr",
+      "localId": "200",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Félinferno-ex",
+      "rarity": "Deux Étoiles",
+      "dexId": 727,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/200/high.png",
+      "externalIds": {
+        "tcgdex": "A3-200"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Feu"
+        ],
+        "illustrator": "Kazumasa Yasukuni"
+      }
+    },
+    {
+      "id": "A3-201-fr",
+      "localId": "201",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Crabominable-ex",
+      "rarity": "Deux Étoiles",
+      "dexId": 740,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/201/high.png",
+      "externalIds": {
+        "tcgdex": "A3-201"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Miki Tanaka"
+      }
+    },
+    {
+      "id": "A3-202-fr",
+      "localId": "202",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Froussardine-ex",
+      "rarity": "Deux Étoiles",
+      "dexId": 746,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/202/high.png",
+      "externalIds": {
+        "tcgdex": "A3-202"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Nurikabe"
+      }
+    },
+    {
+      "id": "A3-203-fr",
+      "localId": "203",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Raichud'Alola-ex",
+      "rarity": "Deux Étoiles",
+      "dexId": 26,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/203/high.png",
+      "externalIds": {
+        "tcgdex": "A3-203"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Électrique"
+        ],
+        "illustrator": "Yoshimi Miyoshi"
+      }
+    },
+    {
+      "id": "A3-204-fr",
+      "localId": "204",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Lunala-ex",
+      "rarity": "Deux Étoiles",
+      "dexId": 792,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/204/high.png",
+      "externalIds": {
+        "tcgdex": "A3-204"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "AKIRA EGAWA"
+      }
+    },
+    {
+      "id": "A3-205-fr",
+      "localId": "205",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Quartermac-ex",
+      "rarity": "Deux Étoiles",
+      "dexId": 766,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/205/high.png",
+      "externalIds": {
+        "tcgdex": "A3-205"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Taiga Kayama"
+      }
+    },
+    {
+      "id": "A3-206-fr",
+      "localId": "206",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Grotadmorvd'Alola-ex",
+      "rarity": "Deux Étoiles",
+      "dexId": 89,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/206/high.png",
+      "externalIds": {
+        "tcgdex": "A3-206"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Obscurité"
+        ],
+        "illustrator": "Jerky"
+      }
+    },
+    {
+      "id": "A3-207-fr",
+      "localId": "207",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Solgaleo-ex",
+      "rarity": "Deux Étoiles",
+      "dexId": 791,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/207/high.png",
+      "externalIds": {
+        "tcgdex": "A3-207"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "AKIRA EGAWA"
+      }
+    },
+    {
+      "id": "A3-208-fr",
+      "localId": "208",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Guzma",
+      "rarity": "Trois Étoiles",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/208/high.png",
+      "externalIds": {
+        "tcgdex": "A3-208"
+      },
+      "meta": {
+        "illustrator": "danciao"
+      }
+    },
+    {
+      "id": "A3-209-fr",
+      "localId": "209",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Lilie",
+      "rarity": "Trois Étoiles",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/209/high.png",
+      "externalIds": {
+        "tcgdex": "A3-209"
+      },
+      "meta": {
+        "illustrator": "Atsushi Furusawa"
+      }
+    },
+    {
+      "id": "A3-210-fr",
+      "localId": "210",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Bulbizarre",
+      "rarity": "Un Chromatique",
+      "dexId": 1,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/210/high.png",
+      "externalIds": {
+        "tcgdex": "A3-210"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Ryuta Fuse"
+      }
+    },
+    {
+      "id": "A3-211-fr",
+      "localId": "211",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Herbizarre",
+      "rarity": "Un Chromatique",
+      "dexId": 2,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/211/high.png",
+      "externalIds": {
+        "tcgdex": "A3-211"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Ryuta Fuse"
+      }
+    },
+    {
+      "id": "A3-212-fr",
+      "localId": "212",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Florizarre",
+      "rarity": "Un Chromatique",
+      "dexId": 3,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/212/high.png",
+      "externalIds": {
+        "tcgdex": "A3-212"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Ryuta Fuse"
+      }
+    },
+    {
+      "id": "A3-213-fr",
+      "localId": "213",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Noeunoeuf",
+      "rarity": "Un Chromatique",
+      "dexId": 102,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/213/high.png",
+      "externalIds": {
+        "tcgdex": "A3-213"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Shigenori Negishi"
+      }
+    },
+    {
+      "id": "A3-214-fr",
+      "localId": "214",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Noadkoko",
+      "rarity": "Un Chromatique",
+      "dexId": 103,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/214/high.png",
+      "externalIds": {
+        "tcgdex": "A3-214"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "Shigenori Negishi"
+      }
+    },
+    {
+      "id": "A3-215-fr",
+      "localId": "215",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Carapuce",
+      "rarity": "Un Chromatique",
+      "dexId": 7,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/215/high.png",
+      "externalIds": {
+        "tcgdex": "A3-215"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Nisota Niso"
+      }
+    },
+    {
+      "id": "A3-216-fr",
+      "localId": "216",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Carabaffe",
+      "rarity": "Un Chromatique",
+      "dexId": 8,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/216/high.png",
+      "externalIds": {
+        "tcgdex": "A3-216"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Nisota Niso"
+      }
+    },
+    {
+      "id": "A3-217-fr",
+      "localId": "217",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Tortank",
+      "rarity": "Un Chromatique",
+      "dexId": 9,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/217/high.png",
+      "externalIds": {
+        "tcgdex": "A3-217"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "Nisota Niso"
+      }
+    },
+    {
+      "id": "A3-218-fr",
+      "localId": "218",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Stari",
+      "rarity": "Un Chromatique",
+      "dexId": 120,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/218/high.png",
+      "externalIds": {
+        "tcgdex": "A3-218"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "MAHOU"
+      }
+    },
+    {
+      "id": "A3-219-fr",
+      "localId": "219",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Staross",
+      "rarity": "Un Chromatique",
+      "dexId": 121,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/219/high.png",
+      "externalIds": {
+        "tcgdex": "A3-219"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "MAHOU"
+      }
+    },
+    {
+      "id": "A3-220-fr",
+      "localId": "220",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Fantominus",
+      "rarity": "Un Chromatique",
+      "dexId": 92,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/220/high.png",
+      "externalIds": {
+        "tcgdex": "A3-220"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "kurumitsu"
+      }
+    },
+    {
+      "id": "A3-221-fr",
+      "localId": "221",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Spectrum",
+      "rarity": "Un Chromatique",
+      "dexId": 93,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/221/high.png",
+      "externalIds": {
+        "tcgdex": "A3-221"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "kurumitsu"
+      }
+    },
+    {
+      "id": "A3-222-fr",
+      "localId": "222",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Ectoplasma",
+      "rarity": "Un Chromatique",
+      "dexId": 94,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/222/high.png",
+      "externalIds": {
+        "tcgdex": "A3-222"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "kurumitsu"
+      }
+    },
+    {
+      "id": "A3-223-fr",
+      "localId": "223",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Machoc",
+      "rarity": "Un Chromatique",
+      "dexId": 66,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/223/high.png",
+      "externalIds": {
+        "tcgdex": "A3-223"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "A3-224-fr",
+      "localId": "224",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Machopeur",
+      "rarity": "Un Chromatique",
+      "dexId": 67,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/224/high.png",
+      "externalIds": {
+        "tcgdex": "A3-224"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "A3-225-fr",
+      "localId": "225",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Mackogneur",
+      "rarity": "Un Chromatique",
+      "dexId": 68,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/225/high.png",
+      "externalIds": {
+        "tcgdex": "A3-225"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "A3-226-fr",
+      "localId": "226",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Osselait",
+      "rarity": "Un Chromatique",
+      "dexId": 104,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/226/high.png",
+      "externalIds": {
+        "tcgdex": "A3-226"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Sanosuke Sakuma"
+      }
+    },
+    {
+      "id": "A3-227-fr",
+      "localId": "227",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Ossatueur",
+      "rarity": "Un Chromatique",
+      "dexId": 105,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/227/high.png",
+      "externalIds": {
+        "tcgdex": "A3-227"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "Sanosuke Sakuma"
+      }
+    },
+    {
+      "id": "A3-228-fr",
+      "localId": "228",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Rondoudou",
+      "rarity": "Un Chromatique",
+      "dexId": 39,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/228/high.png",
+      "externalIds": {
+        "tcgdex": "A3-228"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Tomowaka"
+      }
+    },
+    {
+      "id": "A3-229-fr",
+      "localId": "229",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Grodoudou",
+      "rarity": "Un Chromatique",
+      "dexId": 40,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/229/high.png",
+      "externalIds": {
+        "tcgdex": "A3-229"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "Tomowaka"
+      }
+    },
+    {
+      "id": "A3-230-fr",
+      "localId": "230",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Florizarre-ex",
+      "rarity": "Deux Chromatiques",
+      "dexId": 3,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/230/high.png",
+      "externalIds": {
+        "tcgdex": "A3-230"
+      },
+      "meta": {
+        "hp": 190,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "PLANETA CG Works"
+      }
+    },
+    {
+      "id": "A3-231-fr",
+      "localId": "231",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Noadkoko-ex",
+      "rarity": "Deux Chromatiques",
+      "dexId": 103,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/231/high.png",
+      "externalIds": {
+        "tcgdex": "A3-231"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Plante"
+        ],
+        "illustrator": "PLANETA CG Works"
+      }
+    },
+    {
+      "id": "A3-232-fr",
+      "localId": "232",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Tortank-ex",
+      "rarity": "Deux Chromatiques",
+      "dexId": 9,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/232/high.png",
+      "externalIds": {
+        "tcgdex": "A3-232"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "PLANETA CG Works"
+      }
+    },
+    {
+      "id": "A3-233-fr",
+      "localId": "233",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Staross-ex",
+      "rarity": "Deux Chromatiques",
+      "dexId": 121,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/233/high.png",
+      "externalIds": {
+        "tcgdex": "A3-233"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Eau"
+        ],
+        "illustrator": "PLANETA Igarashi"
+      }
+    },
+    {
+      "id": "A3-234-fr",
+      "localId": "234",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Ectoplasma-ex",
+      "rarity": "Deux Chromatiques",
+      "dexId": 94,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/234/high.png",
+      "externalIds": {
+        "tcgdex": "A3-234"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "PLANETA CG Works"
+      }
+    },
+    {
+      "id": "A3-235-fr",
+      "localId": "235",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Mackogneur-ex",
+      "rarity": "Deux Chromatiques",
+      "dexId": 68,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/235/high.png",
+      "externalIds": {
+        "tcgdex": "A3-235"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "PLANETA Igarashi"
+      }
+    },
+    {
+      "id": "A3-236-fr",
+      "localId": "236",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Ossatueur-ex",
+      "rarity": "Deux Chromatiques",
+      "dexId": 105,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/236/high.png",
+      "externalIds": {
+        "tcgdex": "A3-236"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Combat"
+        ],
+        "illustrator": "PLANETA Mochizuki"
+      }
+    },
+    {
+      "id": "A3-237-fr",
+      "localId": "237",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Grodoudou-ex",
+      "rarity": "Deux Chromatiques",
+      "dexId": 40,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/237/high.png",
+      "externalIds": {
+        "tcgdex": "A3-237"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Incolore"
+        ],
+        "illustrator": "PLANETA Igarashi"
+      }
+    },
+    {
+      "id": "A3-238-fr",
+      "localId": "238",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Lunala-ex",
+      "rarity": "Couronne",
+      "dexId": 792,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/238/high.png",
+      "externalIds": {
+        "tcgdex": "A3-238"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Psy"
+        ],
+        "illustrator": "PLANETA CG Works"
+      }
+    },
+    {
+      "id": "A3-239-fr",
+      "localId": "239",
+      "setId": "A3",
+      "language": "fr",
+      "name": "Solgaleo-ex",
+      "rarity": "Couronne",
+      "dexId": 791,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/fr/tcgp/A3/239/high.png",
+      "externalIds": {
+        "tcgdex": "A3-239"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Métal"
+        ],
+        "illustrator": "PLANETA CG Works"
+      }
+    }
+  ]
+}

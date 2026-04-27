@@ -1,0 +1,439 @@
+{
+  "set": {
+    "id": "pop3",
+    "language": "en",
+    "name": "POP Series 3",
+    "code": "pop",
+    "releaseDate": "2006-04-01",
+    "totalCards": 17,
+    "logoUrl": "https://assets.tcgdex.net/en/pop/pop3/logo.png",
+    "symbolUrl": "https://assets.tcgdex.net/univ/pop/pop3/symbol.png",
+    "cardIds": [
+      "pop3-1-en",
+      "pop3-2-en",
+      "pop3-3-en",
+      "pop3-4-en",
+      "pop3-5-en",
+      "pop3-6-en",
+      "pop3-7-en",
+      "pop3-8-en",
+      "pop3-9-en",
+      "pop3-10-en",
+      "pop3-11-en",
+      "pop3-12-en",
+      "pop3-13-en",
+      "pop3-14-en",
+      "pop3-15-en",
+      "pop3-16-en",
+      "pop3-17-en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "pop3-1-en",
+      "localId": "1",
+      "setId": "pop3",
+      "language": "en",
+      "name": "Blastoise",
+      "rarity": "Rare",
+      "dexId": 9,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop3/1/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-1"
+      },
+      "meta": {
+        "hp": 120,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "pop3-2-en",
+      "localId": "2",
+      "setId": "pop3",
+      "language": "en",
+      "name": "Flareon",
+      "rarity": "Rare",
+      "dexId": 136,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop3/2/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-2"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "pop3-3-en",
+      "localId": "3",
+      "setId": "pop3",
+      "language": "en",
+      "name": "Jolteon",
+      "rarity": "Rare",
+      "dexId": 135,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop3/3/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-3"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "pop3-4-en",
+      "localId": "4",
+      "setId": "pop3",
+      "language": "en",
+      "name": "Minun",
+      "rarity": "Rare",
+      "dexId": 312,
+      "variants": [
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop3/4/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-4"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "pop3-5-en",
+      "localId": "5",
+      "setId": "pop3",
+      "language": "en",
+      "name": "Plusle",
+      "rarity": "Rare",
+      "dexId": 311,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop3/5/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-5"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "pop3-6-en",
+      "localId": "6",
+      "setId": "pop3",
+      "language": "en",
+      "name": "Vaporeon",
+      "rarity": "Rare",
+      "dexId": 134,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        },
+        {
+          "type": "holo",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop3/6/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-6"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "pop3-7-en",
+      "localId": "7",
+      "setId": "pop3",
+      "language": "en",
+      "name": "Combusken",
+      "rarity": "Uncommon",
+      "dexId": 256,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop3/7/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-7"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "pop3-8-en",
+      "localId": "8",
+      "setId": "pop3",
+      "language": "en",
+      "name": "Donphan",
+      "rarity": "Uncommon",
+      "dexId": 232,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop3/8/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-8"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Tomoaki Imakuni"
+      }
+    },
+    {
+      "id": "pop3-9-en",
+      "localId": "9",
+      "setId": "pop3",
+      "language": "en",
+      "name": "Forretress",
+      "rarity": "Uncommon",
+      "dexId": 205,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop3/9/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-9"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "pop3-10-en",
+      "localId": "10",
+      "setId": "pop3",
+      "language": "en",
+      "name": "High Pressure System",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop3/10/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-10"
+      },
+      "meta": {
+        "illustrator": "Ken Ikuji"
+      }
+    },
+    {
+      "id": "pop3-11-en",
+      "localId": "11",
+      "setId": "pop3",
+      "language": "en",
+      "name": "Low Pressure System",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop3/11/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-11"
+      },
+      "meta": {
+        "illustrator": "Shin-ichi Yoshikawa"
+      }
+    },
+    {
+      "id": "pop3-12-en",
+      "localId": "12",
+      "setId": "pop3",
+      "language": "en",
+      "name": "Ditto",
+      "rarity": "Common",
+      "dexId": 132,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop3/12/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-12"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Yuka Morii"
+      }
+    },
+    {
+      "id": "pop3-13-en",
+      "localId": "13",
+      "setId": "pop3",
+      "language": "en",
+      "name": "Eevee",
+      "rarity": "Common",
+      "dexId": 133,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop3/13/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-13"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "pop3-14-en",
+      "localId": "14",
+      "setId": "pop3",
+      "language": "en",
+      "name": "Ivysaur",
+      "rarity": "Common",
+      "dexId": 2,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop3/14/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-14"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "pop3-15-en",
+      "localId": "15",
+      "setId": "pop3",
+      "language": "en",
+      "name": "Marshtomp",
+      "rarity": "Common",
+      "dexId": 259,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop3/15/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-15"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "pop3-16-en",
+      "localId": "16",
+      "setId": "pop3",
+      "language": "en",
+      "name": "Pichu Bros.",
+      "rarity": "Common",
+      "dexId": 172,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop3/16/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-16"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "pop3-17-en",
+      "localId": "17",
+      "setId": "pop3",
+      "language": "en",
+      "name": "Ho-Oh ex",
+      "rarity": "Ultra Rare",
+      "dexId": 250,
+      "variants": [],
+      "imageUrl": "https://assets.tcgdex.net/en/pop/pop3/17/high.png",
+      "externalIds": {
+        "tcgdex": "pop3-17"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    }
+  ]
+}

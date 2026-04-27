@@ -1,0 +1,3816 @@
+{
+  "set": {
+    "id": "bw8",
+    "language": "en",
+    "name": "Plasma Storm",
+    "code": "bw",
+    "releaseDate": "2013-02-06",
+    "totalCards": 138,
+    "logoUrl": "https://assets.tcgdex.net/en/bw/bw8/logo.png",
+    "symbolUrl": "https://assets.tcgdex.net/univ/bw/bw8/symbol.png",
+    "cardIds": [
+      "bw8-1-en",
+      "bw8-2-en",
+      "bw8-3-en",
+      "bw8-4-en",
+      "bw8-5-en",
+      "bw8-6-en",
+      "bw8-7-en",
+      "bw8-8-en",
+      "bw8-9-en",
+      "bw8-10-en",
+      "bw8-11-en",
+      "bw8-12-en",
+      "bw8-13-en",
+      "bw8-14-en",
+      "bw8-15-en",
+      "bw8-16-en",
+      "bw8-17-en",
+      "bw8-18-en",
+      "bw8-19-en",
+      "bw8-20-en",
+      "bw8-21-en",
+      "bw8-22-en",
+      "bw8-23-en",
+      "bw8-24-en",
+      "bw8-25-en",
+      "bw8-26-en",
+      "bw8-27-en",
+      "bw8-28-en",
+      "bw8-29-en",
+      "bw8-30-en",
+      "bw8-31-en",
+      "bw8-32-en",
+      "bw8-33-en",
+      "bw8-34-en",
+      "bw8-35-en",
+      "bw8-36-en",
+      "bw8-37-en",
+      "bw8-38-en",
+      "bw8-39-en",
+      "bw8-40-en",
+      "bw8-41-en",
+      "bw8-42-en",
+      "bw8-43-en",
+      "bw8-44-en",
+      "bw8-45-en",
+      "bw8-46-en",
+      "bw8-47-en",
+      "bw8-48-en",
+      "bw8-49-en",
+      "bw8-50-en",
+      "bw8-51-en",
+      "bw8-52-en",
+      "bw8-53-en",
+      "bw8-54-en",
+      "bw8-55-en",
+      "bw8-56-en",
+      "bw8-57-en",
+      "bw8-58-en",
+      "bw8-59-en",
+      "bw8-60-en",
+      "bw8-61-en",
+      "bw8-62-en",
+      "bw8-63-en",
+      "bw8-64-en",
+      "bw8-65-en",
+      "bw8-66-en",
+      "bw8-67-en",
+      "bw8-68-en",
+      "bw8-69-en",
+      "bw8-70-en",
+      "bw8-71-en",
+      "bw8-72-en",
+      "bw8-73-en",
+      "bw8-74-en",
+      "bw8-75-en",
+      "bw8-76-en",
+      "bw8-77-en",
+      "bw8-78-en",
+      "bw8-79-en",
+      "bw8-80-en",
+      "bw8-81-en",
+      "bw8-82-en",
+      "bw8-83-en",
+      "bw8-84-en",
+      "bw8-85-en",
+      "bw8-86-en",
+      "bw8-87-en",
+      "bw8-88-en",
+      "bw8-89-en",
+      "bw8-90-en",
+      "bw8-91-en",
+      "bw8-92-en",
+      "bw8-93-en",
+      "bw8-94-en",
+      "bw8-95-en",
+      "bw8-96-en",
+      "bw8-97-en",
+      "bw8-98-en",
+      "bw8-99-en",
+      "bw8-100-en",
+      "bw8-101-en",
+      "bw8-102-en",
+      "bw8-103-en",
+      "bw8-104-en",
+      "bw8-105-en",
+      "bw8-106-en",
+      "bw8-107-en",
+      "bw8-108-en",
+      "bw8-109-en",
+      "bw8-110-en",
+      "bw8-111-en",
+      "bw8-112-en",
+      "bw8-113-en",
+      "bw8-114-en",
+      "bw8-115-en",
+      "bw8-116-en",
+      "bw8-117-en",
+      "bw8-118-en",
+      "bw8-119-en",
+      "bw8-120-en",
+      "bw8-121-en",
+      "bw8-122-en",
+      "bw8-123-en",
+      "bw8-124-en",
+      "bw8-125-en",
+      "bw8-126-en",
+      "bw8-127-en",
+      "bw8-128-en",
+      "bw8-129-en",
+      "bw8-130-en",
+      "bw8-131-en",
+      "bw8-132-en",
+      "bw8-133-en",
+      "bw8-134-en",
+      "bw8-135-en",
+      "bw8-136-en",
+      "bw8-137-en",
+      "bw8-138-en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "bw8-1-en",
+      "localId": "1",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Turtwig",
+      "rarity": "Common",
+      "dexId": 387,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/1/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-1"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "bw8-2-en",
+      "localId": "2",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Grotle",
+      "rarity": "Uncommon",
+      "dexId": 388,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/2/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-2"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "bw8-3-en",
+      "localId": "3",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Torterra",
+      "rarity": "Rare",
+      "dexId": 389,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/3/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-3"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-4-en",
+      "localId": "4",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Combee",
+      "rarity": "Common",
+      "dexId": 415,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/4/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-4"
+      },
+      "meta": {
+        "hp": 30,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Yukiko Baba"
+      }
+    },
+    {
+      "id": "bw8-5-en",
+      "localId": "5",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Vespiquen",
+      "rarity": "Rare",
+      "dexId": 416,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/5/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-5"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Hajime Kusajima"
+      }
+    },
+    {
+      "id": "bw8-6-en",
+      "localId": "6",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Cherubi",
+      "rarity": "Common",
+      "dexId": 420,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/6/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-6"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "sui"
+      }
+    },
+    {
+      "id": "bw8-7-en",
+      "localId": "7",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Cherrim",
+      "rarity": "Rare",
+      "dexId": 421,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/7/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-7"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "bw8-8-en",
+      "localId": "8",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Sewaddle",
+      "rarity": "Common",
+      "dexId": 540,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/8/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-8"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "bw8-9-en",
+      "localId": "9",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Swadloon",
+      "rarity": "Uncommon",
+      "dexId": 541,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/9/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-9"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Kyoko Umemoto"
+      }
+    },
+    {
+      "id": "bw8-10-en",
+      "localId": "10",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Leavanny",
+      "rarity": "Rare",
+      "dexId": 542,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/10/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-10"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "bw8-11-en",
+      "localId": "11",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Maractus",
+      "rarity": "Uncommon",
+      "dexId": 556,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/11/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-11"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Shigenori Negishi"
+      }
+    },
+    {
+      "id": "bw8-12-en",
+      "localId": "12",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Foongus",
+      "rarity": "Common",
+      "dexId": 590,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/12/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-12"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "bw8-13-en",
+      "localId": "13",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Amoonguss",
+      "rarity": "Uncommon",
+      "dexId": 591,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/13/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-13"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Grass"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-14-en",
+      "localId": "14",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Moltres-EX",
+      "rarity": "Rare",
+      "dexId": 146,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/14/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-14"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Eske Yoshinob"
+      }
+    },
+    {
+      "id": "bw8-15-en",
+      "localId": "15",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Chimchar",
+      "rarity": "Common",
+      "dexId": 390,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/15/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-15"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "sui"
+      }
+    },
+    {
+      "id": "bw8-16-en",
+      "localId": "16",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Monferno",
+      "rarity": "Uncommon",
+      "dexId": 391,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/16/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-16"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "bw8-17-en",
+      "localId": "17",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Infernape",
+      "rarity": "Rare",
+      "dexId": 392,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/17/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-17"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-18-en",
+      "localId": "18",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Victini-EX",
+      "rarity": "Rare",
+      "dexId": 494,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/18/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-18"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Eske Yoshinob"
+      }
+    },
+    {
+      "id": "bw8-19-en",
+      "localId": "19",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Pansear",
+      "rarity": "Common",
+      "dexId": 513,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/19/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-19"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "bw8-20-en",
+      "localId": "20",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Simisear",
+      "rarity": "Uncommon",
+      "dexId": 514,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/20/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-20"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Naoki Saito"
+      }
+    },
+    {
+      "id": "bw8-21-en",
+      "localId": "21",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Litwick",
+      "rarity": "Common",
+      "dexId": 607,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/21/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-21"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "bw8-22-en",
+      "localId": "22",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Lampent",
+      "rarity": "Uncommon",
+      "dexId": 608,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/22/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-22"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "bw8-23-en",
+      "localId": "23",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Heatmor",
+      "rarity": "Uncommon",
+      "dexId": 631,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/23/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-23"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Suwama Chiaki"
+      }
+    },
+    {
+      "id": "bw8-24-en",
+      "localId": "24",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Squirtle",
+      "rarity": "Common",
+      "dexId": 7,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/24/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-24"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Naoki Saito"
+      }
+    },
+    {
+      "id": "bw8-25-en",
+      "localId": "25",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Articuno-EX",
+      "rarity": "Rare",
+      "dexId": 144,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/25/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-25"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "bw8-26-en",
+      "localId": "26",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Swinub",
+      "rarity": "Common",
+      "dexId": 220,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/26/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-26"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "bw8-27-en",
+      "localId": "27",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Piloswine",
+      "rarity": "Uncommon",
+      "dexId": 221,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/27/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-27"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Suwama Chiaki"
+      }
+    },
+    {
+      "id": "bw8-28-en",
+      "localId": "28",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Mamoswine",
+      "rarity": "Rare",
+      "dexId": 473,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/28/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-28"
+      },
+      "meta": {
+        "hp": 150,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "match"
+      }
+    },
+    {
+      "id": "bw8-29-en",
+      "localId": "29",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Lotad",
+      "rarity": "Common",
+      "dexId": 270,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/29/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-29"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "bw8-30-en",
+      "localId": "30",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Lombre",
+      "rarity": "Uncommon",
+      "dexId": 271,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/30/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-30"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Suwama Chiaki"
+      }
+    },
+    {
+      "id": "bw8-31-en",
+      "localId": "31",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Ludicolo",
+      "rarity": "Rare",
+      "dexId": 272,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/31/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-31"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "match"
+      }
+    },
+    {
+      "id": "bw8-32-en",
+      "localId": "32",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Carvanha",
+      "rarity": "Common",
+      "dexId": 318,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/32/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-32"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "bw8-33-en",
+      "localId": "33",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Sharpedo",
+      "rarity": "Rare",
+      "dexId": 319,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/33/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-33"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-34-en",
+      "localId": "34",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Manaphy",
+      "rarity": "Rare",
+      "dexId": 490,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/34/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-34"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Naoki Saito"
+      }
+    },
+    {
+      "id": "bw8-35-en",
+      "localId": "35",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Vanillite",
+      "rarity": "Common",
+      "dexId": 582,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/35/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-35"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "bw8-36-en",
+      "localId": "36",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Vanillish",
+      "rarity": "Uncommon",
+      "dexId": 583,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/36/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-36"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "bw8-37-en",
+      "localId": "37",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Vanilluxe",
+      "rarity": "Rare",
+      "dexId": 584,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/37/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-37"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "bw8-38-en",
+      "localId": "38",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Frillish",
+      "rarity": "Common",
+      "dexId": 592,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/38/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-38"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Akira Komayama"
+      }
+    },
+    {
+      "id": "bw8-39-en",
+      "localId": "39",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Jellicent",
+      "rarity": "Rare",
+      "dexId": 593,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/39/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-39"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-40-en",
+      "localId": "40",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Cubchoo",
+      "rarity": "Common",
+      "dexId": 613,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/40/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-40"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "MAHOU"
+      }
+    },
+    {
+      "id": "bw8-41-en",
+      "localId": "41",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Beartic",
+      "rarity": "Rare",
+      "dexId": 614,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/41/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-41"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-42-en",
+      "localId": "42",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Magnemite",
+      "rarity": "Common",
+      "dexId": 81,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/42/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-42"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Shigenori Negishi"
+      }
+    },
+    {
+      "id": "bw8-43-en",
+      "localId": "43",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Magnemite",
+      "rarity": "Common",
+      "dexId": 81,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/43/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-43"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "match"
+      }
+    },
+    {
+      "id": "bw8-44-en",
+      "localId": "44",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Magneton",
+      "rarity": "Uncommon",
+      "dexId": 82,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/44/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-44"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "MAHOU"
+      }
+    },
+    {
+      "id": "bw8-45-en",
+      "localId": "45",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Magneton",
+      "rarity": "Uncommon",
+      "dexId": 82,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/45/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-45"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "match"
+      }
+    },
+    {
+      "id": "bw8-46-en",
+      "localId": "46",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Magnezone",
+      "rarity": "Rare",
+      "dexId": 462,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/46/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-46"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-47-en",
+      "localId": "47",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Magnezone",
+      "rarity": "Rare",
+      "dexId": 462,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/47/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-47"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "match"
+      }
+    },
+    {
+      "id": "bw8-48-en",
+      "localId": "48",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Zapdos-EX",
+      "rarity": "Rare",
+      "dexId": 145,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/48/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-48"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Eske Yoshinob"
+      }
+    },
+    {
+      "id": "bw8-49-en",
+      "localId": "49",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Rotom",
+      "rarity": "Uncommon",
+      "dexId": 479,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/49/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-49"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-50-en",
+      "localId": "50",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Joltik",
+      "rarity": "Common",
+      "dexId": 595,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/50/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-50"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Tomokazu Komiya"
+      }
+    },
+    {
+      "id": "bw8-51-en",
+      "localId": "51",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Galvantula",
+      "rarity": "Uncommon",
+      "dexId": 596,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/51/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-51"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Lightning"
+        ],
+        "illustrator": "Hajime Kusajima"
+      }
+    },
+    {
+      "id": "bw8-52-en",
+      "localId": "52",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Zubat",
+      "rarity": "Common",
+      "dexId": 41,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/52/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-52"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "bw8-53-en",
+      "localId": "53",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Zubat",
+      "rarity": "Common",
+      "dexId": 41,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/53/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-53"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Mizue"
+      }
+    },
+    {
+      "id": "bw8-54-en",
+      "localId": "54",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Golbat",
+      "rarity": "Uncommon",
+      "dexId": 42,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/54/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-54"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Kyoko Umemoto"
+      }
+    },
+    {
+      "id": "bw8-55-en",
+      "localId": "55",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Crobat",
+      "rarity": "Rare",
+      "dexId": 169,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/55/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-55"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-56-en",
+      "localId": "56",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Koffing",
+      "rarity": "Common",
+      "dexId": 109,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/56/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-56"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "bw8-57-en",
+      "localId": "57",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Koffing",
+      "rarity": "Uncommon",
+      "dexId": 109,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/57/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-57"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "match"
+      }
+    },
+    {
+      "id": "bw8-58-en",
+      "localId": "58",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Weezing",
+      "rarity": "Rare",
+      "dexId": 110,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/58/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-58"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-59-en",
+      "localId": "59",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Ralts",
+      "rarity": "Common",
+      "dexId": 280,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/59/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-59"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Kanako Eo"
+      }
+    },
+    {
+      "id": "bw8-60-en",
+      "localId": "60",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Kirlia",
+      "rarity": "Uncommon",
+      "dexId": 281,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/60/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-60"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Mizue"
+      }
+    },
+    {
+      "id": "bw8-61-en",
+      "localId": "61",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Gallade",
+      "rarity": "Rare",
+      "dexId": 475,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/61/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-61"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "kawayoo"
+      }
+    },
+    {
+      "id": "bw8-62-en",
+      "localId": "62",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Giratina",
+      "rarity": "Rare",
+      "dexId": 487,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/62/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-62"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-63-en",
+      "localId": "63",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Trubbish",
+      "rarity": "Uncommon",
+      "dexId": 568,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/63/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-63"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "bw8-64-en",
+      "localId": "64",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Trubbish",
+      "rarity": "Common",
+      "dexId": 568,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/64/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-64"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "bw8-65-en",
+      "localId": "65",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Trubbish",
+      "rarity": "Common",
+      "dexId": 568,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/65/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-65"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "bw8-66-en",
+      "localId": "66",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Garbodor",
+      "rarity": "Rare",
+      "dexId": 569,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/66/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-66"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-67-en",
+      "localId": "67",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Garbodor",
+      "rarity": "Rare",
+      "dexId": 569,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/67/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-67"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-68-en",
+      "localId": "68",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Elgyem",
+      "rarity": "Common",
+      "dexId": 605,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/68/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-68"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "bw8-69-en",
+      "localId": "69",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Elgyem",
+      "rarity": "Uncommon",
+      "dexId": 605,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/69/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-69"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "Mitsuhiro Arita"
+      }
+    },
+    {
+      "id": "bw8-70-en",
+      "localId": "70",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Beheeyem",
+      "rarity": "Rare",
+      "dexId": 606,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/70/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-70"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Psychic"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-71-en",
+      "localId": "71",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Phanpy",
+      "rarity": "Common",
+      "dexId": 231,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/71/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-71"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Sumiyoshi Kizuki"
+      }
+    },
+    {
+      "id": "bw8-72-en",
+      "localId": "72",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Donphan",
+      "rarity": "Uncommon",
+      "dexId": 232,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/72/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-72"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "bw8-73-en",
+      "localId": "73",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Lunatone",
+      "rarity": "Uncommon",
+      "dexId": 337,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/73/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-73"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Kouji Tajima"
+      }
+    },
+    {
+      "id": "bw8-74-en",
+      "localId": "74",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Solrock",
+      "rarity": "Uncommon",
+      "dexId": 338,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/74/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-74"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Kouji Tajima"
+      }
+    },
+    {
+      "id": "bw8-75-en",
+      "localId": "75",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Riolu",
+      "rarity": "Common",
+      "dexId": 447,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/75/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-75"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "bw8-76-en",
+      "localId": "76",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Riolu",
+      "rarity": "Common",
+      "dexId": 447,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/76/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-76"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Akira Komayama"
+      }
+    },
+    {
+      "id": "bw8-77-en",
+      "localId": "77",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Lucario",
+      "rarity": "Uncommon",
+      "dexId": 448,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/77/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-77"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Ken Sugimori"
+      }
+    },
+    {
+      "id": "bw8-78-en",
+      "localId": "78",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Lucario",
+      "rarity": "Rare",
+      "dexId": 448,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/78/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-78"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Satoshi Shirai"
+      }
+    },
+    {
+      "id": "bw8-79-en",
+      "localId": "79",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Timburr",
+      "rarity": "Common",
+      "dexId": 532,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/79/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-79"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "bw8-80-en",
+      "localId": "80",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Gurdurr",
+      "rarity": "Uncommon",
+      "dexId": 533,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/80/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-80"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "bw8-81-en",
+      "localId": "81",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Conkeldurr",
+      "rarity": "Rare",
+      "dexId": 534,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/81/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-81"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Fighting"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "bw8-82-en",
+      "localId": "82",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Purrloin",
+      "rarity": "Common",
+      "dexId": 509,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/82/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-82"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "MAHOU"
+      }
+    },
+    {
+      "id": "bw8-83-en",
+      "localId": "83",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Purrloin",
+      "rarity": "Common",
+      "dexId": 509,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/83/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-83"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "bw8-84-en",
+      "localId": "84",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Liepard",
+      "rarity": "Rare",
+      "dexId": 510,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/84/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-84"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-85-en",
+      "localId": "85",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Scraggy",
+      "rarity": "Common",
+      "dexId": 559,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/85/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-85"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "bw8-86-en",
+      "localId": "86",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Scrafty",
+      "rarity": "Rare",
+      "dexId": 560,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/86/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-86"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Darkness"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-87-en",
+      "localId": "87",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Skarmory",
+      "rarity": "Rare",
+      "dexId": 227,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/87/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-87"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-88-en",
+      "localId": "88",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Klink",
+      "rarity": "Common",
+      "dexId": 599,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/88/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-88"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Akira Komayama"
+      }
+    },
+    {
+      "id": "bw8-89-en",
+      "localId": "89",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Klang",
+      "rarity": "Uncommon",
+      "dexId": 600,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/89/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-89"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Akira Komayama"
+      }
+    },
+    {
+      "id": "bw8-90-en",
+      "localId": "90",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Klinklang",
+      "rarity": "Rare",
+      "dexId": 601,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/90/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-90"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-91-en",
+      "localId": "91",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Durant",
+      "rarity": "Uncommon",
+      "dexId": 632,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/91/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-91"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-92-en",
+      "localId": "92",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Durant",
+      "rarity": "Uncommon",
+      "dexId": 632,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/92/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-92"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-93-en",
+      "localId": "93",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Cobalion-EX",
+      "rarity": "Rare",
+      "dexId": 638,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/93/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-93"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Eske Yoshinob"
+      }
+    },
+    {
+      "id": "bw8-94-en",
+      "localId": "94",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Druddigon",
+      "rarity": "Rare",
+      "dexId": 621,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/94/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-94"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-95-en",
+      "localId": "95",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Black Kyurem-EX",
+      "rarity": "Rare",
+      "dexId": 646,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/95/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-95"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Shizurow"
+      }
+    },
+    {
+      "id": "bw8-96-en",
+      "localId": "96",
+      "setId": "bw8",
+      "language": "en",
+      "name": "White Kyurem-EX",
+      "rarity": "Rare",
+      "dexId": 646,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/96/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-96"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Dragon"
+        ],
+        "illustrator": "Shizurow"
+      }
+    },
+    {
+      "id": "bw8-97-en",
+      "localId": "97",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Clefairy",
+      "rarity": "Common",
+      "dexId": 35,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/97/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-97"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Atsuko Nishida"
+      }
+    },
+    {
+      "id": "bw8-98-en",
+      "localId": "98",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Clefable",
+      "rarity": "Rare",
+      "dexId": 36,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/98/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-98"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Kagemaru Himeno"
+      }
+    },
+    {
+      "id": "bw8-99-en",
+      "localId": "99",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Doduo",
+      "rarity": "Common",
+      "dexId": 84,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/99/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-99"
+      },
+      "meta": {
+        "hp": 60,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Kyoko Umemoto"
+      }
+    },
+    {
+      "id": "bw8-100-en",
+      "localId": "100",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Dodrio",
+      "rarity": "Rare",
+      "dexId": 85,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/100/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-100"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "kawayoo"
+      }
+    },
+    {
+      "id": "bw8-101-en",
+      "localId": "101",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Snorlax",
+      "rarity": "Rare",
+      "dexId": 143,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/101/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-101"
+      },
+      "meta": {
+        "hp": 130,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-102-en",
+      "localId": "102",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Togepi",
+      "rarity": "Common",
+      "dexId": 175,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/102/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-102"
+      },
+      "meta": {
+        "hp": 40,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Kanako Eo"
+      }
+    },
+    {
+      "id": "bw8-103-en",
+      "localId": "103",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Togetic",
+      "rarity": "Uncommon",
+      "dexId": 176,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/103/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-103"
+      },
+      "meta": {
+        "hp": 80,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Akira Komayama"
+      }
+    },
+    {
+      "id": "bw8-104-en",
+      "localId": "104",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Togekiss",
+      "rarity": "Rare",
+      "dexId": 468,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/104/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-104"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Shin Nagasawa"
+      }
+    },
+    {
+      "id": "bw8-105-en",
+      "localId": "105",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Whismur",
+      "rarity": "Common",
+      "dexId": 293,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/105/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-105"
+      },
+      "meta": {
+        "hp": 70,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Midori Harada"
+      }
+    },
+    {
+      "id": "bw8-106-en",
+      "localId": "106",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Loudred",
+      "rarity": "Uncommon",
+      "dexId": 294,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/106/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-106"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Aya Kusube"
+      }
+    },
+    {
+      "id": "bw8-107-en",
+      "localId": "107",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Exploud",
+      "rarity": "Rare",
+      "dexId": 295,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/107/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-107"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "match"
+      }
+    },
+    {
+      "id": "bw8-108-en",
+      "localId": "108",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Lugia-EX",
+      "rarity": "Rare",
+      "dexId": 249,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/108/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-108"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "bw8-109-en",
+      "localId": "109",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Skitty",
+      "rarity": "Common",
+      "dexId": 300,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/109/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-109"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Masakazu Fukuda"
+      }
+    },
+    {
+      "id": "bw8-110-en",
+      "localId": "110",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Patrat",
+      "rarity": "Common",
+      "dexId": 504,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/110/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-110"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Kouki Saitou"
+      }
+    },
+    {
+      "id": "bw8-111-en",
+      "localId": "111",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Patrat",
+      "rarity": "Common",
+      "dexId": 504,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/111/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-111"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Naoki Saito"
+      }
+    },
+    {
+      "id": "bw8-112-en",
+      "localId": "112",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Watchog",
+      "rarity": "Uncommon",
+      "dexId": 505,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/112/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-112"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-113-en",
+      "localId": "113",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Watchog",
+      "rarity": "Rare",
+      "dexId": 505,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/113/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-113"
+      },
+      "meta": {
+        "hp": 90,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-114-en",
+      "localId": "114",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Bouffalant",
+      "rarity": "Rare",
+      "dexId": 626,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/114/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-114"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-115-en",
+      "localId": "115",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Rufflet",
+      "rarity": "Common",
+      "dexId": 627,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/115/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-115"
+      },
+      "meta": {
+        "hp": 50,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "kawayoo"
+      }
+    },
+    {
+      "id": "bw8-116-en",
+      "localId": "116",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Braviary",
+      "rarity": "Rare",
+      "dexId": 628,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/116/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-116"
+      },
+      "meta": {
+        "hp": 100,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Akira Komayama"
+      }
+    },
+    {
+      "id": "bw8-117-en",
+      "localId": "117",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Bicycle",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/117/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-117"
+      },
+      "meta": {
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "bw8-118-en",
+      "localId": "118",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Colress",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/118/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-118"
+      },
+      "meta": {
+        "illustrator": "Yusuke Ohmura"
+      }
+    },
+    {
+      "id": "bw8-119-en",
+      "localId": "119",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Colress Machine",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/119/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-119"
+      },
+      "meta": {
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "bw8-120-en",
+      "localId": "120",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Escape Rope",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/120/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-120"
+      },
+      "meta": {
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "bw8-121-en",
+      "localId": "121",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Ether",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/121/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-121"
+      },
+      "meta": {
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "bw8-122-en",
+      "localId": "122",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Eviolite",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/122/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-122"
+      },
+      "meta": {
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-123-en",
+      "localId": "123",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Hypnotoxic Laser",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/123/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-123"
+      },
+      "meta": {
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-124-en",
+      "localId": "124",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Plasma Frigate",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/124/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-124"
+      },
+      "meta": {
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-125-en",
+      "localId": "125",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Team Plasma Grunt",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/125/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-125"
+      },
+      "meta": {
+        "illustrator": "Yusuke Ohmura"
+      }
+    },
+    {
+      "id": "bw8-126-en",
+      "localId": "126",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Virbank City Gym",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/126/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-126"
+      },
+      "meta": {
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "bw8-127-en",
+      "localId": "127",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Plasma Energy",
+      "rarity": "Uncommon",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/127/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-127"
+      },
+      "meta": {
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-128-en",
+      "localId": "128",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Dowsing Machine",
+      "rarity": "Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/128/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-128"
+      },
+      "meta": {
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "bw8-129-en",
+      "localId": "129",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Scramble Switch",
+      "rarity": "Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/129/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-129"
+      },
+      "meta": {
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-130-en",
+      "localId": "130",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Victory Piece",
+      "rarity": "Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/130/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-130"
+      },
+      "meta": {
+        "illustrator": "5ban Graphics"
+      }
+    },
+    {
+      "id": "bw8-131-en",
+      "localId": "131",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Victini-EX",
+      "rarity": "Ultra Rare",
+      "dexId": 494,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/131/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-131"
+      },
+      "meta": {
+        "hp": 110,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "bw8-132-en",
+      "localId": "132",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Articuno-EX",
+      "rarity": "Ultra Rare",
+      "dexId": 144,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/132/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-132"
+      },
+      "meta": {
+        "hp": 170,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "bw8-133-en",
+      "localId": "133",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Cobalion-EX",
+      "rarity": "Ultra Rare",
+      "dexId": 638,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/133/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-133"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Metal"
+        ],
+        "illustrator": "Ryo Ueda"
+      }
+    },
+    {
+      "id": "bw8-134-en",
+      "localId": "134",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Lugia-EX",
+      "rarity": "Ultra Rare",
+      "dexId": 249,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/134/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-134"
+      },
+      "meta": {
+        "hp": 180,
+        "types": [
+          "Colorless"
+        ],
+        "illustrator": "Toyste Beach"
+      }
+    },
+    {
+      "id": "bw8-135-en",
+      "localId": "135",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Colress",
+      "rarity": "Ultra Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/135/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-135"
+      },
+      "meta": {
+        "illustrator": "Kanako Eo"
+      }
+    },
+    {
+      "id": "bw8-136-en",
+      "localId": "136",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Charizard",
+      "rarity": "Secret Rare",
+      "dexId": 6,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/136/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-136"
+      },
+      "meta": {
+        "hp": 160,
+        "types": [
+          "Fire"
+        ],
+        "illustrator": "Ayaka Yoshida"
+      }
+    },
+    {
+      "id": "bw8-137-en",
+      "localId": "137",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Blastoise",
+      "rarity": "Secret Rare",
+      "dexId": 9,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/137/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-137"
+      },
+      "meta": {
+        "hp": 140,
+        "types": [
+          "Water"
+        ],
+        "illustrator": "Ayaka Yoshida"
+      }
+    },
+    {
+      "id": "bw8-138-en",
+      "localId": "138",
+      "setId": "bw8",
+      "language": "en",
+      "name": "Random Receiver",
+      "rarity": "Secret Rare",
+      "dexId": null,
+      "variants": [
+        {
+          "type": "normal",
+          "priceEur": null,
+          "priceUpdatedAt": null
+        }
+      ],
+      "imageUrl": "https://assets.tcgdex.net/en/bw/bw8/138/high.png",
+      "externalIds": {
+        "tcgdex": "bw8-138"
+      },
+      "meta": {
+        "illustrator": "5ban Graphics"
+      }
+    }
+  ]
+}
